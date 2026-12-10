@@ -197,6 +197,7 @@ footer{font-size:14px;color:var(--mut)}
 .ad .ph{border:1px dashed var(--grid);border-radius:6px;min-height:100px;display:grid;place-items:center;color:var(--mut);font-size:13.5px;background:var(--paper)}
 .ad:empty{display:none}
 .support{background:var(--paper);border-top:1px solid var(--grid)}
+.payrules{margin:12px 0;padding:12px 14px;border-left:4px solid var(--hot,#ff4d3d);background:rgba(255,77,61,.07);border-radius:8px;font-size:14.5px;line-height:1.6}.payrules ol{margin:6px 0 0;padding-left:1.3em}.payrules li{margin:2px 0}.qr .warn{display:block;font-size:12.5px;margin-top:6px;color:var(--mut,#555)}
 .sup{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
 @media(max-width:900px){.sup{grid-template-columns:minmax(0,1fr)}}
 .qr{background:var(--bg);border:2px solid var(--ln);border-radius:8px;padding:16px;text-align:center;max-width:320px}
@@ -317,10 +318,16 @@ h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
    <h2>สนับสนุนผู้จัดทำ</h2>
    <p class="lead">เว็บนี้เปิดให้เรียนฟรี ถ้าบทเรียนช่วยงานหรือการเรียนของคุณ ร่วมสนับสนุนค่ากาแฟได้ตามสะดวก เงินสนับสนุนจะใช้เพิ่มบทเรียนและแบบฝึกหัดใหม่</p>
    <p>ช่องทางสนับสนุน: ชำระผ่าน TrueMoney Wallet ได้ โดยสแกน QR ด้วยแอป TrueMoney หรือแอปธนาคารที่รองรับการสแกน QR ของ TrueMoney จำนวนเงินตามสะดวก ไม่มีขั้นต่ำ การสนับสนุนนี้เป็นการให้ด้วยความสมัครใจแก่ผู้จัดทำ ไม่ใช่การบริจาคเพื่อการกุศล และไม่ใช่ค่าเข้าเรียน</p>
-   <p id="bmc"></p>
+   <div class="payrules" role="note"><b>กติกาการโอนเงินสนับสนุน (โปรดอ่านก่อนโอน)</b><ol>
+<li>QR นี้ใช้สนับสนุนเว็บไซต์นี้ด้วยความสมัครใจเท่านั้น ไม่มีการขายสินค้า บริการ หรือของตอบแทนใด ๆ</li>
+<li>ผู้จัดทำไม่เคยขอให้โอนคืน หรือให้โอนต่อไปบัญชีอื่น ไม่ว่ากรณีใด</li>
+<li>หากพบ QR นี้ถูกนำไปใช้ขายของหรือเรียกเก็บเงินที่อื่น อย่าโอน และโปรดแจ้งความออนไลน์ที่ <a href="https://thaipoliceonline.go.th" rel="noopener" target="_blank">thaipoliceonline.go.th</a></li>
+<li>หากโอนผิด โปรดติดต่อ TrueMoney โทร 1240 หรือธนาคารของท่าน การคืนเงินทำผ่านผู้ให้บริการเท่านั้น</li>
+<li>ไม่รับเงินที่ได้มาโดยผิดกฎหมาย รายการโอนที่น่าสงสัยจะถูกแจ้งต่อเจ้าหน้าที่ตำรวจ</li>
+<li>สแกนจาก QR บนหน้าเว็บนี้เท่านั้น และตรวจชื่อผู้รับในแอปทุกครั้งก่อนกดยืนยัน</li></ol></div><p id="bmc"></p>
    <p class="status">แชร์เว็บนี้ให้เพื่อนร่วมงานหรือนักศึกษา ก็เป็นการสนับสนุนที่ดีที่สุดเช่นกัน</p>
   </div>
-  <div class="qr"><div id="qrBox"></div><b>สแกนจ่ายผ่าน TrueMoney Wallet</b><div class="status" id="ppName"></div></div>
+  <div class="qr"><div id="qrBox"></div><b>สแกนจ่ายผ่าน TrueMoney Wallet</b><small class="warn">ใช้สนับสนุนเว็บนี้เท่านั้น · ไม่มีการขายสินค้า · ไม่มีการขอโอนคืน</small><div class="status" id="ppName"></div></div>
  </div>
 </section>
 <footer class="band"><div class="wrap"><p><b id="cred"></b></p><p>เนื้อหา คำอธิบาย และภาพประกอบทั้งหมดในเว็บนี้จัดทำขึ้นใหม่เพื่อการศึกษา ไม่ได้คัดลอกข้อความหรือภาพจากเอกสารมาตรฐาน มาตรฐานอ้างถึงด้วยชื่อและเลขที่เท่านั้น อ้างอิงฉบับปัจจุบัน ณ ธันวาคม 2026 ตัวเลขในตารางเป็นค่าตัวอย่างเพื่อการเรียน งานจริงให้ตรวจกับเอกสารมาตรฐานฉบับเต็มที่ซื้อจากผู้จัดพิมพ์เสมอ</p><p class="legal">ISO, ASME, AWS, JIS, Google, AdSense, พร้อมเพย์ (PromptPay), TrueMoney และ Buy Me a Coffee เป็นชื่อหรือเครื่องหมายการค้าของเจ้าของแต่ละราย เว็บนี้ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากองค์กรเหล่านั้น</p><p><a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="terms.html">ข้อกำหนดการใช้งาน</a> · <a href="#" id="ccOpen">ตั้งค่าคุกกี้</a> <span id="contact"></span></p></div></footer>
