@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>สัญลักษณ์งานเขียนแบบเครื่องกล: บทเรียนฟรี 14 บท พร้อมแบบทดสอบ</title>
+<meta name="description" content="เรียนฟรี สัญลักษณ์งานเขียนแบบเครื่องกลครบ 14 บท ตั้งแต่ชนิดของเส้น การฉายภาพ ภาพตัด การบอกขนาด งานสวม ผิวงาน GD&amp;T เกลียว เฟือง ตลับลูกปืน สัญลักษณ์งานเชื่อม พร้อมภาพประกอบ ขั้นตอนทีละข้อ และแบบทดสอบมีเฉลย ตามมาตรฐาน ISO และ ASME ฉบับปัจจุบัน">
+<meta name="keywords" content="เขียนแบบเครื่องกล, สัญลักษณ์เขียนแบบ, GD&amp;T, ISO 1101, ASME Y14.5, สัญลักษณ์งานเชื่อม, ผิวงาน Ra, งานสวม H7, อ่านแบบ, mechanical drawing">
+<meta name="author" content="อ.มนตรี">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:title" content="สัญลักษณ์งานเขียนแบบเครื่องกล: บทเรียนฟรี 14 บท">
+<meta property="og:description" content="เรียนอ่านแบบเครื่องกลจากพื้นฐานถึงมืออาชีพ มีภาพ ขั้นตอน และแบบทดสอบทุกบท">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://drmn46-stack.github.io/mech-drawing/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="บทเรียนสัญลักษณ์งานเขียนแบบเครื่องกล ฟรี 14 บท">
+<meta name="twitter:image" content="https://drmn46-stack.github.io/mech-drawing/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0d3b8e">
+<!-- เมื่อได้ชื่อเว็บแล้ว ให้เอาเครื่องหมาย comment ออกและใส่ที่อยู่จริง
+<link rel="canonical" href="https://drmn46-stack.github.io/mech-drawing/">
+<meta property="og:url" content="https://drmn46-stack.github.io/mech-drawing/">
+-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"สัญลักษณ์งานเขียนแบบเครื่องกล","description":"บทเรียนฟรี 14 บท ตั้งแต่ชนิดของเส้นถึง GD&T และสัญลักษณ์งานเชื่อม พร้อมแบบทดสอบ","inLanguage":"th","isAccessibleForFree":true,"provider":{"@type":"Person","name":"อ.มนตรี"}}</script>
+<script>
+/* ================= ตั้งค่าเว็บ: แก้เฉพาะในวงเล็บปีกกานี้ ================= */
+window.SITE={
+  author:'อ.มนตรี',                 // ชื่อผู้จัดทำ แสดงท้ายเว็บ
+  contactUrl:'',                     // ลิงก์ติดต่อ เช่น เพจ Facebook หรือ LINE OA (เว้นว่างได้)
+  contactText:'',                    // ข้อความติดต่อ เช่น อีเมล (เว้นว่างได้)
+  adsenseClient:'',                  // รหัสผู้เผยแพร่ AdSense เช่น 'ca-pub-1234567890123456'
+  adSlots:{top:'',mid1:'',mid2:'',bottom:''}, // รหัสหน่วยโฆษณา (ไม่ใส่ก็ได้ ถ้าใช้โฆษณาอัตโนมัติ)
+  showAdPlaceholders:false,          // true = แสดงกรอบ "โฆษณา" ไว้ดูตำแหน่ง (ปิดไว้ตอนใช้งานจริง)
+  gaId:'',                           // Google Analytics 4 เช่น 'G-XXXXXXXXXX' สำหรับนับผู้เข้าชม
+  promptpayQR:'promptpay.png',       // ไฟล์รูป QR พร้อมเพย์ วางไว้โฟลเดอร์เดียวกับ index.html
+  promptpayName:'',                  // ชื่อบัญชีพร้อมเพย์ที่จะแสดง
+  bmcUrl:''                          // ลิงก์ Buy Me a Coffee หรือ Ko-fi (เว้นว่างได้)
+};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Kanit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a patient senior draftsman teaching at the drawing board: precise, step by step, calm.
+   IDEA: the page behaves like an engineering drawing sheet: border ticks, blue ink linework, red check-marks, a title block.
+   PICTURE: a full annotated drive-shaft drawing whose red balloons link to each lesson; every lesson carries its own drawing.
+   COLOUR and TYPE: white paper, technical-ink blue lines, red markup accent; night is the same sheet as a dark blueprint. IBM Plex Sans Thai.
+   LAYOUT: title over a wide hero drawing, sticky lesson index, then one band per lesson: steps beside figures, table, tool, quiz. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1422);--paper:light-dark(#f3f6fb,#111c2f);--ink:light-dark(#141d2e,#e5ecf7);
+--mut:light-dark(#566278,#9aa9c2);--ln:light-dark(#1a3f8c,#93b9ff);--acc:light-dark(#cf2430,#ff6f6f);
+--grid:light-dark(#dfe6f2,#22324f);--ok:light-dark(#11794a,#56d494);--okbg:light-dark(#e6f5ec,#10301f);--nobg:light-dark(#fbe9ea,#3a1518)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 'IBM Plex Sans Thai',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ln)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:19px;margin-top:1.4em}
+.en{color:var(--mut);font-weight:500}
+p{margin:.5em 0 1em;max-width:70ch}
+.lead{font-size:18px;max-width:62ch}
+/* sheet border */
+.sheet{position:relative;border:2px solid var(--ln);border-radius:2px;background:var(--bg);
+ box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--grid)}
+.hero{background:var(--paper);border-bottom:1px solid var(--grid)}
+.hero .wrap{display:grid;gap:20px}
+.std{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px}
+.std b{color:var(--ink);font-weight:600}
+.fig{position:relative}
+svg.dw{display:block;width:100%;height:auto;color:var(--ln);overflow:visible}
+.dw .k{stroke:currentColor;stroke-width:2.4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.dw .t{stroke:currentColor;stroke-width:1.1;fill:none}
+.dw .h{stroke-dasharray:7 3.5;stroke-linecap:butt}
+.dw .c{stroke-dasharray:24 4 3 4;stroke-linecap:butt}
+.dw .p{stroke-dasharray:24 4 3 4 3 4;stroke-linecap:butt}
+.dw .r{stroke:var(--acc)}.dw .rf{fill:var(--acc);stroke:none}
+.dw .f{fill:currentColor;stroke:none}.dw .bgf{fill:var(--bg);stroke:none}
+.dw .ha{fill:url(#hat)}.dw .hb{fill:url(#hat2)}.dw .hc{fill:url(#hat3)}
+.dw text{fill:var(--ink);font:13px 'IBM Plex Sans Thai',sans-serif;stroke:none}
+.dw text.s{font-size:11.5px;fill:var(--mut)}.dw text.b{font-weight:700}.dw text.ra{fill:var(--acc);font-weight:600}
+.dw .gsg{stroke:currentColor;stroke-width:1.5;fill:none}.dw .gsg .sf{fill:currentColor;stroke:none}
+.dw .gsg text{fill:currentColor;font-size:11px;font-weight:700}
+.cn circle{fill:var(--bg);stroke:var(--acc);stroke-width:1.8}.cn text{fill:var(--acc)!important;font-weight:700!important;font-size:13px!important}
+a .cn:hover circle{fill:var(--acc)}a .cn:hover text{fill:var(--bg)!important}
+.gs{width:1.3em;height:1.3em;vertical-align:-.3em;stroke:currentColor;fill:none;stroke-width:1.5;color:var(--ln)}
+.gs .sf{fill:currentColor;stroke:none}.gs text{fill:currentColor;stroke:none;font:700 11px sans-serif}
+.fcfi{height:1.9em;width:auto;vertical-align:middle;color:var(--ln)}
+/* nav */
+nav.idx{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--grid)}
+nav.idx .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav.idx a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 12px;border-radius:20px;border:1px solid var(--grid);white-space:nowrap;min-height:40px;display:flex;align-items:center;gap:6px}
+nav.idx a:hover,nav.idx a:focus-visible{border-color:var(--ln)}
+nav.idx a.on{background:var(--ln);color:var(--bg);border-color:var(--ln)}
+nav.idx a .n{font-weight:700;color:var(--acc)}nav.idx a.on .n{color:var(--bg)}
+nav.idx a .ck{color:var(--ok);font-weight:700}
+@media(max-width:900px){nav.idx{position:static}}
+/* lesson */
+.lesson{border-top:1px solid var(--grid)}
+.lesson:nth-of-type(even){background:var(--paper)}
+.lh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:start;margin-bottom:14px}
+.ln{font-size:52px;line-height:1;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;padding:2px 10px;border-radius:12px;border:1px solid var(--grid);color:var(--mut)}
+.tag.l1{border-color:var(--ok);color:var(--ok)}.tag.l3{border-color:var(--acc);color:var(--acc)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;border:2px solid var(--ln);color:var(--ln);font-weight:700;display:grid;place-items:center;font-size:15px}
+ol.steps li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;border-left:1px dashed var(--grid)}
+ol.steps li:last-child::after{display:none}
+.figs{display:grid;gap:18px}
+figure{margin:0;padding:14px;border:1px solid var(--grid);background:var(--bg);border-radius:4px}
+figcaption{font-size:14px;color:var(--mut);margin-top:8px;line-height:1.55}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 6px}
+th,td{border-bottom:1px solid var(--grid);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13.5px;border-bottom:2px solid var(--ln)}
+td.sy{white-space:nowrap;font-size:18px;color:var(--ln);font-weight:600}
+.scroll{overflow-x:auto}
+.note{border-left:4px solid var(--acc);background:var(--nobg);padding:12px 16px;margin:16px 0;border-radius:0 4px 4px 0;max-width:80ch}
+.note.ok{border-color:var(--ok);background:var(--okbg)}
+.note b{display:block;margin-bottom:2px}
+.note ul{margin:4px 0 0;padding-left:20px}
+/* tools */
+.tool{border:2px solid var(--ln);border-radius:6px;padding:16px;background:var(--bg);margin:18px 0}
+.tool h3{margin-top:0}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin-bottom:12px}
+.ctl label{display:grid;gap:3px;font-size:13.5px;color:var(--mut)}
+input,select,textarea,button{font:inherit;font-size:16px;color:var(--ink)}
+input[type=text],input[type=number],select,textarea{background:var(--bg);border:1px solid var(--grid);border-radius:6px;padding:8px 10px;min-height:44px}
+input[type=range]{width:min(320px,100%);min-height:44px;accent-color:var(--acc)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:8px 14px;min-height:44px;cursor:pointer;color:var(--ln)}
+.seg button[aria-pressed=true]{background:var(--ln);color:var(--bg)}
+.seg button[aria-pressed=true] .gs{color:var(--bg)}
+.chk{display:flex!important;grid-auto-flow:column;align-items:center;gap:6px!important;min-height:44px;color:var(--ink)!important;font-size:15px!important}
+.chk input{width:20px;height:20px;accent-color:var(--ln)}
+.out{font-size:15.5px;background:var(--paper);border-radius:6px;padding:10px 14px;margin-top:10px}
+.out b{color:var(--acc)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* quiz */
+.quiz{margin-top:24px;border:2px dashed var(--acc);border-radius:6px;padding:16px;background:var(--bg)}
+.quiz h3{margin:0 0 6px;color:var(--acc)}
+.qq{padding:12px 0;border-top:1px solid var(--grid)}
+.qq:first-of-type{border-top:0}
+.qq p{margin:0 0 8px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opts button{text-align:left;border:1px solid var(--grid);background:var(--paper);border-radius:6px;padding:9px 12px;min-height:44px;cursor:pointer;line-height:1.5}
+.opts button:hover:not(:disabled){border-color:var(--ln)}
+.opts button.right{border-color:var(--ok);background:var(--okbg)}
+.opts button.wrong{border-color:var(--acc);background:var(--nobg)}
+.opts button:disabled{cursor:default;color:var(--ink)}
+.fb{font-size:15px;margin-top:8px;padding:8px 12px;border-radius:6px;background:var(--paper)}
+.fb.y::before{content:"ถูกต้อง  ";font-weight:700;color:var(--ok)}
+.fb.n::before{content:"ยังไม่ถูก  ";font-weight:700;color:var(--acc)}
+.qs{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px;font-weight:600}
+.btn{border:1px solid var(--ln);background:var(--ln);color:var(--bg);border-radius:8px;padding:8px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ln)}
+.btn:disabled{opacity:.5;cursor:default}
+/* Q&A */
+.qa{background:light-dark(#1a3f8c,#132a55);color:#fff}
+.qa h2,.qa>.wrap>p{color:#fff}
+.qabox{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+@media(max-width:900px){.qabox{grid-template-columns:minmax(0,1fr)}}
+.chat{background:var(--bg);color:var(--ink);border-radius:8px;padding:16px;display:grid;gap:12px}
+.log{display:grid;gap:12px;max-height:560px;overflow:auto;padding-right:4px}
+.msg{padding:10px 14px;border-radius:8px;max-width:95%}
+.msg.u{background:var(--paper);justify-self:end;border:1px solid var(--grid)}
+.msg.a{border-left:3px solid var(--acc);background:var(--bg)}
+.msg.a p{margin:.3em 0}.msg.a ul{margin:.3em 0;padding-left:20px}
+.msg .who{font-size:12.5px;color:var(--mut);font-weight:600}
+.ask{display:grid;gap:8px}
+.ask textarea{width:100%;min-height:90px;resize:vertical}
+.ask .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sugg{display:flex;flex-wrap:wrap;gap:6px}
+.sugg button{border:1px solid var(--grid);background:var(--paper);border-radius:16px;padding:6px 12px;font-size:14px;cursor:pointer;min-height:40px}
+.side{background:var(--bg);color:var(--ink);border-radius:8px;padding:16px}
+.side input{width:100%}
+.hits{display:grid;gap:6px;margin-top:10px;max-height:470px;overflow:auto}
+.hit{border:1px solid var(--grid);border-radius:6px;padding:8px 10px;font-size:14.5px}
+.hit a{font-size:13px}
+.status{font-size:13.5px;color:var(--mut)}
+footer{font-size:14px;color:var(--mut)}
+.exam .qq p{font-weight:600}
+@media(max-width:600px){#hero{overflow-x:auto}#hero svg{min-width:680px}body{font-size:16px}.ln{font-size:40px}table{font-size:13.5px}td.sy{font-size:16px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--grid)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.2em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;white-space:normal;color:var(--mut);font-size:12.5px}.stack td:empty{display:none}}
+
+.ad{max-width:1240px;margin:18px auto;padding:0 max(5vw,16px)}
+.ad .ph{border:1px dashed var(--grid);border-radius:6px;min-height:100px;display:grid;place-items:center;color:var(--mut);font-size:13.5px;background:var(--paper)}
+.ad:empty{display:none}
+.support{background:var(--paper);border-top:1px solid var(--grid)}
+.sup{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:900px){.sup{grid-template-columns:minmax(0,1fr)}}
+.qr{background:var(--bg);border:2px solid var(--ln);border-radius:8px;padding:16px;text-align:center;max-width:320px}
+.qr img{width:220px;max-width:100%;height:auto;display:block;margin:0 auto 8px;background:#fff}
+.qr .miss{border:1px dashed var(--grid);padding:30px 10px;color:var(--mut);font-size:14px;border-radius:6px}
+.faq details{background:var(--bg);color:var(--ink);border-radius:8px;margin:0 0 8px;border:1px solid var(--grid)}
+.faq summary{cursor:pointer;padding:12px 16px;font-weight:600;min-height:44px;list-style-position:outside;margin-left:18px}
+.faq details[open] summary{border-bottom:1px solid var(--grid)}
+.faq .ans{padding:10px 16px 14px}.faq .ans p{margin:.3em 0}
+.faq .lt{font-size:12.5px;color:var(--mut);font-weight:500;margin-left:6px}
+.fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.fbar input{flex:1 1 260px}
+.fbar .btn.ghost{color:#fff;border-color:#fff}
+footer a{color:var(--ln)}
+
+.cc{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:3px solid var(--ln);box-shadow:0 -6px 24px rgba(0,0,0,.15);padding:16px max(5vw,16px)}
+.cc[hidden]{display:none}
+.cc .in{max-width:1240px;margin:0 auto;display:grid;gap:10px}
+.cc p{margin:0;max-width:none;font-size:15px}
+.cc .row{display:flex;flex-wrap:wrap;gap:8px}
+.cc .row .btn{flex:1 1 160px}
+.cc .opt{display:grid;gap:4px;padding:8px 0}.cc .opt[hidden]{display:none}
+.legal{font-size:13.5px}
+/* ===== blueprint theme ===== */
+:root{--bp:light-dark(#0d3b8e,#0a2457);--bp2:light-dark(#0a2f72,#071a40);--cy:#5fd3ff;--hot:#ff4d3d}
+h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
+.bpbg{background-color:var(--bp);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px);background-size:24px 24px,24px 24px,120px 120px,120px 120px}
+.hero{color:#fff;border:0;--ln:#eaf3ff;--ink:#ffffff;--bg:var(--bp);--mut:#bcd2f5;--grid:rgba(255,255,255,.35);--acc:var(--hot);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;height:80%;background:radial-gradient(closest-side,rgba(95,211,255,.25),transparent);pointer-events:none}
+.hero h1{font-size:clamp(36px,6vw,64px);font-weight:700;letter-spacing:-.01em;line-height:1.05}
+.hero h1 .en{color:var(--cy);font-weight:500;display:block;font-size:.5em;margin-top:6px}
+.hero .lead{color:#e3edff;font-size:clamp(17px,1.6vw,20px)}
+.hero .std{color:#bcd2f5}.hero .std b{color:#fff}
+.hero .sheet{--bg:var(--bp2);background:var(--bp2);box-shadow:0 0 0 6px var(--bp),0 0 0 7px rgba(255,255,255,.35),0 30px 60px rgba(0,0,0,.35)}
+.hero .cn circle{fill:#fff}
+.hero figcaption{color:#bcd2f5}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 14px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:17px}
+.cta .go{background:var(--hot);color:#fff;box-shadow:0 8px 20px rgba(255,77,61,.4)}
+.cta .go:hover{transform:translateY(-1px)}
+.cta .alt{border:2px solid #fff;color:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.stats span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:4px 14px;font-size:14.5px;color:#fff}
+.stats b{color:var(--cy);font-size:17px;margin-right:4px}
+.mapband{background:var(--paper)}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{display:grid;grid-template-columns:72px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--grid);border-radius:12px;padding:12px;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 26px rgba(13,59,142,.18);border-color:var(--bp)}
+.card .emb{grid-row:1/4;width:72px;height:72px;border-radius:8px;--ln:#eaf3ff;--ink:#fff;--bg:var(--bp);color:#eaf3ff;background-color:var(--bp);padding:6px}
+.card .cn2{font-size:12.5px;color:var(--acc);font-weight:600}
+.card b{font-size:17px;line-height:1.3}
+.card .ce{font-size:13px;color:var(--mut)}
+.lh{grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;color:#fff;padding:20px 22px;border-radius:14px;--ln:#eaf3ff;--ink:#fff;--bg:var(--bp);--mut:#bcd2f5;--grid:rgba(255,255,255,.35);margin-bottom:22px!important}
+.lh h2{color:#fff;margin:0}.lh .en{color:var(--cy)}
+.lh .ln{color:#fff;font-size:56px;text-align:center;line-height:.9}.lh .ln small{display:block;font-size:13px;font-weight:500;color:var(--cy);font-family:'IBM Plex Sans Thai',sans-serif}
+.lh .tag{color:#fff;border-color:rgba(255,255,255,.4)}.lh .tag.l1{color:#7dffb0;border-color:#7dffb0}.lh .tag.l3{color:#ffb4a8;border-color:#ffb4a8}.lh .tag.l2{color:var(--cy);border-color:var(--cy)}
+.lh .emb{width:110px;height:110px;color:#eaf3ff}
+@media(max-width:600px){.lh{grid-template-columns:auto minmax(0,1fr)!important;padding:16px}.lh .emb{display:none}.lh .ln{font-size:40px}}
+.quiz{border-color:var(--hot)}.quiz h3{color:var(--hot)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;color:var(--ln)" aria-hidden="true"><defs>
+<marker id="ar" viewBox="0 0 12 8" refX="12" refY="4" markerWidth="12" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8L12,4L0,7.2Z" fill="currentColor"/></marker>
+<marker id="arr" viewBox="0 0 12 8" refX="12" refY="4" markerWidth="12" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8L12,4L0,7.2Z" style="fill:var(--acc)"/></marker>
+<marker id="dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3.5" fill="currentColor"/></marker>
+<pattern id="hat" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="hat2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="8" stroke="currentColor" stroke-width="1"/></pattern>
+<pattern id="hat3" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1"/></pattern>
+</defs></svg>
+
+<header class="band hero bpbg">
+ <div class="wrap">
+  <div>
+   <h1>อ่านแบบเครื่องกลให้เป็น<br>ครบทุกสัญลักษณ์ <span class="en">Mechanical drawing symbols · จากพื้นฐานถึงมืออาชีพ</span></h1>
+   <p class="lead">14 บทเรียน จากชนิดของเส้นไปจนถึง GD&amp;T และสัญลักษณ์งานเชื่อม แต่ละบทมีภาพแบบประกอบ ขั้นตอนทีละข้อ เครื่องมือให้ลองเล่น และแบบทดสอบพร้อมเฉลย ติดตรงไหนดูคำถามที่พบบ่อยและช่องค้นหาสัญลักษณ์ท้ายหน้า</p>
+   <div class="cta"><a class="go" href="#L1">เริ่มเรียนฟรี บทที่ 1</a><a class="alt" href="#map">ดูบทเรียนทั้งหมด</a></div><div class="stats"><span><b>14</b>บทเรียน</span><span><b>72</b>ข้อสอบมีเฉลย</span><span><b>6</b>เครื่องมือลองเล่น</span><span><b>ฟรี</b>ไม่ต้องสมัคร</span></div><div class="std"><span>อ้างอิง</span><b>ISO 128-2/-3:2020</b><b>ISO 129-1:2018</b><b>ISO 1101:2017</b><b>ISO 5459</b><b>ISO 2692:2021</b><b>ISO 286-1:2010</b><b>ISO 21920-1:2021</b><b>ISO 6410-1</b><b>ISO 2553:2019</b><b>ISO 7200</b><b>ASME Y14.5-2018 (R2024)</b><b>AWS A2.4</b></div>
+  </div>
+  <figure class="sheet" style="padding:10px">
+   <div id="hero"></div>
+   <figcaption>แบบชิ้นงานเพลาขับที่รวมสัญลักษณ์จากเกือบทุกบท แตะวงกลมตัวเลขสีแดงเพื่อไปยังบทเรียนนั้น</figcaption>
+  </figure>
+ </div>
+</header>
+<div class="ad" data-slot="top"></div>
+<section class="band mapband" id="map"><div class="wrap"><h2>เส้นทางการเรียน 14 บท</h2><p>เรียงจากพื้นฐานไปถึงระดับมืออาชีพ เลือกเริ่มบทไหนก็ได้</p><div class="map" id="mapGrid"></div></div></section>
+<nav class="idx" aria-label="สารบัญบทเรียน"><div class="scroll" id="nav"></div></nav>
+<main id="lessons"></main>
+
+<section class="band exam" id="exam" style="border-top:1px solid var(--grid)">
+ <div class="wrap">
+  <h2>สอบรวมทุกบท <span class="en">(Final review)</span></h2>
+  <p>สุ่ม 20 ข้อจากทุกบทเรียน ทำได้ 80% ขึ้นไปถือว่าอ่านแบบเครื่องกลระดับใช้งานจริงได้แล้ว</p>
+  <div id="examBox"><button class="btn" id="examGo">เริ่มสอบรวม</button></div>
+ </div>
+</section>
+
+<section class="band qa" id="qa">
+ <div class="wrap">
+  <h2>คำถามที่พบบ่อย <span style="opacity:.75;font-weight:500">(FAQ)</span></h2>
+  <p>รวมคำถามที่ผู้เรียนถามบ่อย พิมพ์คำค้นเพื่อกรองคำถาม และค้นหาสัญลักษณ์จากเนื้อหาทั้งหมดได้พร้อมกัน</p>
+  <div class="fbar"><input type="text" id="find" placeholder="พิมพ์ เช่น MMC, H7, Ra, เชื่อมฉาก, มุมที่ 3" aria-label="ค้นหาคำถามและสัญลักษณ์"><button class="btn ghost" type="button" id="fall">แสดงทั้งหมด</button></div>
+  <div class="qabox">
+   <div class="faq" id="faq"></div>
+   <div class="side">
+    <h3 style="margin-top:0">สัญลักษณ์ที่ตรงกับคำค้น</h3>
+    <div class="hits" id="hits"></div>
+    <p class="status" id="askme" style="margin-top:12px"></p>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="ad" data-slot="bottom"></div>
+<section class="band support" id="support">
+ <div class="wrap sup">
+  <div>
+   <h2>สนับสนุนผู้จัดทำ</h2>
+   <p class="lead">เว็บนี้เปิดให้เรียนฟรี ถ้าบทเรียนช่วยงานหรือการเรียนของคุณ ร่วมสนับสนุนค่ากาแฟได้ตามสะดวก เงินสนับสนุนจะใช้เพิ่มบทเรียนและแบบฝึกหัดใหม่</p>
+   <p id="bmc"></p>
+   <p class="status">แชร์เว็บนี้ให้เพื่อนร่วมงานหรือนักศึกษา ก็เป็นการสนับสนุนที่ดีที่สุดเช่นกัน</p>
+  </div>
+  <div class="qr"><div id="qrBox"></div><b>สแกนพร้อมเพย์</b><div class="status" id="ppName"></div></div>
+ </div>
+</section>
+<footer class="band"><div class="wrap"><p><b id="cred"></b></p><p>เนื้อหา คำอธิบาย และภาพประกอบทั้งหมดในเว็บนี้จัดทำขึ้นใหม่เพื่อการศึกษา ไม่ได้คัดลอกข้อความหรือภาพจากเอกสารมาตรฐาน มาตรฐานอ้างถึงด้วยชื่อและเลขที่เท่านั้น อ้างอิงฉบับปัจจุบัน ณ ธันวาคม 2026 ตัวเลขในตารางเป็นค่าตัวอย่างเพื่อการเรียน งานจริงให้ตรวจกับเอกสารมาตรฐานฉบับเต็มที่ซื้อจากผู้จัดพิมพ์เสมอ</p><p class="legal">ISO, ASME, AWS, JIS, Google, AdSense, พร้อมเพย์ (PromptPay) และ Buy Me a Coffee เป็นชื่อหรือเครื่องหมายการค้าของเจ้าของแต่ละราย เว็บนี้ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากองค์กรเหล่านั้น</p><p><a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="terms.html">ข้อกำหนดการใช้งาน</a> · <a href="#" id="ccOpen">ตั้งค่าคุกกี้</a> <span id="contact"></span></p></div></footer>
+<div class="cc" id="cc" hidden role="dialog" aria-labelledby="ccT"><div class="in">
+ <p id="ccT"><b>เว็บนี้ใช้คุกกี้</b> คุกกี้ที่จำเป็นช่วยให้เว็บทำงานและจำคะแนนแบบทดสอบในเครื่องของคุณ ถ้าคุณยินยอม เราจะใช้คุกกี้วิเคราะห์ (Google Analytics) เพื่อนับผู้เข้าชม และคุกกี้โฆษณา (Google AdSense) เพื่อแสดงโฆษณาที่ช่วยให้เว็บเปิดฟรีได้ต่อไป อ่าน <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+ <div class="opt" id="ccOpt" hidden>
+  <label class="chk"><input type="checkbox" checked disabled>คุกกี้ที่จำเป็น (เปิดตลอด)</label>
+  <label class="chk"><input type="checkbox" id="ccA">คุกกี้วิเคราะห์ (Google Analytics)</label>
+  <label class="chk"><input type="checkbox" id="ccAd">คุกกี้โฆษณา (Google AdSense)</label>
+ </div>
+ <div class="row"><button class="btn" type="button" id="ccYes">ยอมรับทั้งหมด</button><button class="btn" type="button" id="ccNo">ปฏิเสธที่ไม่จำเป็น</button><button class="btn ghost" type="button" id="ccSet">ตั้งค่า</button><button class="btn ghost" type="button" id="ccSave" hidden>บันทึกการตั้งค่า</button></div>
+</div></div>
+<script>
+{
+/* ---------- drawing helpers ---------- */
+const SYM={
+ str:'<path d="M3 10H17"/>',
+ flat:'<path d="M2 14L7 6H18L13 14Z"/>',
+ circ:'<circle cx="10" cy="10" r="6"/>',
+ cyl:'<circle cx="10" cy="10" r="5"/><path d="M3 17L9.3 3.5M10.7 16.5L17 3"/>',
+ pline:'<path d="M3 14A7 7 0 0 1 17 14"/>',
+ psurf:'<path d="M3 14A7 7 0 0 1 17 14Z"/>',
+ par:'<path d="M4 16L9 4M11 16L16 4"/>',
+ perp:'<path d="M10 3V16M3 16H17"/>',
+ ang:'<path d="M3 16H17M3 16L15 6"/>',
+ pos:'<circle cx="10" cy="10" r="5"/><path d="M10 2V18M2 10H18"/>',
+ coax:'<circle cx="10" cy="10" r="3.5"/><circle cx="10" cy="10" r="7.5"/>',
+ sym:'<path d="M2 10H18M5 6H15M5 14H15"/>',
+ crun:'<path d="M5 16L10.7 9"/><path class="sf" d="M13.6 5.5L12.3 10.3L9.2 7.8Z"/>',
+ trun:'<path d="M3 16H9.5M3 16L8.7 9M9.5 16L15.2 9"/><path class="sf" d="M11.6 5.5L10.3 10.3L7.2 7.8ZM18.1 5.5L16.8 10.3L13.7 7.8Z"/>',
+ cbore:'<path d="M4 5V15H16V5"/>',
+ csink:'<path d="M3 5L10 15L17 5"/>',
+ depth:'<path d="M5 3H15M10 3V16M6 12L10 17L14 12"/>',
+ sq:'<rect x="4" y="4" width="12" height="12"/>',
+ arc:'<path d="M3 13A8 8 0 0 1 17 13"/>',
+ slope:'<path d="M3 15H17L3 7Z"/>',
+ taper:'<path d="M3 6L17 10L3 14Z"/>',
+ aa:'<circle cx="10" cy="10" r="6"/>',
+ ao:'<circle cx="10" cy="10" r="4"/><circle cx="10" cy="10" r="7.5"/>'
+};
+const sym=(n)=>'<svg class="gs" viewBox="0 0 20 20" aria-hidden="true">'+SYM[n]+'</svg>';
+const mod=(L)=>'<svg class="gs" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><text x="10" y="14" text-anchor="middle">'+L+'</text></svg>';
+const symG=(n,x,y)=>'<g class="gsg" transform="translate('+x+' '+y+')">'+SYM[n]+'</g>';
+const modG=(L,x,y)=>'<g class="gsg" transform="translate('+x+' '+y+')"><circle cx="10" cy="10" r="8"/><text x="10" y="14" text-anchor="middle">'+L+'</text></g>';
+/* token run: strings, {s:'pos'} symbols, {m:'M'} modifiers. returns {w,svg} */
+function run(toks,x,y){let svg='',cx=x;for(const t of toks){if(typeof t==='string'){svg+='<text x="'+cx+'" y="'+(y+5)+'">'+t+'</text>';cx+=t.length*7.4}else if(t.s){svg+=symG(t.s,cx,y-10);cx+=21}else if(t.m){svg+=modG(t.m,cx,y-10);cx+=20}}return{w:cx-x,svg}}
+/* feature control frame */
+function fcf(cells,x,y){let cx=x,svg='';const h=26;for(const c of cells){const toks=Array.isArray(c)?c:[c];const r=run(toks,0,0);const w=Math.max(26,Math.round(r.w+12));svg+='<rect x="'+cx+'" y="'+y+'" width="'+w+'" height="'+h+'" class="t" style="stroke-width:1.4"/>'+run(toks,cx+(w-r.w)/2,y+h/2).svg;cx+=w}return{w:cx-x,h,svg}}
+const fcfSVG=(cells)=>{const f=fcf(cells,1,1);return '<svg class="dw fcfi" viewBox="0 0 '+(f.w+2)+' 28" style="width:'+((f.w+2)/16)+'em">'+f.svg+'</svg>'};
+/* datum feature symbol: triangle on surface at (x,y); dir -1 = box above, 1 = box below */
+function datum(L,x,y,dir=-1){const a=y+dir*10,b=y+dir*26,by=dir<0?b-22:b;return '<path class="f" d="M'+(x-7)+' '+y+'H'+(x+7)+'L'+x+' '+a+'Z"/><path class="t" d="M'+x+' '+a+'V'+b+'"/><rect x="'+(x-11)+'" y="'+by+'" width="22" height="22" class="t" style="stroke-width:1.4"/><text x="'+x+'" y="'+(by+16)+'" text-anchor="middle" class="b">'+L+'</text>'}
+const num=(x,y,n,href)=>{const g='<g class="cn"><circle cx="'+x+'" cy="'+y+'" r="11"/><text x="'+x+'" y="'+(y+4.5)+'" text-anchor="middle">'+n+'</text></g>';return href?'<a href="'+href+'" aria-label="ไปบทที่ '+n+'">'+g+'</a>':g};
+const S=(vb,inner,label)=>'<svg class="dw" viewBox="'+vb+'" role="img" aria-label="'+(label||'')+'">'+inner+'</svg>';
+const L=(x1,y1,x2,y2,c,extra)=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" class="'+(c||'t')+'"'+(extra||'')+'/>';
+const AR=' marker-end="url(#ar)"',AR2=' marker-start="url(#ar)" marker-end="url(#ar)"',RAR=' marker-end="url(#arr)"';
+const T=(x,y,s,a,c)=>'<text x="'+x+'" y="'+y+'"'+(a?' text-anchor="'+a+'"':'')+(c?' class="'+c+'"':'')+'>'+s+'</text>';
+const R=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" class="'+(c||'k')+'"/>';
+const C=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" class="'+(c||'k')+'"/>';
+const cross=(x,y,a)=>L(x-a,y,x+a,y,'t c')+L(x,y-a,x,y+a,'t c');
+/* surface texture symbol: vertex (x,y), size u (short leg), type any|rem|no */
+function surf(x,y,u,type,opt){opt=opt||{};const s=Math.sin(Math.PI/3),c=0.5;const ax=x-u*c,ay=y-u*s,bx=x+2*u*c,by=y-2*u*s;let o='<path class="t" style="stroke-width:1.5" d="M'+ax+' '+ay+'L'+x+' '+y+'L'+bx+' '+by+(opt.line?'H'+(bx+opt.line):'')+'"/>';
+ if(type==='rem')o+=L(ax,ay,x+u*c,ay,'t','style="stroke-width:1.5"');
+ if(type==='no')o+=C(x,ay+u*0.2887*1.0+0,u*0.2887,'t');
+ if(opt.all)o+=C(bx,by,u*0.22,'t');return o}
+
+/* ---------- figures ---------- */
+const FIG={};
+FIG.hero=()=>{const cy=185;const seg=[[90,170,24],[170,182,20],[182,330,37.5],[330,380,58],[380,560,45],[560,700,37.5]];
+ let o='';
+ o+='<rect x="4" y="4" width="892" height="392" class="t" style="stroke-width:1.6"/>';
+ for(let i=1;i<6;i++)o+=L(i*150,4,i*150,12)+L(i*150,388,i*150,396);
+ o+=seg.map(s=>R(s[0],cy-s[2],s[1]-s[0],2*s[2])).join('');
+ o+='<rect x="420" y="'+(cy-46.5)+'" width="100" height="13" class="bgf"/><path class="k" d="M420 '+(cy-45)+'V'+(cy-33)+'H520V'+(cy-45)+'"/>';
+ o+=L(90,cy-20.5,170,cy-20.5)+L(90,cy+20.5,170,cy+20.5);
+ o+=L(66,cy,724,cy,'t c');
+ o+=L(255,cy-37.5,255,cy+37.5,'t',AR2)+'<text transform="rotate(-90 249 '+cy+')" x="249" y="'+cy+'" text-anchor="middle">Ø25 g6</text>';
+ o+=L(355,cy-58,355,cy+58,'t',AR2)+'<text transform="rotate(-90 349 '+(cy+20)+')" x="349" y="'+(cy+20)+'" text-anchor="middle">Ø40</text>';
+ o+=L(540,cy-45,540,cy+45,'t',AR2)+'<text transform="rotate(-90 534 '+cy+')" x="534" y="'+cy+'" text-anchor="middle">Ø30 k6</text>';
+ o+=L(650,cy-37.5,650,cy+37.5,'t',AR2)+'<text transform="rotate(-90 644 '+cy+')" x="644" y="'+cy+'" text-anchor="middle">Ø25 g6</text>';
+ o+=datum('A',255,cy+37.5,1)+datum('B',650,cy+37.5,1);
+ o+=L(150,96,128,cy-24,'t',AR)+L(150,96,250,96)+T(152,90,'M16×1.5-6g');
+ const f=fcf([[{s:'crun'}],['0.02'],['A-B']],392,62);o+=f.svg+L(404,88,404,cy-45,'t',AR);
+ o+=surf(212,cy-37.5,11,'rem',{line:44})+T(226,cy-44,'Ra 0.8','','');
+ o+=L(90,cy+26,90,335)+L(700,cy+40,700,335)+L(90,326,700,326,'t',AR2)+T(395,320,'200','middle');
+ o+=L(330,cy+60,330,300)+L(380,cy+60,380,300)+L(330,292,380,292,'t',AR2)+T(355,286,'25','middle');
+ o+='<g transform="translate(712 300)">'+R(0,0,176,88,'t')+L(0,30,176,30)+L(110,30,110,88)+T(8,21,'เพลาขับ (Drive shaft)','','b')+T(8,50,'มาตราส่วน 1:2','','s')+T(8,68,'ISO 8015','','s')+T(8,84,'ISO 2768-mK','','s')+'<g transform="translate(118 44) scale(.32)">'+projSym(0,0,1)+'</g></g>';
+ o+=num(746,cy,1,'#L1')+num(870,330,2,'#L2')+num(222,258,4,'#L4')+num(570,118,5,'#L5')+num(296,140,6,'#L6')+num(682,262,7,'#L7')+num(514,75,9,'#L9')+num(272,96,10,'#L10')+num(694,376,14,'#L14');
+ return S('0 0 900 400',o,'แบบเพลาขับพร้อมสัญลักษณ์')};
+
+function projSym(x,y,first){const tz=(ox)=>'<path class="k" d="M'+ox+' '+(y+50)+'L'+(ox+60)+' '+(y+35)+'V'+(y+95)+'L'+ox+' '+(y+80)+'Z"/>';const cc=(cx)=>C(cx,y+65,30)+C(cx,y+65,15)+L(cx-38,y+65,cx+38,y+65,'t c')+L(cx,y+28,cx,y+102,'t c');
+ return first?tz(x+10)+L(x+2,y+65,x+78,y+65,'t c')+cc(x+130):cc(x+40)+tz(x+100)+L(x+92,y+65,x+168,y+65,'t c')}
+FIG.proj=()=>S('0 0 420 150',projSym(10,0,1)+T(90,128,'มุมที่ 1 (First angle) · ISO E','middle','b')+projSym(230,0,0)+T(330,128,'มุมที่ 3 (Third angle) · ISO A','middle','b'),'สัญลักษณ์การฉายภาพ');
+
+FIG.lines=()=>{let o='';o+=R(80,130,240,100);o+=L(180,130,180,230,'t h')+L(220,130,220,230,'t h')+L(200,116,200,244,'t c');
+ o+=R(120,90,160,40,'t p');o+=L(80,234,80,272)+L(320,234,320,272)+L(80,264,320,264,'t',AR2)+T(200,258,'120','middle');
+ o+=R(370,130,80,100)+L(390,130,390,230,'t h')+L(430,130,430,230,'t h')+L(410,116,410,244,'t c');
+ o+=T(200,74,'ภาพด้านหน้า','middle','s')+T(410,112,'ภาพด้านข้าง','middle','s');
+ o+=num(58,180,1)+L(166,200,178,200,'t r')+num(154,200,2)+L(452,150,412,150,'t r')+num(466,150,3)+num(120,288,4)+num(298,102,5);
+ return S('0 0 520 300',o,'ตัวอย่างการใช้เส้น')};
+
+FIG.sec=()=>{let o='';o+=C(110,150,70)+C(110,150,35)+L(30,150,190,150,'t c')+L(110,78,110,222,'t c');
+ o+=L(110,60,110,80,'k')+L(110,220,110,240,'k')+L(110,62,84,62,'t',AR)+L(110,238,84,238,'t',AR)+T(78,56,'A','end','b')+T(78,252,'A','end','b');
+ o+=R(270,80,80,35,'ha')+R(270,185,80,35,'ha')+R(270,80,80,35,'k')+R(270,185,80,35,'k')+L(270,115,270,185,'k')+L(350,115,350,185,'k')+L(258,150,362,150,'t c');
+ o+=T(310,66,'A–A','middle','b')+T(110,282,'ภาพด้านหน้า + แนวตัด','middle','s')+T(310,282,'ภาพตัดเต็ม (full section)','middle','s');
+ return S('0 0 440 295',o,'ภาพตัดบุช')};
+FIG.hatch=()=>{let o='';o+=R(40,40,360,50,'hb')+R(40,170,360,50,'hb')+R(40,90,360,25,'ha')+R(40,145,360,25,'ha');
+ o+=R(40,40,360,50)+R(40,170,360,50)+R(40,90,360,25)+R(40,145,360,25)+R(20,115,400,30)+L(10,130,430,130,'t c');
+ o+=L(330,60,380,20,'t r')+T(384,18,'ตัวเรือน: ลาย 135°','','ra')+L(300,102,330,250,'t r')+T(270,262,'บุช: ลาย 45°','','ra')+L(120,130,90,250,'t r')+T(40,262,'เพลา: ไม่ตัดตามยาว','','ra');
+ return S('0 0 520 270',o,'ลายตัดชิ้นส่วนประกอบ')};
+
+FIG.dim=()=>{let o='';o+='<path class="k" d="M60 250H360V110A30 30 0 0 0 330 80H60Z"/>';
+ o+=C(160,165,30)+cross(160,165,42)+C(290,190,12)+C(290,190,20,'t')+cross(290,190,28);
+ o+=L(215,110,181.2,143.8,'t',AR)+L(215,110,262,110)+T(218,104,'Ø20 H7');
+ o+=L(330,110,351.2,88.8,'t',AR)+L(351.2,88.8,372,68)+L(372,68,400,68)+T(374,62,'R10');
+ o+=L(374,150,304.5,175.5,'t',AR)+L(374,150,532,150);const r1=run(['2× Ø6.6 ',{s:'cbore'},'Ø11 ',{s:'depth'},'6.4'],376,140);o+=r1.svg;
+ o+=L(60,254,60,306)+L(160,200,160,284)+L(290,213,290,306)+L(60,276,160,276,'t',AR2)+T(110,270,'30','middle')+L(60,298,290,298,'t',AR2)+T(175,292,'70','middle');
+ o+=L(56,80,24,80)+L(56,250,24,250)+L(34,80,34,250,'t',AR2)+'<text transform="rotate(-90 28 165)" x="28" y="165" text-anchor="middle">50</text>';
+ return S('0 0 540 315',o,'ตัวอย่างการบอกขนาด')};
+FIG.term=()=>{let o='';const y=30;o+=L(20,y,110,y,'t',AR)+T(65,62,'ลูกศรทึบ','middle','s');
+ o+=L(150,y,240,y)+'<path class="t" d="M228 24L240 30L228 36"/>'+T(195,62,'ลูกศรเปิด','middle','s');
+ o+=L(280,y,370,y)+L(364,38,376,22)+L(370,16,370,44)+T(325,62,'ขีดเฉียง','middle','s');
+ o+='<circle cx="410" cy="30" r="4" class="f"/>'+C(410,30,4,'t')+L(410,y,500,y,'t',AR)+T(455,62,'จุดเริ่ม (origin)','middle','s');
+ return S('0 0 520 72',o,'ปลายเส้นบอกขนาด')};
+
+FIG.surfAnat=()=>{let o=surf(80,150,48,'rem',{line:160,all:true});o+=L(20,150,200,150,'k');
+ o+=T(136,58,'c','','b')+T(150,58,'วิธีการผลิต เช่น ground','','s')+T(136,90,'a','','b')+T(150,90,'ข้อกำหนดหลัก เช่น Ra 0.8','','s')+T(136,112,'b','','b')+T(150,112,'ข้อกำหนดที่สอง','','s')+T(100,144,'d','','b')+T(114,144,'= ทิศรอยผิว (lay)','','s')+T(28,136,'e','','b')+T(10,182,'e = เผื่อตัดเฉือน','','s');
+ return S('0 0 380 195',o,'ตำแหน่งข้อกำหนดบนสัญลักษณ์ผิวงาน')};
+FIG.surf3=()=>{let o='';const it=[['any','พื้นฐาน (basic)'],['rem','ต้องตัดเนื้อ (MRR)'],['no','ห้ามตัดเนื้อ (NMR)']];
+ it.forEach((v,i)=>{const x=70+i*140;o+=surf(x,90,22,v[0],{line:34})+L(x-50,90,x+60,90,'t')+T(x+10,118,v[1],'middle','s')});
+ return S('0 0 440 130',o,'สัญลักษณ์ผิวงาน 3 แบบ')};
+
+FIG.dfs=()=>{let o='';o+=R(40,60,200,80)+datum('A',140,140,1)+T(140,215,'ดาตั้มบนผิว (surface)','middle','s');
+ o+=R(300,60,160,80)+L(290,100,470,100,'t c')+L(360,60,360,140,'t',AR2)+'<text transform="rotate(-90 354 80)" x="354" y="80" text-anchor="middle">Ø30</text>'+datum('B',360,140,1)+T(380,215,'ดาตั้มเป็นแกน (วางแนวเส้นบอกขนาด)','middle','s');
+ return S('0 0 520 225',o,'สัญลักษณ์ดาตั้ม')};
+FIG.drf=()=>{let o='';o+='<path class="k" d="M120 200L300 200L380 150L200 150Z"/><path class="t" d="M120 200V120L200 70H380V150M200 150V70M300 200V120L380 70M120 120H300"/>';
+ o+='<path class="t" d="M60 230L320 230L440 160L180 160Z" style="stroke-dasharray:4 3"/>'+T(450,170,'A (3 จุด)','','ra');
+ [[180,215],[300,215],[330,180]].forEach(p=>o+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" class="rf"/>');
+ o+='<path class="t" d="M80 220V100L170 46" style="stroke-dasharray:4 3"/>'+T(28,90,'B (2 จุด)','','ra');
+ [[100,175],[100,135]].forEach(p=>o+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" class="rf"/>');
+ o+='<circle cx="350" cy="100" r="5" class="rf"/>'+T(392,96,'C (1 จุด)','','ra')+L(388,98,356,100,'t r');
+ return S('0 0 520 250',o,'ระบบอ้างอิงดาตั้ม 3-2-1')};
+FIG.fcfAnat=()=>{const f=fcf([[{s:'pos'}],['Ø0.1',{m:'M'}],['A'],['B'],['C']],20,40);let o=f.svg;
+ o+=L(33,66,33,100,'t r')+T(20,116,'① ชนิดข้อกำหนด','','ra')+L(85,66,170,132,'t r')+T(150,150,'② ค่าพิกัด + Ø + ตัวปรับ','','ra')+L(152,66,230,100,'t r')+L(176,66,230,100,'t r')+L(198,66,230,100,'t r')+T(234,104,'③ ดาตั้มลำดับ 1, 2, 3','','ra');
+ return S('0 0 420 170',o,'กรอบควบคุม')};
+
+FIG.thread=()=>{let o='';o+='<path class="k" d="M45 40H220M45 100H220M40 45V95M40 45L45 40M40 95L45 100"/>'+L(180,40,180,100,'k')+L(40,45,180,45)+L(40,95,180,95)+L(30,70,232,70,'t c');
+ o+=C(470,70,30)+'<path class="t" d="M495 70A25 25 0 1 1 470 45"/>'+cross(470,70,40);
+ o+=T(130,24,'เกลียวนอก (external)','middle','b');
+ o+='<rect x="40" y="160" width="180" height="120" class="ha"/><path class="bgf" d="M105 158V250L130 265L155 250V158Z"/>';
+ o+='<path class="k" d="M105 160H40V280H220V160H155"/>'+'<path class="k" d="M105 160V250L130 265L155 250V160"/>'+L(100,160,100,230)+L(160,160,160,230)+L(100,230,160,230,'k')+L(130,150,130,276,'t c');
+ o+=C(505,215,25)+'<path class="t" d="M535 215A30 30 0 1 1 505 185"/>'+cross(505,215,40);
+ o+=T(130,152,'เกลียวใน ภาพตัด (internal, section)','middle','b');
+ o+=L(240,45,182,45,'t r')+T(244,49,'ท้องเกลียว: เส้นบาง','','ra')+L(240,30,182,40,'t r')+T(244,30,'ยอดเกลียว: เส้นหนา','','ra');
+ o+=L(246,186,162,200,'t r')+T(250,190,'เส้นบาง = Ø ใหญ่ (ท้องเกลียว)','','ra')+L(246,246,157,240,'t r')+T(250,250,'เส้นหนา = Ø เล็ก (ยอดเกลียว)','','ra')+T(250,268,'ลายตัดลากถึงเส้นหนา','','s');
+ return S('0 0 560 290',o,'การเขียนเกลียว')};
+
+FIG.bolt=()=>{let o='';
+ o+=R(100,110,102,40,'ha')+R(238,110,102,40,'ha')+R(100,150,102,40,'hb')+R(238,150,102,40,'hb');
+ o+=R(100,110,102,40)+R(238,110,102,40)+R(100,150,102,40)+R(238,150,102,40);
+ o+=R(204,110,32,140)+'<path class="bgf" d="M205 111H235V249H205Z"/>'+'<path class="k" d="M204 110V246L208 250H232L236 246V110"/>';
+ o+=L(204,175,236,175,'k')+L(208,175,208,190)+L(232,175,232,190)+L(208,222,208,250)+L(232,222,232,250);
+ o+=R(188,88,64,22)+L(204,88,204,110)+L(236,88,236,110);
+ o+=R(180,190,80,6)+R(188,196,64,26)+L(204,196,204,222)+L(236,196,236,222);
+ o+=L(220,74,220,262,'t c');
+ o+=L(252,99,300,60,'t r')+T(304,58,'สลักเกลียว ISO 4014 – M12×80 – 8.8','','ra')+T(304,76,'(ไม่ตัดตามยาว)','','s');
+ o+=L(258,193,300,206,'t r')+T(304,210,'แหวนรอง ISO 7089 – 12','','ra');
+ o+=L(252,214,300,238,'t r')+T(304,242,'น็อต ISO 4032 – M12 – 8','','ra');
+ o+=L(130,130,60,40,'t r')+T(10,32,'แผ่นที่ 1 ลาย 45°','','ra')+L(130,170,60,270,'t r')+T(10,284,'แผ่นที่ 2 ลาย 135°','','ra');
+ return S('0 0 560 295',o,'การยึดด้วยสลักเกลียว')};
+
+FIG.spring=()=>{let o='';const n=8,x0=40,p=28,yt=50,yb=110;
+ for(let i=0;i<n;i++){const x=x0+i*p;o+='<circle cx="'+x+'" cy="'+yt+'" r="6" class="f"/><circle cx="'+(x+p/2)+'" cy="'+yb+'" r="6" class="f"/>'+L(x,yt-6,x+p/2,yb-6,'t')+L(x,yt+6,x+p/2,yb+6,'t')}
+ o+=L(28,80,x0+n*p+6,80,'t c')+T(150,140,'ภาพตัดสปริงขด (section)','middle','s');
+ let z='M300 80';for(let i=0;i<8;i++)z+='L'+(310+i*22)+' '+(i%2?100:60);z+='L486 80';o+='<path class="k" d="'+z+'"/>'+T(395,140,'แบบย่อ (simplified)','middle','s');
+ return S('0 0 520 150',o,'การเขียนสปริง')};
+FIG.bear=()=>{let o='';o+=R(60,40,300,40,'hb')+R(60,200,300,40,'hb')+R(60,40,300,40)+R(60,200,300,40)+R(30,120,360,40)+L(20,140,400,140,'t c');
+ [[170,80],[170,160]].forEach(p=>{o+='<rect x="'+p[0]+'" y="'+p[1]+'" width="80" height="40" class="k" style="fill:var(--bg)"/>'+L(p[0]+40,p[1]+8,p[0]+40,p[1]+32,'k')+L(p[0]+20,p[1]+20,p[0]+60,p[1]+20,'k')});
+ o+=L(250,100,300,10,'t r')+T(304,16,'ตลับลูกปืนแบบย่อ ISO 8826-1','','ra');
+ return S('0 0 520 250',o,'ตลับลูกปืนแบบย่อ')};
+
+FIG.tjoint=()=>{let o='';o+=R(40,170,320,30)+R(185,50,30,120)+'<path class="rf" d="M185 170V150L165 170Z"/><path class="rf" style="opacity:.45" d="M215 170V150L235 170Z"/>';
+ o+=L(100,100,175,160,'t',AR)+T(30,94,'ด้านลูกศร (arrow side)','','ra')+T(250,140,'ด้านตรงข้าม (other side)','','s');
+ return S('0 0 400 215',o,'ด้านลูกศรและด้านตรงข้าม')};
+
+FIG.title=()=>{let o='';const X=20,W=520;
+ const rows=[['3','ลิ่มขนาน 8×7×40','1','C45','ISO 773'],['2','ตลับลูกปืน 6205-2RS','2','–','ISO 15'],['1','เพลาขับ','1','S45C','MD-2026-014']];
+ const cx=[X,X+50,X+260,X+310,X+400,X+W];
+ rows.forEach((r,i)=>{const y=20+i*24;o+=R(X,y,W,24,'t');r.forEach((t,j)=>o+=T(cx[j]+6,y+17,t,'','s'))});
+ const hy=92;o+=R(X,hy,W,26,'t');['ลำดับ','ชื่อชิ้นส่วน (Description)','จำนวน','วัสดุ','มาตรฐาน/เลขแบบ'].forEach((t,j)=>o+=T(cx[j]+6,hy+18,t,'','b'));
+ cx.slice(1,5).forEach(x=>o+=L(x,20,x,118));
+ const ty=118;o+=R(X,ty,W,130,'k');
+ o+=L(X+170,ty,X+170,ty+130)+L(X+380,ty,X+380,ty+130)+L(X,ty+44,X+170,ty+44)+L(X,ty+88,X+170,ty+88)+L(X+380,ty+44,X+W,ty+44)+L(X+380,ty+88,X+W,ty+88)+L(X+170,ty+70,X+380,ty+70);
+ o+=T(X+6,ty+16,'เขียน (Created by)','','s')+T(X+6,ty+36,'ก. ตัวอย่าง · 10/12/2026')+T(X+6,ty+60,'ตรวจ (Checked by)','','s')+T(X+6,ty+80,'ข. ตัวอย่าง')+T(X+6,ty+104,'อนุมัติ (Approved by)','','s')+T(X+6,ty+124,'ค. ตัวอย่าง');
+ o+=T(X+178,ty+16,'ชื่อแบบ (Title)','','s')+T(X+178,ty+44,'เพลาขับ / Drive shaft','','b')+T(X+178,ty+64,'แบบชิ้นงาน (Detail drawing)','','s')+T(X+178,ty+90,'ISO 8015 · ISO 2768-mK','','s')+T(X+178,ty+110,'หน่วย mm · 1:1','','s');
+ o+='<g transform="translate('+(X+320)+' '+(ty+94)+') scale(.3)">'+projSym(0,0,1)+'</g>';
+ o+=T(X+386,ty+16,'เลขที่แบบ (Ident. no.)','','s')+T(X+386,ty+36,'MD-2026-014','','b')+T(X+386,ty+60,'แก้ไข (Rev.)','','s')+T(X+386,ty+80,'B')+T(X+450,ty+60,'แผ่น (Sheet)','','s')+T(X+450,ty+80,'1/1')+T(X+386,ty+104,'เจ้าของ (Legal owner)','','s')+T(X+386,ty+124,'บริษัทตัวอย่าง');
+ return S('0 0 560 260',o,'ตารางรายการแบบและรายการชิ้นส่วน')};
+
+/* GD&T tolerance zone mini drawings */
+const wav=(x1,x2,y,a)=>{let d='M'+x1+' '+y;for(let x=x1;x<=x2;x+=10)d+='Q'+(x+5)+' '+(y+((x/10)%2?a:-a))+' '+(x+10)+' '+y;return d};
+const ZONE={
+ str:()=>L(30,60,210,60,'t r h')+L(30,90,210,90,'t r h')+'<path class="k" d="'+wav(30,200,75,6)+'"/>'+L(220,60,220,90,'t',AR2)+T(226,80,'t'),
+ flat:()=>'<path class="t r h" d="M30 100L80 60H220L170 100Z"/><path class="t r h" d="M30 80L80 40H220L170 80Z"/><path class="k" d="M40 90Q90 70 120 80T200 60"/>'+L(228,40,228,60,'t',AR2)+T(232,55,'t'),
+ circ:()=>C(120,70,50,'t r h')+C(120,70,38,'t r h')+'<path class="k" d="M164 70C164 102 142 116 118 114 92 116 76 96 76 70 78 44 96 26 122 28 146 26 164 44 164 70Z"/>'+L(158,70,170,70,'t')+T(176,74,'t (รัศมี)'),
+ cyl:()=>'<ellipse cx="60" cy="70" rx="14" ry="44" class="t r h"/><ellipse cx="200" cy="70" rx="14" ry="44" class="t r h"/><ellipse cx="60" cy="70" rx="10" ry="32" class="t r h"/>'+L(60,26,200,26,'t r h')+L(60,114,200,114,'t r h')+L(60,38,200,38,'t r h')+L(60,102,200,102,'t r h')+'<path class="k" d="M60 32Q130 28 200 34M60 108Q130 104 200 108"/>',
+ pline:()=>'<path class="t r h" d="M30 100Q120 10 210 100"/><path class="t r h" d="M30 120Q120 30 210 120"/><path class="k" d="M30 110Q75 64 120 62T210 110"/>'+T(120,134,'โปรไฟล์จริงจาก TED','middle','s'),
+ psurf:()=>'<path class="t r h" d="M30 100Q120 10 210 100"/><path class="t r h" d="M30 120Q120 30 210 120"/><path class="k" d="M30 110Q75 64 120 62T210 110"/>'+T(120,134,'ใช้ทั้งพื้นผิว (3 มิติ)','middle','s'),
+ par:()=>R(30,100,190,20,'hb')+L(30,100,220,100,'k')+L(30,50,220,50,'t r h')+L(30,70,220,70,'t r h')+'<path class="k" d="'+wav(30,210,60,5)+'"/>'+L(228,50,228,70,'t',AR2)+T(232,64,'t')+T(60,92,'ดาตั้ม A','','s'),
+ perp:()=>R(20,110,200,16,'hb')+L(20,110,220,110,'k')+L(110,20,110,110,'t r h')+L(135,20,135,110,'t r h')+'<path class="k" d="M122 110Q116 80 126 60T122 22"/>'+L(110,14,135,14,'t',AR2)+T(140,16,'t')+T(30,104,'ดาตั้ม A','','s'),
+ ang:()=>R(20,110,200,16,'hb')+L(20,110,220,110,'k')+L(80,110,160,30,'t r h')+L(100,110,180,30,'t r h')+'<path class="k" d="M90 110Q120 76 170 30"/>'+'<path class="t" d="M50 110A30 30 0 0 0 58 89"/>'+T(32,96,'α (TED)','','s'),
+ pos:()=>L(20,120,220,120,'k')+L(20,20,20,120,'k')+L(20,140,140,140,'t',AR2)+'<rect x="66" y="130" width="34" height="18" class="t"/>'+T(83,144,'30','middle')+C(140,60,18,'t r h')+cross(140,60,26)+'<circle cx="146" cy="54" r="3.5" class="rf"/>'+T(170,40,'Ø t','','ra'),
+ coax:()=>L(20,70,220,70,'t c')+L(20,56,220,56,'t r h')+L(20,84,220,84,'t r h')+L(30,74,210,64,'k')+T(30,110,'แกนดาตั้ม A + โซน Ø t','','s'),
+ sym:()=>L(20,70,220,70,'t c')+L(20,60,220,60,'t r h')+L(20,80,220,80,'t r h')+L(30,66,210,74,'k')+T(30,110,'ระนาบกลางดาตั้ม ± t/2','','s'),
+ crun:()=>R(40,50,140,40,'k')+L(20,70,200,70,'t c')+'<path class="t" d="M110 30l-6 6M110 30v18"/>'+R(98,8,24,22,'t')+'<path class="t" d="M190 60a12 12 0 1 1 0 20"'+AR+'/>'+T(30,122,'วัดทีละหน้าตัด หมุนรอบแกนดาตั้ม','','s'),
+ trun:()=>R(40,50,140,40,'k')+L(20,70,200,70,'t c')+R(98,8,24,22,'t')+L(110,30,110,48,'t')+L(70,20,160,20,'t r',RAR)+'<path class="t" d="M190 60a12 12 0 1 1 0 20"'+AR+'/>'+T(30,122,'เลื่อนเกจตลอดผิวขณะหมุน','','s')
+};
+
+/* view-layout widget drawing */
+function views(first){const blk=(x,y)=>'<path class="k" d="M'+x+' '+(y+80)+'H'+(x+120)+'V'+(y+50)+'H'+(x+40)+'V'+y+'H'+x+'Z"/>';
+ const top=(x,y)=>R(x,y,120,60)+L(x+40,y,x+40,y+60,'k');
+ const side=(x,y,hid)=>R(x,y,60,80)+L(x,y+50,x+60,y+50,hid?'t h':'k');
+ let o='';
+ if(first){o+=blk(70,40)+T(130,30,'ด้านหน้า (Front)','middle','s')+top(70,170)+T(130,250,'ด้านบน วางใต้ภาพหน้า','middle','s')+side(240,40,1)+T(270,140,'ซ้าย วางขวา','middle','s')+'<g transform="translate(330 170) scale(.4)">'+projSym(0,0,1)+'</g>'}
+ else{o+=top(70,20)+T(130,98,'ด้านบน วางเหนือภาพหน้า','middle','s')+blk(70,130)+T(130,232,'ด้านหน้า (Front)','middle','s')+side(240,130,0)+T(270,232,'ขวา วางขวา','middle','s')+'<g transform="translate(330 20) scale(.4)">'+projSym(0,0,0)+'</g>'}
+ return S('0 0 420 260',o,first?'การจัดวางมุมที่ 1':'การจัดวางมุมที่ 3')}
+/* chapter emblems (viewBox 0 0 120 120) */
+const big=(n)=>'<g class="gsg" transform="translate(20 20) scale(4)" style="stroke-width:.55">'+SYM[n]+'</g>';
+const EMB={
+ L1:()=>L(14,32,106,32,'k')+L(14,60,106,60,'t h','style="stroke-width:2"')+L(14,88,106,88,'t c','style="stroke-width:2"'),
+ L2:()=>'<g transform="translate(6 22) scale(.64)">'+projSym(0,0,1)+'</g>',
+ L3:()=>C(60,60,42,'ha')+C(60,60,42)+'<circle cx="60" cy="60" r="18" class="bgf"/>'+C(60,60,18)+L(8,60,112,60,'t c'),
+ L4:()=>C(56,66,30)+cross(56,66,40)+L(98,18,77,45,'t',AR)+L(98,18,116,18)+T(96,14,'Ø','','b'),
+ L5:()=>L(8,64,112,64,'t c')+R(20,30,32,34,'ha')+R(20,30,32,34)+R(68,70,32,24,'hb')+R(68,70,32,24,'k r'),
+ L6:()=>surf(42,96,24,'rem',{line:44})+L(8,96,112,96,'k')+T(72,80,'Ra','','b'),
+ L7:()=>fcf([[{s:'pos'}],['Ø.1'],['A']],8,46).svg,
+ L8:()=>big('flat'),
+ L9:()=>big('pos'),
+ L10:()=>'<path class="k" d="M18 38H108M18 82H108M14 42V78M14 42L18 38M14 78L18 82"/>'+L(14,44,84,44)+L(14,76,84,76)+L(84,38,84,82,'k')+L(8,60,112,60,'t c'),
+ L11:()=>'<path class="k" d="M60 14L100 37V83L60 106L20 83V37Z"/>'+C(60,60,22)+'<path class="t" d="M82 60A22 22 0 1 1 60 38"/>',
+ L12:()=>{let p=[];const z=12,ra=46,rf=36,t=2*Math.PI/z;for(let i=0;i<z;i++){const a=i*t;[[rf,a-.25*t],[ra,a-.11*t],[ra,a+.11*t],[rf,a+.25*t]].forEach(q=>p.push((60+q[0]*Math.cos(q[1])).toFixed(1)+' '+(60+q[0]*Math.sin(q[1])).toFixed(1)))}return '<path class="k" d="M'+p.join('L')+'Z"/>'+C(60,60,41,'t c')+C(60,60,10)},
+ L13:()=>L(40,62,108,62,'k')+L(40,62,10,100,'t',AR)+'<path class="k" style="stroke-width:2" d="M66 62V40L88 62Z"/>'+C(40,62,6,'t'),
+ L14:()=>R(10,30,100,60)+L(10,50,110,50)+L(60,50,60,90)+L(60,70,110,70)+L(10,70,60,70)
+};
+const emb=(id)=>'<svg class="dw emb" viewBox="0 0 120 120" aria-hidden="true">'+EMB[id]()+'</svg>';
+
+/* ---------- lessons ---------- */
+const LV=['','พื้นฐาน','กลาง','มืออาชีพ'];
+const LS=[
+{id:'L1',t:'เส้นและชนิดของเส้น',en:'Lines and line types',lvl:1,std:'ISO 128-2:2020',
+ intro:'เส้นคือไวยากรณ์ของแบบ ความหนาและลวดลายของเส้นบอกช่างว่าสิ่งที่เห็นคือขอบจริง ขอบที่ซ่อนอยู่ แกนกลาง หรือเพียงเส้นบอกขนาด มาตรฐาน ISO 128-2 ใช้ความหนาสองระดับในอัตรา 2:1 คือเส้นหนา (wide) กับเส้นบาง (narrow)',
+ steps:['เลือกชุดความหนาจากอนุกรมมาตรฐาน 0.13, 0.18, 0.25, 0.35, 0.5, 0.7, 1, 1.4, 2 mm โดยให้หนา:บาง = 2:1 เช่น 0.5/0.25 สำหรับกระดาษ A3–A4 หรือ 0.7/0.35 สำหรับ A1–A0',
+  'เขียนขอบและเส้นรอบรูปที่มองเห็น (visible outline) ด้วยเส้นเต็มหนา 01.2 ก่อน เพราะเป็นโครงหลักของภาพ',
+  'เพิ่มขอบที่มองไม่เห็นด้วยเส้นประบาง 02.1 เฉพาะที่ช่วยให้เข้าใจรูปร่าง ถ้าใส่แล้วรกให้ใช้ภาพตัดแทน',
+  'ลากเส้นศูนย์กลาง 04.1 ให้เริ่มและจบด้วยขีดยาว ตัดกันที่ขีดยาว และยื่นเลยขอบรูปเล็กน้อย (ราว 2–3 mm)',
+  'เขียนเส้นช่วย (extension line) และเส้นบอกขนาด (dimension line) ด้วยเส้นเต็มบาง 01.1 เว้นช่องเล็กน้อยจากขอบชิ้นงาน',
+  'ถ้าเส้นสองชนิดทับกัน ให้เขียนตามลำดับความสำคัญ: ขอบมองเห็น › ขอบซ่อน › แนวตัด › เส้นศูนย์กลาง › เส้นแนวจุดศูนย์ถ่วง › เส้นฉาย'],
+ figs:[{f:'lines',cap:'① เส้นเต็มหนา ขอบมองเห็น ② เส้นประบาง ขอบซ่อนของรู ③ เส้นขีดยาวสลับจุดบาง แกนรู ④ เส้นบอกขนาดและเส้นช่วย (เต็มบาง) ⑤ เส้นขีดยาวสลับสองจุด ชิ้นส่วนข้างเคียง'}],
+ lineTable:true,
+ notes:[{t:'ข้อผิดพลาดที่พบบ่อย',i:['ให้เส้นศูนย์กลางตัดกันที่ช่องว่างหรือจุด ต้องตัดกันที่ขีดยาวเสมอ','ใช้เส้นขอบชิ้นงานเป็นเส้นบอกขนาด หรือใช้เส้นศูนย์กลางต่อเป็นเส้นบอกขนาด','ความหนาเส้นใกล้กันจนแยกไม่ออกเมื่อพิมพ์ย่อ ต้องรักษาอัตรา 2:1']}],
+ quiz:[
+ {q:'ขอบชิ้นงานที่มองเห็นได้ใช้เส้นชนิดใด',o:['01.1 เส้นเต็มบาง','01.2 เส้นเต็มหนา','02.1 เส้นประบาง','04.1 เส้นขีดยาวสลับจุดบาง'],a:1,e:'ISO 128-2 กำหนดให้ขอบและเส้นรอบรูปที่มองเห็นใช้เส้นเต็มหนา 01.2'},
+ {q:'อัตราส่วนความหนาเส้นหนาต่อเส้นบางตาม ISO 128-2 คือเท่าใด',o:['1:1','3:2','2:1','4:1'],a:2,e:'มาตรฐานใช้สองความหนาในอัตรา 2:1 เช่น 0.5 กับ 0.25 mm'},
+ {q:'ตำแหน่งสุดทางของคันโยกที่เคลื่อนที่ได้ควรเขียนด้วยเส้นใด',o:['เส้นประบาง','เส้นขีดยาวสลับจุดหนา','เส้นขีดยาวสลับสองจุดบาง','เส้นซิกแซก'],a:2,e:'05.1 เส้นขีดยาวสลับสองจุดบาง (phantom line) ใช้กับตำแหน่งสุดทาง ชิ้นส่วนข้างเคียง และรูปร่างก่อนขึ้นรูป'},
+ {q:'เส้นขอบที่มองเห็นทับกับเส้นศูนย์กลางพอดี ควรเขียนเส้นใด',o:['เส้นศูนย์กลาง','ขอบที่มองเห็น','เขียนทั้งสองซ้อนกัน','เส้นประ'],a:1,e:'ลำดับความสำคัญ: ขอบมองเห็นมาก่อนทุกชนิด'},
+ {q:'เส้นศูนย์กลางของวงกลมสองเส้นควรตัดกันที่ใด',o:['ที่จุด','ที่ช่องว่าง','ที่ขีดยาว','ตรงไหนก็ได้'],a:2,e:'เส้นศูนย์กลางต้องตัดกันที่ขีดยาว เพื่อให้ระบุจุดศูนย์กลางได้แน่นอน'}]},
+
+{id:'L2',t:'การฉายภาพและสัญลักษณ์มุมมอง',en:'Projection and view symbols',lvl:1,std:'ISO 128-3:2020 · ISO 5456-2',
+ intro:'ภาพฉายตั้งฉาก (orthographic projection) แสดงชิ้นงานสามมิติด้วยภาพสองมิติหลายภาพ สัญลักษณ์การฉายภาพในตารางรายการแบบบอกว่าภาพแต่ละภาพถูกจัดวางตามระบบมุมที่ 1 หรือมุมที่ 3 อ่านผิดระบบเท่ากับสร้างชิ้นงานกลับด้าน',
+ steps:['หาสัญลักษณ์กรวยตัดในตารางรายการแบบก่อนอ่านภาพใด ๆ ถ้าวงกลมอยู่ขวาของรูปสี่เหลี่ยมคางหมูคือมุมที่ 1 ถ้าอยู่ซ้ายคือมุมที่ 3',
+  'เลือกภาพด้านหน้า (front view) ให้เห็นรูปร่างชัดที่สุดและมีเส้นประน้อยที่สุด วางชิ้นงานในท่าใช้งานหรือท่าผลิต',
+  'มุมที่ 1 (ISO E, ยุโรปและเอเชียส่วนใหญ่): ภาพด้านบนวางใต้ภาพหน้า ภาพมองจากซ้ายวางทางขวา',
+  'มุมที่ 3 (ISO A, ASME และ JIS): ภาพด้านบนวางเหนือภาพหน้า ภาพมองจากขวาวางทางขวา',
+  'ภาพทุกภาพต้องเรียงตรงแนวกัน ความสูงในภาพหน้าและภาพข้างเท่ากัน ความกว้างในภาพหน้าและภาพบนเท่ากัน',
+  'ถ้าต้องวางภาพนอกตำแหน่งมาตรฐาน ใช้วิธีลูกศรอ้างอิง (reference arrow): ลูกศรพร้อมอักษรใหญ่ชี้ทิศมอง แล้วกำกับภาพนั้นด้วยอักษรเดียวกัน'],
+ figs:[{f:'proj',cap:'สัญลักษณ์การฉายภาพ ตำแหน่งของวงกลมเทียบกับรูปคางหมูเป็นตัวแยกระบบ'}],
+ tool:'views',
+ table:{h:['สัญลักษณ์/วิธี','ชื่อ','ใช้เมื่อ'],rows:[
+  ['A → (ลูกศร + อักษร)','ลูกศรอ้างอิงมุมมอง (reference arrow)','ภาพที่วางนอกตำแหน่งมาตรฐาน กำกับภาพด้วย “A”'],
+  ['วงกลมบาง + อักษร, “B (5:1)”','ภาพขยายรายละเอียด (detail view)','ส่วนเล็กที่บอกขนาดในมาตราส่วนเดิมไม่ได้'],
+  ['ภาพเฉพาะส่วน + เส้นมือเปล่า','ภาพบางส่วน (partial view)','เมื่อแสดงทั้งภาพแล้วไม่ได้ข้อมูลเพิ่ม'],
+  ['ภาพช่วย (auxiliary view)','ภาพฉายบนระนาบเอียง','ผิวเอียงที่ภาพหลักแสดงขนาดจริงไม่ได้'],
+  ['ลูกศรโค้ง + อักษร (ISO) / “ROTATED” (ASME)','ภาพหมุน (rotated view)','ภาพที่หมุนเพื่อให้วางบนแผ่นได้ ระบุมุมหมุน'],
+  ['เส้นศูนย์กลาง + ขีดคู่ที่ปลาย','ภาพครึ่งสมมาตร (half view)','ชิ้นงานสมมาตร เขียนครึ่งเดียว ขีดสั้นคู่ขนานสองคู่ที่ปลายแกนสมมาตร']],cls:'stack'},
+ notes:[{t:'จำง่าย',ok:1,i:['มุมที่ 1: “ภาพถูกผลักทะลุไปอีกด้าน” มองจากซ้ายแต่ไปวางขวา','มุมที่ 3: “ภาพอยู่ฝั่งที่มอง” มองจากบนก็วางบน','งานในไทยพบทั้งสองระบบ: งานยุโรปและตำราเรียนไทยส่วนใหญ่ใช้มุมที่ 1 งานญี่ปุ่น (JIS) และอเมริกาใช้มุมที่ 3']}],
+ quiz:[
+ {q:'ในระบบมุมที่ 1 ภาพด้านบน (top view) วางที่ใด',o:['เหนือภาพหน้า','ใต้ภาพหน้า','ทางขวาของภาพหน้า','ตรงไหนก็ได้'],a:1,e:'มุมที่ 1 วางภาพด้านบนไว้ใต้ภาพหน้า'},
+ {q:'สัญลักษณ์การฉายภาพที่มีวงกลมสองวงอยู่ซ้ายของรูปคางหมูคือระบบใด',o:['มุมที่ 1','มุมที่ 3','ภาพไอโซเมตริก','ภาพช่วย'],a:1,e:'วงกลมอยู่ซ้าย = มุมที่ 3 (ISO method A)'},
+ {q:'แบบตามมาตรฐานอเมริกา (ASME Y14.3) และญี่ปุ่น (JIS) ใช้ระบบการฉายภาพแบบใดเป็นหลัก',o:['มุมที่ 1','มุมที่ 3','มุมที่ 2','มุมที่ 4'],a:1,e:'อเมริกาและญี่ปุ่นใช้มุมที่ 3 ส่วน ISO ยอมรับทั้งสองแต่ต้องแสดงสัญลักษณ์'},
+ {q:'ภาพแสดงขนาดจริงของผิวเอียงเรียกว่าอะไร',o:['ภาพตัด','ภาพช่วย (auxiliary view)','ภาพขยาย','ภาพครึ่ง'],a:1,e:'ภาพช่วยฉายตั้งฉากกับผิวเอียง จึงเห็นขนาดจริง'},
+ {q:'ต้องการวางภาพมองจากทิศหนึ่งไว้ที่ใดก็ได้บนแผ่น ควรใช้อะไร',o:['ไม่ต้องทำอะไร','ลูกศรอ้างอิงพร้อมอักษร','เส้นประ','สัญลักษณ์ผิวงาน'],a:1,e:'วิธีลูกศรอ้างอิง (reference arrow method) ทำให้วางภาพได้อิสระโดยไม่สับสน'}]},
+
+{id:'L3',t:'ภาพตัดและลายตัด',en:'Sections and hatching',lvl:1,std:'ISO 128-3:2020 · ISO 128-2',
+ intro:'ภาพตัด (section) เปิดให้เห็นรูปร่างภายในแทนเส้นประจำนวนมาก แนวตัด (cutting plane) บอกตำแหน่งที่ตัดและทิศที่มอง ลายตัด (hatching) บอกว่าตรงไหนคือเนื้อวัสดุที่ถูกตัด',
+ steps:['เขียนแนวตัดด้วยเส้นขีดยาวสลับจุดบาง ทำให้หนาที่ปลายและที่จุดเปลี่ยนทิศ (04.2)',
+  'ใส่ลูกศรที่ปลายแนวตัด ชี้ทิศที่มอง พร้อมอักษรใหญ่ เช่น A',
+  'เขียนภาพตัดตามทิศลูกศร ตั้งชื่อว่า A–A เหนือหรือใต้ภาพ',
+  'ลงลายตัดด้วยเส้นเต็มบาง 01.1 มุม 45° ระยะห่างสม่ำเสมอ (ไม่น้อยกว่า 0.7 mm) ชิ้นเดียวกันใช้ลายเดียวกันทุกภาพ',
+  'ชิ้นส่วนที่ติดกันให้เปลี่ยนทิศลายหรือระยะห่าง ส่วนที่บางมาก (เช่น ปะเก็น) ระบายทึบได้',
+  'ไม่ตัดตามยาว (not sectioned): เพลา สลักเกลียว น็อต หมุด ลิ่ม ลูกบอล ซี่ล้อ และครีบ (rib) แม้แนวตัดผ่าน'],
+ figs:[{f:'sec',cap:'บุชถูกตัดตามแนว A–A ลายตัด 45° อยู่ในเนื้อวัสดุ รูเจาะว่างไม่มีลาย'},{f:'hatch',cap:'ชิ้นส่วนติดกันใช้ลายต่างทิศ เพลาไม่ตัดตามยาวแม้แนวตัดผ่านแกน'}],
+ table:{h:['ชนิดภาพตัด','ลักษณะ','ใช้กับ'],rows:[
+  ['ภาพตัดเต็ม (full section)','ตัดตลอดชิ้นงานด้วยระนาบเดียว','ชิ้นงานไม่สมมาตร หรือต้องเห็นภายในทั้งหมด'],
+  ['ภาพตัดครึ่ง (half section)','ตัดครึ่งหนึ่งของชิ้นสมมาตร อีกครึ่งเป็นภาพปกติ แบ่งด้วยเส้นศูนย์กลาง','ชิ้นสมมาตร เช่น หน้าแปลน มู่เล่'],
+  ['ภาพตัดเยื้อง (offset/stepped section)','ระนาบตัดหักเลี้ยวเป็นขั้นผ่านรูหลายตำแหน่ง','รูที่ไม่อยู่แนวเดียวกัน'],
+  ['ภาพตัดหมุน/เรียง (aligned section)','ระนาบตัดหักมุม แล้วหมุนส่วนหนึ่งลงระนาบภาพ','ชิ้นกลมที่มีรูกระจายตามวง'],
+  ['ภาพตัดหมุนในที่ (revolved section)','หน้าตัดหมุน 90° วาดซ้อนบนภาพ ขอบด้วยเส้นบาง','แขน ครีบ คาน'],
+  ['ภาพตัดย้ายที่ (removed section)','หน้าตัดวางนอกภาพ ขอบเส้นหนา มีชื่อกำกับ','ร่องลิ่ม เพลาหลายหน้าตัด'],
+  ['ภาพตัดเฉพาะส่วน (local/broken-out)','ตัดเฉพาะบริเวณเล็ก ขอบด้วยเส้นมือเปล่าหรือซิกแซก','รูเกลียว รูเล็กเฉพาะจุด']],cls:'stack'},
+ notes:[{t:'ข้อควรระวัง',i:['ห้ามมีเส้นประในภาพตัดถ้าไม่จำเป็น','ลายตัดไม่ควรขนานหรือตั้งฉากกับขอบหลักของชิ้นงาน ถ้าขอบเอียง 45° ให้เปลี่ยนเป็น 30° หรือ 60°','พื้นที่ตัดขนาดใหญ่ ลงลายเฉพาะแนวใกล้ขอบได้','ISO 128 ใช้ลายเดียวกันทุกวัสดุ ถ้าต้องการบอกวัสดุให้เขียนในรายการชิ้นส่วน']}],
+ quiz:[
+ {q:'ชิ้นส่วนใดไม่ตัดตามยาวแม้แนวตัดผ่านแกน',o:['ตัวเรือน','หน้าแปลน','เพลาและสลักเกลียว','บุช'],a:2,e:'ชิ้นส่วนตัน เช่น เพลา สลักเกลียว หมุด ลิ่ม ไม่ตัดตามยาว เพราะลายตัดไม่ได้ให้ข้อมูลเพิ่ม'},
+ {q:'แนวตัดเขียนด้วยเส้นชนิดใด',o:['เส้นประบาง','เส้นขีดยาวสลับจุดบาง หนาที่ปลายและจุดเลี้ยว','เส้นเต็มหนาตลอด','เส้นซิกแซก'],a:1,e:'ISO 128 ใช้ 04.1 และทำปลายกับจุดเปลี่ยนทิศเป็นหนา'},
+ {q:'ชิ้นส่วนสองชิ้นที่ติดกันในภาพตัดควรลงลายอย่างไร',o:['ทิศเดียวกันระยะเท่ากัน','ต่างทิศหรือต่างระยะห่าง','ไม่ต้องลงลาย','ระบายทึบทั้งคู่'],a:1,e:'เปลี่ยนทิศหรือระยะห่าง เพื่อแยกขอบเขตชิ้นส่วน'},
+ {q:'ชิ้นงานสมมาตรที่ต้องการเห็นทั้งภายนอกและภายในในภาพเดียว ควรใช้ภาพตัดแบบใด',o:['ภาพตัดเต็ม','ภาพตัดครึ่ง','ภาพตัดย้ายที่','ภาพตัดหมุนในที่'],a:1,e:'ภาพตัดครึ่งแสดงภายนอกครึ่งหนึ่ง ภายในอีกครึ่ง'},
+ {q:'ลายตัดของชิ้นเดียวกันที่ปรากฏในหลายภาพควรเป็นอย่างไร',o:['เปลี่ยนทิศทุกภาพ','เหมือนกันทุกภาพ','ภาพแรกเท่านั้น','ระบายทึบ'],a:1,e:'ชิ้นเดียวกันใช้ลายเดียวกันทุกภาพ ผู้อ่านจึงรู้ว่าเป็นชิ้นเดียวกัน'}]},
+
+{id:'L4',t:'สัญลักษณ์การบอกขนาด',en:'Dimensioning symbols',lvl:1,std:'ISO 129-1:2018 · ASME Y14.5-2018',
+ intro:'ขนาดคือข้อมูลที่ช่างใช้ผลิตจริง ตัวเลขทุกตัวต้องอ่านได้ทางเดียว และไม่ซ้ำกัน สัญลักษณ์หน้าตัวเลขบอกรูปทรงที่วัด เช่น เส้นผ่านศูนย์กลาง รัศมี หรือทรงกลม ช่วยลดภาพและข้อความ',
+ steps:['ลากเส้นช่วยจากขอบชิ้นงาน เว้นช่องเล็กน้อย และยื่นเลยเส้นบอกขนาด 2–3 mm',
+  'ลากเส้นบอกขนาดขนานกับสิ่งที่วัด ปลายใช้ลูกศรทึบแบบเดียวกันทั้งแบบ (ISO ยอมให้ใช้ขีดเฉียงในงานบางประเภท)',
+  'วางตัวเลขเหนือเส้นบอกขนาดตรงกลาง อ่านได้จากด้านล่างหรือด้านขวาของแผ่น (ISO method 1)',
+  'ใส่สัญลักษณ์รูปทรงหน้าตัวเลข เช่น Ø20, R10, SØ30 ไม่เว้นวรรค',
+  'บอกขนาดจากผิวอ้างอิง (datum/baseline) เมื่อตำแหน่งสัมพันธ์สำคัญ ลดการสะสมความคลาดเคลื่อนจากการบอกขนาดต่อเนื่อง (chain)',
+  'บอกแต่ละขนาดครั้งเดียว ไม่ปิดวงโซ่ ขนาดที่ซ้ำเพื่ออ้างอิงให้ใส่ในวงเล็บ'],
+ figs:[{f:'dim',cap:'Ø ใช้กับรู R ใช้กับมุมโค้ง คำบรรยายรูเคาน์เตอร์บอร์ 2 ตำแหน่ง และการบอกขนาดจากผิวอ้างอิงด้านซ้าย'},{f:'term',cap:'ปลายเส้นบอกขนาดแบบต่าง ๆ ตาม ISO 129-1'}],
+ symTable:[
+  ['Ø','เส้นผ่านศูนย์กลาง (diameter)','Ø20'],['R','รัศมี (radius)','R10'],['SØ','เส้นผ่านศูนย์กลางทรงกลม (spherical diameter)','SØ30'],['SR','รัศมีทรงกลม (spherical radius)','SR15'],
+  ['sq','สี่เหลี่ยมจัตุรัส (square)','□12'],['arc','ความยาวส่วนโค้ง (arc length): ASME วางสัญลักษณ์เหนือตัวเลข ส่วนตำแหน่งในแบบ ISO ให้ตรวจตามฉบับมาตรฐานที่ระบุในแบบ','⌒40'],['t=','ความหนา (thickness) ISO','t=3'],
+  ['cbore','รูเคาน์เตอร์บอร์/สปอตเฟซ (counterbore/spotface) ASME','⌴Ø11 ↧6.4'],['csink','รูเคาน์เตอร์ซิงก์ (countersink)','⌵Ø12×90°'],['depth','ความลึก (depth/deep)','↧10'],
+  ['( )','ขนาดอ้างอิง (reference/auxiliary dimension) ไม่ใช้ตรวจรับ','(45)'],['[ ]','ขนาดที่แน่นอนตามทฤษฎี TED (ISO) / basic (ASME) ใส่กรอบ','กรอบ 30'],
+  ['n×','จำนวนตำแหน่ง: ISO 4× / ASME 4X','4× Ø6.6'],['slope','ความลาด (slope)','1:20'],['taper','ความเรียว (taper) ISO 3040','1:10'],['CR','รัศมีควบคุม (controlled radius) ASME ไม่มีจุดแบนหรือย้อนโค้ง','CR5'],
+  ['___','ตัวเลขขีดเส้นใต้: ไม่ได้เขียนตามมาตราส่วน (not to scale) ISO','45 (ขีดใต้)'],['C','ลบมุม 45° (chamfer) แบบ JIS / ISO เขียน 2×45°','C2']],
+ notes:[{t:'สัญลักษณ์ ASME ใน ISO',ok:1,i:['สัญลักษณ์ ⌴ ⌵ ↧ มาจาก ASME Y14.5 และพบบ่อยในแบบ ISO สมัยใหม่ แบบ ISO ดั้งเดิมมักบอกด้วยภาพตัดหรือข้อความ','ถ้าแบบใช้ทั้งสองระบบปนกัน ให้ยึดมาตรฐานที่ระบุในตารางรายการแบบ']}],
+ quiz:[
+ {q:'สัญลักษณ์ SR หมายถึงอะไร',o:['รัศมีผิวเรียบ','รัศมีทรงกลม','รัศมีควบคุม','รัศมีอ้างอิง'],a:1,e:'S = sphere ดังนั้น SR = spherical radius'},
+ {q:'ขนาดในวงเล็บ เช่น (45) หมายถึงอะไร',o:['ขนาดสำคัญที่สุด','ขนาดอ้างอิง ไม่ใช้ตรวจรับ','ขนาดที่ต้องตรวจทุกชิ้น','ขนาดในหน่วยนิ้ว'],a:1,e:'ขนาดอ้างอิง (reference/auxiliary) ให้ไว้เพื่อสะดวก ไม่มีพิกัดและไม่ใช้ควบคุม'},
+ {q:'ตัวเลขในกรอบสี่เหลี่ยม เช่น กรอบ 30 คืออะไร',o:['ขนาดที่ต้องตรวจ 100%','ขนาดที่แน่นอนตามทฤษฎี (TED/basic) ใช้กับ GD&T','ขนาดในหน่วยนิ้ว','ขนาดไม่ตามมาตราส่วน'],a:1,e:'TED/basic dimension ไม่มีพิกัดในตัว พิกัดมาจากกรอบควบคุม GD&T'},
+ {q:'สัญลักษณ์ '+sym('depth')+' หมายถึงอะไร',o:['เคาน์เตอร์ซิงก์','ความลึก','เคาน์เตอร์บอร์','ความลาด'],a:1,e:'↧ = depth เช่น ↧10 คือลึก 10 mm'},
+ {q:'การบอกขนาดแบบใดลดการสะสมความคลาดเคลื่อนได้ดีที่สุด',o:['ต่อเนื่อง (chain)','จากผิวอ้างอิง (baseline/parallel)','ปิดวงโซ่','บอกซ้ำทุกภาพ'],a:1,e:'ทุกขนาดเริ่มจากผิวอ้างอิงเดียว ความคลาดเคลื่อนจึงไม่บวกสะสม'}]},
+
+{id:'L5',t:'ความคลาดเคลื่อนและงานสวม',en:'Tolerances and fits',lvl:2,std:'ISO 286-1:2010 · ISO 2768-1 · ISO 8015',
+ intro:'ไม่มีชิ้นงานใดได้ขนาดตรงเป๊ะ ค่าพิกัดความคลาดเคลื่อน (tolerance) บอกช่วงที่ยอมรับ ระบบ ISO 286 ใช้รหัสตัวอักษรกับตัวเลข เช่น H7 g6 เพื่อให้รูและเพลาจากต่างโรงงานสวมกันได้ตามต้องการ',
+ steps:['อ่านรูปแบบการบอกพิกัด: 25±0.1, 25 +0.2/−0.1, ขนาดลิมิต 25.1/24.9 หรือรหัส ISO เช่น Ø25 H7',
+  'แยกรหัส ISO: ตัวอักษรคือส่วนเบี่ยงพื้นฐาน (fundamental deviation) บอกตำแหน่งโซน ตัวใหญ่ = รู ตัวเล็ก = เพลา ตัวเลขคือเกรด IT บอกความกว้างโซน',
+  'H คือรูที่ส่วนเบี่ยงล่าง = 0 ส่วน h คือเพลาที่ส่วนเบี่ยงบน = 0 ระบบรูมาตรฐาน (hole basis) ใช้ H เป็นหลักเพราะเครื่องมือทำรูมีขนาดคงที่',
+  'หาค่าจากตาราง ISO 286-2 เช่น Ø20 H7 = +0.021/0 และ Ø20 g6 = −0.007/−0.020',
+  'คำนวณระยะคลอนสูงสุด = รูใหญ่สุด − เพลาเล็กสุด และระยะคลอนต่ำสุด = รูเล็กสุด − เพลาใหญ่สุด ถ้าค่าติดลบคือสวมอัด',
+  'ขนาดที่ไม่มีพิกัดกำกับใช้พิกัดทั่วไปจากตารางรายการแบบ เช่น ISO 2768-mK'],
+ tool:'fit',
+ table:{h:['งานสวม','ตัวอย่าง (ระบบรู)','ใช้กับ'],rows:[
+  ['สวมคลอน (clearance)','H11/c11, H9/d9, H8/f7, H7/g6, H7/h6','ข้อต่อหมุน ตลับลื่น ชิ้นที่เลื่อน'],
+  ['สวมพอดี/กึ่งอัด (transition)','H7/js6, H7/k6, H7/n6','ตำแหน่งแม่นยำ ถอดได้ เช่น เฟืองบนเพลาที่มีลิ่ม แหวนในตลับลูกปืน'],
+  ['สวมอัด (interference)','H7/p6, H7/s6, H7/u6','ส่งแรงบิดโดยไม่ใช้ลิ่ม บุชอัด']],cls:'stack'},
+ table2:{h:['ช่วงขนาด (mm)','f (ละเอียด)','m (ปานกลาง)','c (หยาบ)'],rows:[['0.5–3','±0.05','±0.1','±0.2'],['>3–6','±0.05','±0.1','±0.3'],['>6–30','±0.1','±0.2','±0.5'],['>30–120','±0.15','±0.3','±0.8'],['>120–400','±0.2','±0.5','±1.2'],['>400–1000','±0.3','±0.8','±2']],cap:'พิกัดทั่วไปของขนาดเชิงเส้น ISO 2768-1'},
+ notes:[{t:'หลักการพื้นฐานที่ต่างกัน (ระดับมืออาชีพ)',i:['ISO 8015 ใช้หลักความเป็นอิสระ (independency principle): ขนาดควบคุมแค่ขนาดเฉพาะที่ ไม่ควบคุมรูปทรง ถ้าต้องการเงื่อนไขซองให้ใส่ Ⓔ หลังพิกัด เช่น Ø20 H7 Ⓔ','ASME Y14.5 ใช้ Rule #1 (envelope): ชิ้นงานที่ขนาด MMC ต้องมีรูปทรงสมบูรณ์โดยอัตโนมัติ','แบบที่ส่งต่างประเทศจึงต้องระบุมาตรฐานในตารางรายการแบบเสมอ','ISO 2768-2 (พิกัดรูปทรงทั่วไป H K L) ยังพบบ่อยในแบบปัจจุบัน และ ISO ได้ออก ISO 22081:2021 เป็นระบบข้อกำหนดทั่วไปแบบใหม่']}],
+ quiz:[
+ {q:'Ø20 H7/g6 เป็นงานสวมแบบใด',o:['สวมอัด','สวมพอดี','สวมคลอน','ไม่สามารถสวมได้'],a:2,e:'รู 20.000–20.021 เพลา 19.980–19.993 ระยะคลอน 0.007–0.041 mm จึงเป็นสวมคลอน'},
+ {q:'ตัวอักษร H ในรหัส H7 บอกอะไร',o:['รูที่มีส่วนเบี่ยงล่างเป็นศูนย์','เพลาที่มีส่วนเบี่ยงบนเป็นศูนย์','ความแข็ง','เกรดความเรียบ'],a:0,e:'H (ตัวใหญ่ = รู) มีส่วนเบี่ยงล่าง EI = 0'},
+ {q:'ตัวเลข 7 ใน H7 บอกอะไร',o:['ตำแหน่งโซน','เกรด IT ความกว้างของโซนพิกัด','จำนวนรู','ขนาดเป็น mm'],a:1,e:'เกรด IT ยิ่งเลขน้อยโซนยิ่งแคบ'},
+ {q:'หมายเหตุ ISO 2768-mK หมายถึงอะไร',o:['ผิวงานระดับ m','พิกัดทั่วไประดับปานกลางสำหรับขนาด และระดับ K สำหรับรูปทรง','วัสดุเกรด mK','สวมอัด'],a:1,e:'m = ระดับปานกลางของ ISO 2768-1, K = ระดับของ ISO 2768-2'},
+ {q:'Ø20 ไม่มีพิกัดกำกับ ภายใต้ ISO 2768-m ยอมรับช่วงใด',o:['±0.1','±0.2','±0.3','±0.5'],a:1,e:'ช่วง >6–30 mm ระดับ m = ±0.2 mm'},
+ {q:'ภายใต้ ISO 8015 ถ้าต้องการบังคับเงื่อนไขซอง (envelope) ให้ทำอย่างไร',o:['ไม่ต้องทำ เป็นค่าตั้งต้น','ใส่ Ⓔ หลังพิกัดขนาด','ใส่ Ⓜ','ใส่ ST'],a:1,e:'ISO ใช้หลักความเป็นอิสระเป็นค่าตั้งต้น ต้องใส่ Ⓔ เอง ต่างจาก ASME Rule #1'}]},
+
+{id:'L6',t:'สัญลักษณ์ผิวงาน',en:'Surface texture',lvl:2,std:'ISO 21920-1:2021 (แทน ISO 1302:2002) · ASME Y14.36',
+ intro:'สัญลักษณ์ผิวงานบอกว่าผิวต้องเรียบแค่ไหน ทำด้วยวิธีใด และรอยตัดวิ่งทิศใด ตั้งแต่ปลายปี 2021 ISO 21920-1 ได้แทน ISO 1302 รูปสัญลักษณ์ยังคุ้นตาเหมือนเดิม แต่กติกาการระบุพารามิเตอร์เข้มงวดขึ้น',
+ steps:['เขียนสัญลักษณ์พื้นฐาน: ขาสองข้างทำมุม 60° กับผิว ขาซ้ายสั้น ขาขวายาวประมาณสองเท่า ปลายแหลมแตะผิวหรือเส้นช่วยจากผิว',
+  'เลือกชนิด: มีขีดปิดด้านบน = ต้องตัดเนื้อ (MRR) มีวงกลมด้านใน = ห้ามตัดเนื้อ (NMR) ไม่มีอะไร = วิธีใดก็ได้',
+  'ต่อเส้นนอนจากปลายขายาว แล้วเขียนข้อกำหนดใต้เส้น อย่างน้อยต้องมีชื่อพารามิเตอร์และค่า เช่น Ra 0.8 (หน่วย µm)',
+  'วิธีผลิตเขียนเหนือเส้นนอน ทิศรอยผิวเขียนที่มุมล่างขวา ค่าเผื่อตัดเฉือนเขียนทางซ้าย',
+  'วงกลมที่มุมระหว่างขายาวกับเส้นนอน = ใช้กับทุกผิวรอบเส้นรอบรูปในภาพนั้น (all around)',
+  'ผิวที่ไม่ได้ระบุ ใช้สัญลักษณ์ทั่วไปใกล้ตารางรายการแบบ เช่น สัญลักษณ์ Ra 3.2 ตามด้วยวงเล็บที่มีสัญลักษณ์พื้นฐาน'],
+ figs:[{f:'surfAnat',cap:'ตำแหน่ง a–e รอบสัญลักษณ์ผิวงานแบบสมบูรณ์ (complete graphical symbol)'},{f:'surf3',cap:'สัญลักษณ์พื้นฐาน, ต้องตัดเนื้อ, ห้ามตัดเนื้อ'}],
+ tool:'surf',
+ table:{h:['สัญลักษณ์รอยผิว (lay)','ความหมาย'],rows:[['=','ขนานกับระนาบภาพที่ใส่สัญลักษณ์'],['⊥','ตั้งฉากกับระนาบภาพ'],['X','ไขว้สองทิศเฉียง'],['M','หลายทิศทาง (multi-directional)'],['C','เป็นวงรอบจุดศูนย์กลางโดยประมาณ'],['R','เป็นแนวรัศมีโดยประมาณ'],['P','เป็นจุด ไม่มีทิศ (particulate) เช่น พ่นทราย']]},
+ table2:{h:['กระบวนการ','Ra ทั่วไป (µm)','เกรด N เดิม (เลิกใช้)'],rows:[['หล่อทราย (sand casting)','12.5–25','N10–N11'],['กลึง/กัด (turning, milling)','0.8–6.3','N6–N9'],['เจียระไน (grinding)','0.1–1.6','N3–N7'],['ขัดละเอียด/แลป (lapping, polishing)','0.025–0.4','N1–N5']],cap:'Ra ตามกระบวนการผลิต (ค่าโดยประมาณ)'},
+ notes:[{t:'สิ่งที่เปลี่ยนไปใน ISO 21920-1',i:['กฎตัดสินค่าตั้งต้นเปลี่ยนจาก “กฎ 16%” เป็น “กฎค่าสูงสุด (max rule)” แบบเก่าที่ต้องการกฎ 16% ต้องระบุเพิ่ม','ห้ามเขียนแค่ตัวเลขโดยไม่มีชื่อพารามิเตอร์ (เช่น 1.6 แล้วถือว่าเป็น Ra) และห้ามใช้เกรด N1–N12 ในแบบใหม่','ระบุตัวกรองและความยาวประเมินได้ชัดเจนขึ้นเมื่อจำเป็น'] }],
+ quiz:[
+ {q:'สัญลักษณ์ผิวงานที่มีขีดปิดเป็นสามเหลี่ยมด้านบนหมายถึงอะไร',o:['ห้ามตัดเนื้อ','ต้องตัดเนื้อวัสดุ','ใช้วิธีใดก็ได้','ผิวชุบ'],a:1,e:'ขีดปิด = material removal required'},
+ {q:'มาตรฐานใดแทน ISO 1302:2002',o:['ISO 4287','ISO 21920-1:2021','ISO 25178','ISO 1101'],a:1,e:'ISO 21920-1:2021 ประกาศแทน ISO 1302 สำหรับการระบุผิวงานแบบโปรไฟล์'},
+ {q:'สัญลักษณ์รอยผิว C หมายถึงอะไร',o:['ไขว้','วงรอบศูนย์กลาง','รัศมี','ขนาน'],a:1,e:'C = circular รอยวงรอบศูนย์กลาง เช่น ผิวปาดหน้า (facing)'},
+ {q:'ภายใต้ ISO 21920-1 กฎตัดสินค่าตั้งต้นคือข้อใด',o:['กฎ 16%','กฎค่าสูงสุด (max rule)','กฎค่าเฉลี่ย','ไม่มีกฎ'],a:1,e:'ISO 21920 เปลี่ยนค่าตั้งต้นเป็น max rule'},
+ {q:'ผิวบ่าตลับลูกปืนที่เจียระไนแล้ว ค่า Ra ที่สมเหตุสมผลคือเท่าใด',o:['Ra 25','Ra 12.5','Ra 0.8','Ra 0.0125'],a:2,e:'บ่าตลับลูกปืนทั่วไปใช้ Ra 0.4–1.6 µm ซึ่งการเจียระไนทำได้'}]},
+
+{id:'L7',t:'GD&T ตอนที่ 1: กรอบควบคุมและดาตั้ม',en:'GD&T: feature control frame and datums',lvl:2,std:'ISO 1101:2017 · ISO 5459 · ASME Y14.5-2018',
+ intro:'ขนาดอย่างเดียวควบคุมรูปทรงและตำแหน่งไม่ได้ GD&T (Geometric Dimensioning and Tolerancing) กำหนดโซนพิกัดรูปทรงเรขาคณิตที่ผิวหรือแกนจริงต้องอยู่ภายใน และอ้างอิงจากดาตั้มที่จำลองการจับยึดชิ้นงานจริง',
+ steps:['หาสัญลักษณ์ดาตั้ม: กรอบอักษรต่อกับสามเหลี่ยมที่แตะผิว ถ้าสามเหลี่ยมอยู่บนผิวหรือเส้นช่วย (เยื้องจากเส้นบอกขนาด) ดาตั้มคือผิวนั้น',
+  'ถ้าสามเหลี่ยมวางแนวเดียวกับเส้นบอกขนาด ดาตั้มคือแกนหรือระนาบกลางของชิ้นที่มีขนาด (feature of size)',
+  'อ่านกรอบควบคุม (feature control frame) จากซ้ายไปขวา: ช่องแรก = ชนิดข้อกำหนด ช่องสอง = ค่าพิกัด (มี Ø ถ้าโซนเป็นทรงกระบอก) และตัวปรับ ช่องถัดไป = ดาตั้มลำดับ 1, 2, 3',
+  'ลำดับดาตั้มคือลำดับการจับ: ดาตั้มแรกรับ 3 จุด (ล็อก 3 องศาอิสระ) ดาตั้มที่สอง 2 จุด ดาตั้มที่สาม 1 จุด รวมล็อก 6 องศาอิสระ',
+  'ตำแหน่งจริงตามทฤษฎีกำหนดด้วยขนาด TED/basic ในกรอบ ไม่ใช่ขนาดที่มีพิกัด',
+  'เส้นชี้จากกรอบควบคุมก็ใช้กฎเดียวกับดาตั้ม: ชี้ที่ผิว = ควบคุมผิว ชี้แนวเส้นบอกขนาด = ควบคุมแกนหรือระนาบกลาง'],
+ figs:[{f:'fcfAnat',cap:'กรอบควบคุม: ตำแหน่ง Ø0.1 ที่ MMC เทียบกับดาตั้ม A B C'},{f:'dfs',cap:'สามเหลี่ยมดาตั้มบนผิว เทียบกับวางแนวเส้นบอกขนาดเพื่อระบุแกน'},{f:'drf',cap:'กฎ 3-2-1: A แตะ 3 จุด, B แตะ 2 จุด, C แตะ 1 จุด'}],
+ gdtTable:true,
+ notes:[{t:'ISO กับ ASME ต่างกันตรงไหน',i:['ASME Y14.5-2018 ตัดสัญลักษณ์ความร่วมศูนย์ (concentricity) และความสมมาตร (symmetry) ออก ให้ใช้ตำแหน่ง รันเอาท์ หรือโปรไฟล์แทน ISO 1101 ยังมีทั้งสองแบบ','ASME ใช้ “4X” ISO ใช้ “4×”','ISO ใช้ตัวปรับในกรอบได้หลายแบบ เช่น CZ (โซนรวม), SZ (โซนแยก), UZ (โซนเยื้อง) ส่วน ASME ใช้ Ⓤ สำหรับโซนเยื้อง']}],
+ quiz:[
+ {q:'ช่องแรกของกรอบควบคุมบอกอะไร',o:['ค่าพิกัด','ชนิดข้อกำหนดทางเรขาคณิต','ดาตั้มแรก','วัสดุ'],a:1,e:'ช่องแรกคือสัญลักษณ์ชนิดข้อกำหนด เช่น ⌖ ⏥ ⟂'},
+ {q:'สามเหลี่ยมดาตั้มวางแนวเดียวกับเส้นบอกขนาด Ø30 หมายความว่าอะไร',o:['ดาตั้มคือผิวด้านบน','ดาตั้มคือแกนของทรงกระบอก Ø30','ดาตั้มคือปลายชิ้นงาน','ไม่มีความหมาย'],a:1,e:'วางแนวเส้นบอกขนาด = ระบุแกนหรือระนาบกลางของ feature of size'},
+ {q:'ดาตั้มลำดับแรกในระบบ 3-2-1 สัมผัสชิ้นงานกี่จุด',o:['1','2','3','6'],a:2,e:'ดาตั้มแรกเป็นระนาบ รับ 3 จุด ล็อก 3 องศาอิสระ'},
+ {q:'สัญลักษณ์ Ø หน้าค่าพิกัดในกรอบควบคุมบอกอะไร',o:['ชิ้นงานกลม','โซนพิกัดเป็นทรงกระบอก','ต้องวัดด้วยไมโครมิเตอร์','ค่าเป็นรัศมี'],a:1,e:'Ø ในช่องพิกัดบอกรูปร่างโซน เช่น โซนทรงกระบอกรอบตำแหน่งจริง'},
+ {q:'ตาม ASME Y14.5-2018 สัญลักษณ์ใดถูกตัดออก',o:['ความเรียบ','ตำแหน่ง','ความร่วมศูนย์และความสมมาตร','รันเอาท์รวม'],a:2,e:'ASME 2018 ตัด concentricity และ symmetry ออก ISO 1101 ยังคงไว้'}]},
+
+{id:'L8',t:'GD&T ตอนที่ 2: รูปทรง ทิศทาง โปรไฟล์',en:'Form, orientation and profile',lvl:3,std:'ISO 1101:2017 · ASME Y14.5-2018',
+ intro:'ข้อกำหนดกลุ่มนี้ตอบคำถามว่า “ผิวนี้ตรง เรียบ กลม หรือขนานแค่ไหน” แต่ละสัญลักษณ์มีโซนพิกัดรูปร่างเฉพาะ เข้าใจรูปร่างโซนแล้วจะอ่านและตรวจวัดได้ถูก',
+ steps:['ข้อกำหนดรูปทรง (form) ได้แก่ ความตรง ความเรียบ ความกลม ความเป็นทรงกระบอก ไม่มีดาตั้ม เพราะเทียบกับรูปทรงสมบูรณ์ของตัวเอง',
+  'ข้อกำหนดทิศทาง (orientation) ได้แก่ ความขนาน ความตั้งฉาก ความเอียงเชิงมุม ต้องมีดาตั้มเสมอ โซนวางตามมุมที่กำหนดเทียบดาตั้ม แต่ลอยตำแหน่งได้',
+  'ความเอียงเชิงมุม (angularity) ต้องบอกมุมด้วย TED เช่น กรอบ 30° ไม่ใช่มุมที่มีพิกัด',
+  'โปรไฟล์ของเส้นและผิว (profile) ใช้ได้ทั้งมีและไม่มีดาตั้ม รูปร่างตามทฤษฎีกำหนดด้วย TED โซนวางสมดุลรอบรูปร่างนั้นเป็นค่าตั้งต้น',
+  'ข้อกำหนดทิศทางบนผิวจำกัดความเรียบของผิวนั้นไปด้วย ความเรียบจึงต้องน้อยกว่าค่าความขนานเสมอถ้าใส่ทั้งคู่',
+  'แตะสัญลักษณ์ในแกลเลอรีด้านล่างเพื่อดูรูปร่างโซนพิกัดของแต่ละชนิด'],
+ zset:['str','flat','circ','cyl','pline','psurf','par','perp','ang'],
+ notes:[{t:'อ่านให้ถูก',ok:1,i:['ความตรงที่ชี้ผิว = ควบคุมเส้นบนผิวทีละเส้น ความตรงที่ชี้แนวเส้นบอกขนาดพร้อม Ø = ควบคุมแกนในโซนทรงกระบอก','ความกลมตรวจทีละหน้าตัด ความเป็นทรงกระบอกควบคุมทั้งผิวพร้อมกัน (ทั้งความกลม ความตรง และความเรียว)','ความตั้งฉากของแกนรูใช้ Ø ได้ ความตั้งฉากของผิวใช้โซนระนาบคู่ขนาน']}],
+ quiz:[
+ {q:'ข้อกำหนดใดไม่ต้องอ้างอิงดาตั้ม',o:['ความขนาน','ความเรียบ','ความตั้งฉาก','ความเอียงเชิงมุม'],a:1,e:'ความเรียบเป็นข้อกำหนดรูปทรง (form) เทียบกับตัวเอง'},
+ {q:'โซนพิกัดความกลม (circularity) มีลักษณะอย่างไร',o:['ระนาบคู่ขนาน','วงกลมร่วมศูนย์สองวงในหน้าตัดเดียว','ทรงกระบอกร่วมแกน','ทรงกลม'],a:1,e:'ความกลมตรวจทีละหน้าตัด โซนคือวงกลมร่วมศูนย์ห่างกัน t'},
+ {q:'ผิวหนึ่งมีความขนาน 0.05 เทียบ A ควรกำหนดความเรียบเท่าใดถ้าต้องการเข้มกว่า',o:['0.08','0.05','0.02','0.1'],a:2,e:'ความเรียบที่มีประโยชน์ต้องน้อยกว่าค่าความขนาน เพราะความขนานควบคุมความเรียบอยู่แล้ว'},
+ {q:'มุมของความเอียงเชิงมุม (angularity) ต้องบอกอย่างไร',o:['มุมพร้อมพิกัด ±0.5°','มุม TED ในกรอบ','ไม่ต้องบอก','บอกในตารางรายการแบบ'],a:1,e:'มุมต้องเป็นค่าตามทฤษฎี (TED) พิกัดมาจากโซนในกรอบควบคุม'},
+ {q:'สัญลักษณ์ '+sym('cyl')+' คืออะไร',o:['ความกลม','ความเป็นทรงกระบอก','ความร่วมแกน','ตำแหน่ง'],a:1,e:'วงกลมกับเส้นเฉียงคู่คือ cylindricity'}]},
+
+{id:'L9',t:'GD&T ตอนที่ 3: ตำแหน่ง รันเอาท์ และตัวปรับ',en:'Location, runout and modifiers',lvl:3,std:'ISO 1101:2017 · ISO 2692:2021 · ASME Y14.5-2018',
+ intro:'ตำแหน่ง (position) เป็นข้อกำหนดที่ใช้มากที่สุดในงานประกอบ ตัวปรับ Ⓜ และ Ⓛ เชื่อมขนาดจริงกับพิกัดตำแหน่ง ทำให้ได้พิกัดโบนัส (bonus tolerance) เมื่อรูใหญ่ขึ้น และออกแบบเกจตรวจแบบผ่าน/ไม่ผ่านได้',
+ steps:['ตำแหน่งจริงตามทฤษฎีมาจาก TED เทียบกับดาตั้ม โซนพิกัดวางที่ตำแหน่งนั้น ถ้ามี Ø โซนเป็นทรงกระบอก',
+  'MMC (Ⓜ สภาวะเนื้อวัสดุมากสุด) ของรูคือขนาดเล็กสุด ของเพลาคือขนาดใหญ่สุด LMC (Ⓛ) กลับกัน',
+  'เมื่อมี Ⓜ: พิกัดที่ยอมได้ = ค่าในกรอบ + (ขนาดจริง − MMC) ส่วนที่เพิ่มคือโบนัส',
+  'สภาวะเสมือน (virtual condition) ของรู = MMC − พิกัดตำแหน่ง ใช้เป็นขนาดหมุดของเกจตรวจ',
+  'รันเอาท์วงกลม (circular runout) ตรวจทีละหน้าตัดขณะหมุนรอบแกนดาตั้ม รันเอาท์รวม (total runout) เลื่อนเกจตลอดผิว ใช้ค่าอ่านรวมของเกจ (FIM)',
+  'รันเอาท์ใช้แบบไม่ขึ้นกับขนาด (RFS) เสมอ ใส่ Ⓜ ไม่ได้'],
+ tool:'bonus',zset:['pos','coax','sym','crun','trun'],
+ modTable:[['M','สภาวะเนื้อวัสดุมากสุด (MMC/MMR)','ให้โบนัสเมื่อห่างจาก MMC ใช้กับรูยึดสลักที่ต้องประกอบได้'],['L','สภาวะเนื้อวัสดุน้อยสุด (LMC/LMR)','รักษาความหนาผนังขั้นต่ำ'],['E','เงื่อนไขซอง (envelope) ISO','บังคับรูปทรงสมบูรณ์ที่ MMC'],['P','โซนพิกัดยื่น (projected tolerance zone)','รูเกลียวหรือรูอัดหมุด ตรวจแกนส่วนที่ยื่นออกมา'],['F','สภาวะอิสระ (free state)','ชิ้นงานบางที่ยืดหยุ่น เช่น ยาง แผ่นบาง'],['T','ระนาบสัมผัส (tangent plane)','ควบคุมเฉพาะระนาบที่แตะยอดผิว'],['U','โซนไม่สมดุล (unequally disposed) ASME','โปรไฟล์ที่ต้องการให้โซนเยื้องไปทางเดียว'],['I','ความเป็นอิสระ (independency) ASME','ยกเลิก Rule #1 เฉพาะขนาดนั้น']],
+ notes:[{t:'ข้อแนะนำระดับมืออาชีพ',i:['ASME ใช้กรอบควบคุมแบบผสม (composite) สองแถว: แถวบนคุมตำแหน่งของกลุ่มรู แถวล่างคุมระยะระหว่างรูในกลุ่ม','รูเกลียวที่รับสลักยาวควรใช้ Ⓟ เพื่อป้องกันสลักเอียงชนชิ้นประกบ','ใน ISO ถ้าชี้ตำแหน่งหลายรูพร้อมกันโดยไม่มี CZ แต่ละรูมีโซนแยก']}],
+ quiz:[
+ {q:'รู Ø10 +0.2/0 กำหนดตำแหน่ง Ø0.1 Ⓜ ถ้ารูจริงวัดได้ Ø10.15 พิกัดตำแหน่งที่ยอมได้คือเท่าใด',o:['Ø0.1','Ø0.15','Ø0.25','Ø0.3'],a:2,e:'MMC รู = 10.0 โบนัส = 10.15 − 10.0 = 0.15 รวม 0.1 + 0.15 = Ø0.25'},
+ {q:'MMC ของเพลา Ø20 −0.02/−0.05 คือเท่าใด',o:['19.95','19.98','20.00','20.02'],a:1,e:'MMC ของเพลาคือขนาดใหญ่สุด 19.98'},
+ {q:'สภาวะเสมือนของรู Ø10 +0.2/0 ตำแหน่ง Ø0.1 Ⓜ คือเท่าใด',o:['Ø9.9','Ø10.0','Ø10.1','Ø10.3'],a:0,e:'รู: VC = MMC − พิกัด = 10.0 − 0.1 = 9.9 คือขนาดหมุดเกจ'},
+ {q:'รันเอาท์รวม (total runout) ต่างจากรันเอาท์วงกลมอย่างไร',o:['ไม่ต้องหมุน','เลื่อนเกจตลอดผิวขณะหมุน ควบคุมทั้งผิว','ไม่มีดาตั้ม','ใช้ Ⓜ ได้'],a:1,e:'total runout ควบคุมทั้งผิวพร้อมกัน ไม่ใช่ทีละหน้าตัด'},
+ {q:'ตัวปรับใดเหมาะกับรูเกลียวที่สลักยาวต้องผ่านแผ่นประกบหนา',o:['Ⓕ','Ⓟ','Ⓛ','Ⓣ'],a:1,e:'Ⓟ โซนพิกัดยื่น ตรวจแกนส่วนที่ยื่นเข้าไปในชิ้นประกบ'},
+ {q:'ทำไมใส่ Ⓜ ให้กับรันเอาท์ไม่ได้',o:['เพราะรันเอาท์ไม่มีดาตั้ม','เพราะรันเอาท์ควบคุมผิวรอบแกน ใช้แบบ RFS เสมอ','เพราะ ISO ไม่มีรันเอาท์','ใส่ได้'],a:1,e:'รันเอาท์ควบคุมผิว ไม่ใช่ขนาด จึงไม่มีโบนัส'}]},
+
+{id:'L10',t:'การเขียนและกำหนดเกลียว',en:'Screw threads',lvl:2,std:'ISO 6410-1 · ISO 965 · ISO 261',
+ intro:'เกลียวจริงเขียนยากและไม่จำเป็น ISO 6410-1 ใช้วิธีเขียนแบบสัญลักษณ์ด้วยเส้นหนาและเส้นบาง แล้วบอกชนิด ขนาด และพิกัดด้วยรหัส เช่น M10×1.25-6g',
+ steps:['เกลียวนอก: ยอดเกลียว (Ø ใหญ่) เส้นหนา ท้องเกลียว (Ø เล็ก) เส้นบาง ภาพปลายใช้วงกลมบางสามในสี่วงแทนท้องเกลียว',
+  'เกลียวใน (ภาพตัด): ยอดเกลียว (Ø เล็ก) เส้นหนา ท้องเกลียว (Ø ใหญ่) เส้นบาง ลายตัดลากถึงเส้นหนา',
+  'เส้นจำกัดความยาวเกลียวเป็นเส้นหนา ลากถึงเส้นท้องเกลียว',
+  'ในภาพประกอบ เกลียวนอกบังเกลียวใน เขียนเกลียวนอกทับ',
+  'บอกรหัส: M10 = เมตริกหยาบ (ระยะพิตช์ 1.5) M10×1.25 = เมตริกละเอียด ตามด้วยระดับพิกัด 6H (รู) หรือ 6g (สลัก) และ LH ถ้าเป็นเกลียวซ้าย',
+  'รูเกลียวไม่ทะลุ: บอกความลึกเกลียวและความลึกรูเจาะนำ เช่น M8 ↧12 / รูเจาะ Ø6.8 ↧15'],
+ figs:[{f:'thread',cap:'บน: เกลียวนอกและภาพปลาย ล่าง: รูเกลียวไม่ทะลุในภาพตัด และภาพปลายของเกลียวใน'}],
+ table:{h:['รหัส','ชนิดเกลียว','ตัวอย่าง'],rows:[['M','เมตริก ISO (ISO 261/965)','M12, M12×1.25-6H'],['Tr','สี่เหลี่ยมคางหมู ISO (ISO 2904)','Tr40×7, Tr40×14(P7) สองปาก'],['G','ท่อแบบขนาน ไม่กันรั่วที่เกลียว (ISO 228-1)','G1/2'],['R, Rp, Rc','ท่อกันรั่วที่เกลียว (ISO 7-1): R นอกเรียว Rc ในเรียว Rp ในขนาน','R1/2, Rc1/2'],['UNC/UNF','เกลียวนิ้ว (unified)','1/4-20 UNC-2A'],['LH','เกลียวซ้าย (left hand)','M20×1.5-LH']],cls:'stack'},
+ table2:{h:['เกลียว','ระยะพิตช์หยาบ','ดอกสว่านเจาะนำ'],rows:[['M5','0.8','Ø4.2'],['M6','1.0','Ø5.0'],['M8','1.25','Ø6.8'],['M10','1.5','Ø8.5'],['M12','1.75','Ø10.2'],['M16','2.0','Ø14.0']],cap:'เกลียวเมตริกหยาบที่ใช้บ่อย'},
+ quiz:[
+ {q:'ในภาพเกลียวนอก ท้องเกลียวเขียนด้วยเส้นใด',o:['เส้นเต็มหนา','เส้นเต็มบาง','เส้นประ','เส้นขีดยาวสลับจุด'],a:1,e:'ท้องเกลียว (root) ใช้เส้นบาง ยอดเกลียว (crest) ใช้เส้นหนา'},
+ {q:'M10×1.25-6g คืออะไร',o:['เกลียวในหยาบ','เกลียวนอกละเอียดพิตช์ 1.25 ระดับพิกัด 6g','เกลียวท่อ','เกลียวซ้าย'],a:1,e:'มีพิตช์ระบุ = ละเอียด ตัวเล็ก g = เกลียวนอก'},
+ {q:'ภาพปลายของเกลียวในใช้วงกลมสามในสี่วงเส้นบางแทนอะไร',o:['Ø เล็ก (ยอด)','Ø ใหญ่ (ท้อง)','รูเจาะนำ','ลบมุม'],a:1,e:'เกลียวใน: ท้องเกลียวคือ Ø ใหญ่ แสดงด้วยวงบางสามในสี่วง'},
+ {q:'ดอกสว่านเจาะนำสำหรับ M10 หยาบคือเท่าใด',o:['Ø8.0','Ø8.5','Ø9.0','Ø10.0'],a:1,e:'M10×1.5: เจาะนำประมาณ d − P = 8.5 mm'},
+ {q:'ลายตัดในรูเกลียวที่ตัดตามยาวลากถึงเส้นใด',o:['เส้นบาง Ø ใหญ่','เส้นหนา Ø เล็ก','เส้นศูนย์กลาง','ไม่มีลาย'],a:1,e:'ลายตัดลากถึงยอดเกลียว (เส้นหนา) เพราะเนื้อวัสดุจริงอยู่ถึงตรงนั้น'}]},
+
+{id:'L11',t:'ชิ้นส่วนยึดและการกำหนดชื่อ',en:'Fasteners and designations',lvl:2,std:'ISO 4014/4017/4762 · ISO 4032 · ISO 7089 · ISO 898-1',
+ intro:'สลักเกลียว น็อต แหวน หมุด และลิ่ม เป็นชิ้นส่วนมาตรฐานที่ไม่ต้องเขียนแบบชิ้นงาน แต่ต้องเขียนให้ถูกในภาพประกอบ และกำหนดชื่อในรายการชิ้นส่วนให้ซื้อได้ถูกต้อง',
+ steps:['ในภาพตัดประกอบ สลักเกลียว น็อต แหวน หมุด ลิ่ม ไม่ตัดตามยาว เขียนเป็นภาพปกติ',
+  'สัดส่วนโดยประมาณสำหรับเขียน: หัวสลักหกเหลี่ยมสูง 0.7d น็อตสูง 0.8d ระยะประแจประมาณ 1.5d–1.6d',
+  'รูผ่านสลักใหญ่กว่า d เล็กน้อย เช่น M12 ใช้รู Ø13.5 (ปานกลาง ISO 273) ต้องเห็นช่องว่างในภาพตัด',
+  'กำหนดชื่อตามรูปแบบ: ชื่อ + มาตรฐาน + ขนาด × ความยาว + ชั้นความแข็งแรง เช่น ISO 4014 – M12×80 – 8.8',
+  'อ่านชั้นความแข็งแรง 8.8: เลขแรก ×100 = ความต้านแรงดึง 800 MPa เลขหลัง ×10% = อัตราจุดคราก จึงคราก 640 MPa',
+  'น็อตต้องมีชั้นตรงกับสลัก เช่น สลัก 8.8 ใช้น็อตชั้น 8 สลัก 10.9 ใช้น็อตชั้น 10'],
+ figs:[{f:'bolt',cap:'ภาพตัดการยึดสองแผ่นด้วยสลักเกลียว แหวน และน็อต แผ่นใช้ลายต่างทิศ ส่วนชิ้นส่วนยึดไม่ตัด'}],
+ table:{h:['ชิ้นส่วน','มาตรฐาน','ตัวอย่างการกำหนดชื่อ'],rows:[['สลักหกเหลี่ยม เกลียวไม่ตลอด','ISO 4014','ISO 4014 – M12×80 – 8.8'],['สกรูหกเหลี่ยม เกลียวตลอด','ISO 4017','ISO 4017 – M10×40 – 8.8'],['สกรูหัวจมหกเหลี่ยมใน','ISO 4762','ISO 4762 – M8×25 – 12.9'],['น็อตหกเหลี่ยม','ISO 4032','ISO 4032 – M12 – 8'],['แหวนรองเรียบ','ISO 7089','ISO 7089 – 12 – 200 HV'],['หมุดทรงกระบอก','ISO 2338 / ISO 8734','ISO 8734 – 6×30 – A'],['ลิ่มขนาน','ISO 773 (DIN 6885)','ลิ่ม 8×7×40'],['ลิ่มครึ่งวงกลม (Woodruff)','ISO 3912','5×7.5'],['แหวนล็อกเพลา/รู','DIN 471 / DIN 472','DIN 471 – 25×1.2']],cls:'stack'},
+ notes:[{t:'แบบย่อ (simplified representation)',ok:1,i:['ISO 5845-1 ให้เขียนรูและหมุดย้ำแบบย่อด้วยกากบาทและสัญลักษณ์ เมื่อมีจำนวนมาก เช่น งานโครงสร้าง','ในแบบประกอบขนาดเล็ก ใช้เส้นศูนย์กลางพร้อมคำบรรยายแทนการเขียนสลักทุกตัวได้']}],
+ quiz:[
+ {q:'สลักเกลียวชั้น 10.9 มีความต้านแรงดึงประมาณเท่าใด',o:['100 MPa','900 MPa','1000 MPa','1090 MPa'],a:2,e:'เลขแรก 10 × 100 = 1000 MPa จุดคราก 90% = 900 MPa'},
+ {q:'ในภาพตัดประกอบ น็อตควรเขียนอย่างไร',o:['ลงลายตัด 45°','ไม่ตัด เขียนภาพปกติ','ระบายทึบ','เส้นประ'],a:1,e:'ชิ้นส่วนยึดมาตรฐานไม่ตัดตามยาว'},
+ {q:'ISO 4017 ต่างจาก ISO 4014 อย่างไร',o:['4017 เกลียวตลอด','4017 หัวจม','4017 เกลียวซ้าย','ไม่ต่าง'],a:0,e:'ISO 4017 = สกรูหกเหลี่ยมเกลียวตลอด ISO 4014 = สลักเกลียวไม่ตลอด'},
+ {q:'สลักชั้น 8.8 ควรใช้กับน็อตชั้นใด',o:['4','5','8','12'],a:2,e:'จับคู่ชั้นน็อตให้ไม่ต่ำกว่าเลขแรกของสลัก'},
+ {q:'ความสูงหัวสลักหกเหลี่ยมโดยประมาณสำหรับการเขียนคือเท่าใด',o:['0.3d','0.7d','1.5d','2d'],a:1,e:'หัวสลักประมาณ 0.7d น็อตประมาณ 0.8d'}]},
+
+{id:'L12',t:'สปริง เฟือง และตลับลูกปืน',en:'Springs, gears and bearings',lvl:2,std:'ISO 2162-1 · ISO 2203 · ISO 8826-1/-2',
+ intro:'ชิ้นส่วนที่มีรูปร่างซ้ำซ้อนเหล่านี้เขียนแบบตามแบบแผน (convention) แทนการเขียนรูปจริง ข้อมูลที่ช่างต้องใช้ผลิตจะอยู่ในตารางข้อมูลข้างภาพ',
+ steps:['สปริงขด: เขียนแบบจริง ภาพตัด หรือแบบย่อด้วยเส้นซิกแซก ถ้ามีขดซ้ำมาก เขียนเฉพาะขดปลายแล้วต่อด้วยเส้นศูนย์กลาง',
+  'ตารางข้อมูลสปริง: Ø ลวด d, Ø เฉลี่ย D, ความยาวอิสระ L0, จำนวนขดทำงาน n, ขดทั้งหมด, ทิศพัน (ขวาเป็นค่าตั้งต้น), แรงที่ความยาวทดสอบ',
+  'เฟือง: วงยอดฟัน (tip circle) เส้นหนา วงพิตช์ (reference circle) เส้นขีดยาวสลับจุดบาง วงโคนฟัน (root circle) เส้นบางหรือไม่เขียนในภาพปกติ',
+  'ในภาพตัดตามแกน ฟันเฟืองไม่ตัด แสดงโคนฟันด้วยเส้นหนา ฟันเฉียงแสดงด้วยเส้นบางสามเส้นตามทิศฟัน',
+  'ตารางข้อมูลเฟือง: โมดูล m, จำนวนฟัน z, มุมกดดัน α = 20°, Ø พิตช์ d = m·z, มุมเฉียง β, ระดับความเที่ยงตรง ISO 1328',
+  'ตลับลูกปืนแบบย่อทั่วไป (ISO 8826-1): สี่เหลี่ยมพร้อมกากบาทตั้งที่ไม่แตะขอบ แบบย่อละเอียด (ISO 8826-2) แสดงชนิดลูกกลิ้ง'],
+ figs:[{f:'spring',cap:'สปริงขดอัด: ภาพตัด และแบบย่อด้วยเส้นซิกแซก'},{f:'bear',cap:'ตลับลูกปืนแบบย่อบนเพลาในตัวเรือน'}],
+ tool:'gear',
+ table:{h:['รหัสตลับลูกปืน','ความหมาย'],rows:[['6205-2RS','6 = ร่องลึกเม็ดกลม, 2 = อนุกรมขนาด, 05 = รู 05×5 = 25 mm, 2RS = ซีลยางสองข้าง'],['6204','รู 20 mm (04×5)'],['6200, 6201, 6202, 6203','รู 10, 12, 15, 17 mm (ข้อยกเว้นที่ต้องจำ)'],['NU 206','ลูกกลิ้งทรงกระบอก แหวนในไม่มีบ่า รู 30 mm'],['7205 B','เม็ดกลมสัมผัสเชิงมุม มุม 40°']],cls:'stack'},
+ quiz:[
+ {q:'วงพิตช์ของเฟืองเขียนด้วยเส้นใด',o:['เส้นเต็มหนา','เส้นขีดยาวสลับจุดบาง','เส้นประ','เส้นเต็มบาง'],a:1,e:'ISO 2203: reference circle ใช้เส้น 04.1'},
+ {q:'เฟือง m = 2, z = 30 มี Ø พิตช์เท่าใด',o:['32 mm','60 mm','64 mm','55 mm'],a:1,e:'d = m·z = 2 × 30 = 60 mm'},
+ {q:'Ø ยอดฟันของเฟืองเดียวกัน (m = 2, z = 30) คือเท่าใด',o:['60','62','64','55'],a:2,e:'da = d + 2m = 64 mm'},
+ {q:'ตลับลูกปืน 6206 มีรูขนาดเท่าใด',o:['6 mm','26 mm','30 mm','62 mm'],a:2,e:'06 × 5 = 30 mm'},
+ {q:'สัญลักษณ์ตลับลูกปืนแบบย่อทั่วไปตาม ISO 8826-1 คืออะไร',o:['วงกลมในสี่เหลี่ยม','สี่เหลี่ยมพร้อมกากบาทตั้ง','สามเหลี่ยม','เส้นซิกแซก'],a:1,e:'สี่เหลี่ยมกับกากบาทตั้ง (upright cross) ที่ไม่แตะขอบ'}]},
+
+{id:'L13',t:'สัญลักษณ์งานเชื่อม',en:'Welding symbols',lvl:3,std:'ISO 2553:2019 · AWS A2.4 · ISO 4063',
+ intro:'สัญลักษณ์งานเชื่อมบอกชนิดรอยเชื่อม ขนาด ความยาว ด้านที่เชื่อม และกระบวนการ ในพื้นที่เล็ก ๆ ข้อผิดพลาดที่แพงที่สุดคือสลับ “ด้านลูกศร” กับ “ด้านตรงข้าม” เพราะ ISO และ AWS วางต่างกัน',
+ steps:['หาเส้นลูกศร (arrow line) ที่ชี้รอยต่อ ด้านที่ลูกศรแตะคือ “ด้านลูกศร (arrow side)” อีกด้านคือ “ด้านตรงข้าม (other side)”',
+  'ISO 2553 ระบบ A: เส้นอ้างอิงคู่ เส้นเต็มกับเส้นประ สัญลักษณ์บนเส้นเต็ม = ด้านลูกศร สัญลักษณ์บนเส้นประ = ด้านตรงข้าม รอยเชื่อมสมมาตรสองด้านไม่ต้องมีเส้นประ',
+  'AWS A2.4 และ ISO ระบบ B: เส้นอ้างอิงเส้นเดียว ใต้เส้น = ด้านลูกศร เหนือเส้น = ด้านตรงข้าม',
+  'อ่านขนาดหน้าสัญลักษณ์: ISO เชื่อมฉากใช้ a = ความหนาคอ หรือ z = ขาเชื่อม เช่น a5 ส่วน AWS ใส่ขนาดขาโดยตรง',
+  'อ่านความยาวหลังสัญลักษณ์: ISO n×l (e) = จำนวน × ยาว (ระยะเว้น) AWS ยาว–ระยะพิตช์ศูนย์ถึงศูนย์',
+  'สัญลักษณ์เสริม: วงกลมที่หักมุม = เชื่อมรอบ ธง = เชื่อมหน้างาน หางลูกศรใส่เลขกระบวนการ ISO 4063 เช่น 111 (อาร์กไฟฟ้าลวดหุ้ม) 135 (MAG) 141 (TIG)'],
+ figs:[{f:'tjoint',cap:'รอยต่อตัว T ด้านที่ลูกศรแตะคือด้านลูกศร'}],
+ tool:'weld',
+ table:{h:['สัญลักษณ์','ชื่อ','รอยต่อ'],rows:[['◺ สามเหลี่ยม ขาตั้งอยู่ซ้าย','เชื่อมฉาก (fillet)','ตัว T มุม ทับ'],['‖ เส้นคู่','เชื่อมชนขอบตรง (square butt)','ชนแผ่นบาง'],['V','เชื่อมชนบากวี (single-V butt)','ชนแผ่นหนา'],['| + เส้นเฉียง','เชื่อมชนบากเฉียงข้างเดียว (single-bevel)','ตัว T ที่ต้องซึมลึก'],['U, J','บากยู บากเจ','แผ่นหนามาก ลดปริมาณลวด'],['▭ สี่เหลี่ยม','เชื่อมอุดรู/ร่อง (plug/slot)','แผ่นซ้อน'],['○ วงกลม','เชื่อมจุด (spot)','แผ่นบางซ้อน'],['○ + เส้นคู่','เชื่อมตะเข็บ (seam)','ถังกันรั่ว']],cls:'stack'},
+ notes:[{t:'กฎที่ต้องจำ',i:['ขาตั้งของสามเหลี่ยมเชื่อมฉาก บากเฉียง และบากเจ อยู่ทางซ้ายเสมอ ไม่ว่าลูกศรชี้ทางไหน','บากเฉียงหรือบากเจ ให้หักเส้นลูกศรชี้ชิ้นที่ต้องบาก','แบบ ISO ที่ไม่มีเส้นประเลยอาจเป็นระบบ B ให้ดูหมายเหตุในแบบเสมอ']}],
+ quiz:[
+ {q:'ใน ISO 2553 ระบบ A สัญลักษณ์บนเส้นประหมายถึงอะไร',o:['ด้านลูกศร','ด้านตรงข้าม','เชื่อมสองด้าน','เชื่อมหน้างาน'],a:1,e:'เส้นประ (identification line) = ด้านตรงข้าม'},
+ {q:'ใน AWS A2.4 สัญลักษณ์ใต้เส้นอ้างอิงหมายถึงอะไร',o:['ด้านลูกศร','ด้านตรงข้าม','ไม่สำคัญ','เชื่อมรอบ'],a:0,e:'AWS: ใต้เส้น = arrow side'},
+ {q:'a5 หน้าสัญลักษณ์เชื่อมฉากตาม ISO คืออะไร',o:['ขาเชื่อม 5 mm','ความหนาคอ 5 mm','ยาว 5 mm','5 รอย'],a:1,e:'a = throat thickness, z = leg length'},
+ {q:'ธงที่หักมุมของเส้นลูกศรหมายถึงอะไร',o:['เชื่อมรอบ','เชื่อมหน้างาน (site/field weld)','ต้องตรวจ X-ray','เชื่อมจุด'],a:1,e:'ธง = เชื่อมในสนาม/หน้างาน'},
+ {q:'เลข 141 ที่หางสัญลักษณ์หมายถึงกระบวนการใด',o:['อาร์กลวดหุ้ม','MAG','TIG','แก๊ส'],a:2,e:'ISO 4063: 141 = TIG (tungsten inert gas)'},
+ {q:'a5 ◺ 4×50 (100) หมายถึงอะไร',o:['เชื่อมต่อเนื่อง 450 mm','เชื่อม 4 ช่วง ยาวช่วงละ 50 เว้นระยะ 100','ขา 50 mm','เชื่อม 100 ช่วง'],a:1,e:'ISO: n×l (e) = จำนวน × ความยาว (ระยะเว้นระหว่างรอย)'}]},
+
+{id:'L14',t:'ตารางรายการแบบ รายการชิ้นส่วน และการแก้ไข',en:'Title block, parts list and revisions',lvl:1,std:'ISO 7200 · ISO 7573 · ISO 5457 · ISO 5455',
+ intro:'ตารางรายการแบบ (title block) คือบัตรประชาชนของแบบ บอกเจ้าของ เลขที่ ชื่อ มาตราส่วน ระบบการฉายภาพ และมาตรฐานที่ใช้ อ่านตารางนี้ก่อนเสมอ เพราะเปลี่ยนความหมายของสัญลักษณ์ทุกตัวบนแบบได้',
+ steps:['ขนาดกระดาษ ISO 5457: A4 210×297, A3 297×420, A2 420×594, A1 594×841, A0 841×1189 mm ขอบซ้ายเว้น 20 mm สำหรับเข้าแฟ้ม ขอบอื่น 10 mm',
+  'ตารางรายการแบบอยู่มุมล่างขวา กว้างไม่เกิน 180 mm ข้อมูลบังคับตาม ISO 7200: เจ้าของ, เลขที่แบบ, ชื่อแบบ, ผู้อนุมัติ, ผู้เขียน, ชนิดเอกสาร, วันที่ออก, หมายเลขแผ่น',
+  'ใส่มาตราส่วน ISO 5455: ย่อ 1:2, 1:5, 1:10 ขยาย 2:1, 5:1, 10:1 และสัญลักษณ์การฉายภาพ หน่วย mm',
+  'ใส่มาตรฐานที่ใช้ตีความ เช่น ISO 8015, ISO 2768-mK, ผิวงานทั่วไป',
+  'รายการชิ้นส่วน (parts list, ISO 7573) วางเหนือตารางรายการแบบ เรียงลำดับจากล่างขึ้นบน หัวตารางอยู่ล่างสุด ทำให้เพิ่มรายการได้',
+  'วงกลมหมายเลขชิ้นส่วน (item balloon, ISO 6433) เส้นชี้ปลายเป็นจุดบนผิวชิ้น เรียงเป็นแถวเป็นแนว ตารางแก้ไข (revision) บอกอักษรแก้ไข รายละเอียด วันที่ ผู้อนุมัติ'],
+ figs:[{f:'title',cap:'ตัวอย่างรายการชิ้นส่วนเหนือตารางรายการแบบ (ชื่อบุคคลเป็นข้อมูลตัวอย่าง)'}],
+ quiz:[
+ {q:'ตารางรายการแบบควรอยู่ตำแหน่งใดของแผ่น',o:['มุมบนซ้าย','มุมล่างขวา','กึ่งกลาง','มุมบนขวา'],a:1,e:'มุมล่างขวา มองเห็นได้เมื่อพับแผ่นเป็น A4'},
+ {q:'รายการชิ้นส่วนที่วางเหนือตารางรายการแบบเรียงลำดับอย่างไร',o:['บนลงล่าง','ล่างขึ้นบน หัวตารางอยู่ล่าง','สุ่ม','ตามตัวอักษร'],a:1,e:'เรียงจากล่างขึ้นบน เพิ่มรายการใหม่ได้โดยไม่ชนตารางรายการแบบ'},
+ {q:'มาตราส่วน 2:1 หมายถึงอะไร',o:['ย่อครึ่งหนึ่ง','ขยายสองเท่า','ขนาดจริง','ย่อ 1/20'],a:1,e:'ตัวเลขหน้า : คือขนาดในแบบ 2:1 = แบบใหญ่กว่าชิ้นจริงสองเท่า'},
+ {q:'กระดาษ A3 มีขนาดเท่าใด',o:['210×297','297×420','420×594','594×841'],a:1,e:'A3 = 297×420 mm'},
+ {q:'ข้อมูลใดไม่ใช่ข้อมูลบังคับตาม ISO 7200',o:['เลขที่แบบ','ชื่อแบบ','สีของชิ้นงาน','ผู้อนุมัติ'],a:2,e:'สีไม่ใช่ข้อมูลบังคับ ข้อมูลบังคับคือเจ้าของ เลขที่ ชื่อ ผู้อนุมัติ ผู้เขียน ชนิดเอกสาร วันที่ หมายเลขแผ่น'}]}
+];
+const LINES=[['01.1','t','เส้นเต็มบาง (continuous narrow)','เส้นบอกขนาด เส้นช่วย เส้นชี้ ลายตัด ท้องเกลียว เส้นรอยต่อในจินตนาการ ขอบภาพตัดหมุนในที่'],['01.1','free','เส้นมือเปล่าบาง (freehand)','ขอบเขตภาพตัดเฉพาะส่วนหรือภาพแตก'],['01.1','zig','เส้นซิกแซกบาง (zigzag)','ขอบเขตภาพแตก เหมาะกับงาน CAD'],['01.2','k','เส้นเต็มหนา (continuous wide)','ขอบและเส้นรอบรูปที่มองเห็น ยอดเกลียว เส้นจำกัดความยาวเกลียว'],['02.1','t h','เส้นประบาง (dashed narrow)','ขอบที่มองไม่เห็น (hidden)'],['02.2','k h','เส้นประหนา (dashed wide)','บริเวณที่อนุญาตให้ทำผิวพิเศษได้ (ทำหรือไม่ทำก็ได้) เช่น บริเวณที่ชุบได้'],['04.1','t c','เส้นขีดยาวสลับจุดบาง (long-dashed dotted narrow)','เส้นศูนย์กลาง เส้นสมมาตร วงพิตช์เฟือง วงพิตช์ของรู แนวตัด'],['04.2','k c','เส้นขีดยาวสลับจุดหนา (long-dashed dotted wide)','บริเวณที่ต้องทำผิวพิเศษ เช่น ชุบแข็งเฉพาะช่วง ปลายและมุมเลี้ยวของแนวตัด'],['05.1','t p','เส้นขีดยาวสลับสองจุดบาง (long-dashed double-dotted narrow)','ชิ้นส่วนข้างเคียง ตำแหน่งสุดทางของชิ้นที่เคลื่อนที่ เส้นจุดศูนย์ถ่วง รูปร่างก่อนขึ้นรูป']];
+const GDT=[['รูปทรง (form)','str','ความตรง (straightness)','ไม่มี'],['รูปทรง (form)','flat','ความเรียบ (flatness)','ไม่มี'],['รูปทรง (form)','circ','ความกลม (roundness/circularity)','ไม่มี'],['รูปทรง (form)','cyl','ความเป็นทรงกระบอก (cylindricity)','ไม่มี'],['โปรไฟล์ (profile)','pline','โปรไฟล์ของเส้น (line profile)','มีหรือไม่มี'],['โปรไฟล์ (profile)','psurf','โปรไฟล์ของผิว (surface profile)','มีหรือไม่มี'],['ทิศทาง (orientation)','par','ความขนาน (parallelism)','มี'],['ทิศทาง (orientation)','perp','ความตั้งฉาก (perpendicularity)','มี'],['ทิศทาง (orientation)','ang','ความเอียงเชิงมุม (angularity)','มี'],['ตำแหน่ง (location)','pos','ตำแหน่ง (position)','มี (ปกติ)'],['ตำแหน่ง (location)','coax','ความร่วมแกน/ร่วมศูนย์ (coaxiality/concentricity) · ASME 2018 ตัดออก','มี'],['ตำแหน่ง (location)','sym','ความสมมาตร (symmetry) · ASME 2018 ตัดออก','มี'],['รันเอาท์ (run-out)','crun','รันเอาท์วงกลม (circular run-out)','มี'],['รันเอาท์ (run-out)','trun','รันเอาท์รวม (total run-out)','มี']];
+const ZN={str:'ความตรง: เส้นบนผิวต้องอยู่ระหว่างเส้นขนานสองเส้นห่างกัน t',flat:'ความเรียบ: ผิวทั้งผิวอยู่ระหว่างระนาบขนานสองระนาบห่างกัน t',circ:'ความกลม: ในแต่ละหน้าตัด ขอบอยู่ระหว่างวงกลมร่วมศูนย์สองวง ห่างกันทางรัศมี t',cyl:'ความเป็นทรงกระบอก: ผิวทั้งหมดอยู่ระหว่างทรงกระบอกร่วมแกนสองอัน',pline:'โปรไฟล์ของเส้น: แต่ละหน้าตัด เส้นโปรไฟล์อยู่ในแถบกว้าง t รอบรูปร่างตามทฤษฎี',psurf:'โปรไฟล์ของผิว: ทั้งผิวอยู่ในเปลือกหนา t รอบรูปร่างตามทฤษฎี',par:'ความขนาน: ผิวอยู่ระหว่างระนาบสองระนาบที่ขนานกับดาตั้ม A',perp:'ความตั้งฉาก: ผิวอยู่ระหว่างระนาบสองระนาบที่ตั้งฉากกับดาตั้ม A',ang:'ความเอียงเชิงมุม: ผิวอยู่ระหว่างระนาบสองระนาบเอียงมุม α (TED) จากดาตั้ม',pos:'ตำแหน่ง: แกนรูต้องอยู่ในโซนทรงกระบอก Ø t ที่ตำแหน่งจริงซึ่งกำหนดด้วย TED',coax:'ความร่วมแกน: แกนของชิ้นอยู่ในทรงกระบอก Ø t รอบแกนดาตั้ม',sym:'ความสมมาตร: ระนาบกลางของชิ้นอยู่ระหว่างระนาบสองระนาบห่าง t สมมาตรกับระนาบกลางดาตั้ม',crun:'รันเอาท์วงกลม: หมุนรอบแกนดาตั้ม ค่าอ่านเกจที่แต่ละหน้าตัดต้องไม่เกิน t',trun:'รันเอาท์รวม: หมุนพร้อมเลื่อนเกจตลอดผิว ค่าอ่านรวมไม่เกิน t'};
+
+/* ---------- utilities ---------- */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const PK='mds-progress-v1';let prog=store.get(PK,{});
+const SHORT=['เส้น','การฉายภาพ','ภาพตัด','บอกขนาด','พิกัดและงานสวม','ผิวงาน','GD&T ดาตั้ม','GD&T รูปทรง','GD&T ตำแหน่ง','เกลียว','ชิ้นส่วนยึด','สปริง เฟือง แบริ่ง','งานเชื่อม','ตารางรายการแบบ'];
+const tbl=(h,rows,cls,cap)=>(cap?'<h3>'+cap+'</h3>':'')+'<div class="scroll"><table class="'+(cls||'')+'"><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>'<td'+(i===0&&cls==='sy'?' class="sy"':'')+'>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const lineSample=(k)=>{const p=k==='free'?'<path class="t" d="M5 12C25 4 40 20 60 10S100 6 115 13"/>':k==='zig'?'<path class="t" d="M5 12H50L55 3L63 21L68 12H115"/>':'<line x1="5" y1="12" x2="115" y2="12" class="'+k+'"/>';return '<svg class="dw" viewBox="0 0 120 24" style="width:120px">'+p+'</svg>'};
+
+/* ---------- render lessons ---------- */
+function lessonHTML(l,i){
+ const figs=(l.figs||[]).map(f=>'<figure>'+FIG[f.f]()+'<figcaption>'+f.cap+'</figcaption></figure>').join('');
+ const toolBox=l.tool?'<div class="tool" id="tool-'+l.id+'"></div>':'';
+ const right=figs?'<div class="figs">'+figs+'</div>':(toolBox||'');const wrapC=right?'two':'';
+ let o='<section class="band lesson" id="'+l.id+'"><div class="wrap">';
+ o+='<div class="lh bpbg"><div class="ln"><small>บทที่</small>'+(i+1)+'</div><div><h2>'+l.t+' <span class="en">('+l.en+')</span></h2><div class="meta"><span class="tag l'+l.lvl+'">ระดับ'+LV[l.lvl]+'</span><span class="tag">'+l.std+'</span></div></div>'+emb(l.id)+'</div>';
+ o+='<p class="lead">'+l.intro+'</p>';
+ o+='<div class="'+wrapC+'"><div><h3>ทีละขั้นตอน</h3><ol class="steps">'+l.steps.map(s=>'<li>'+s+'</li>').join('')+'</ol></div>'+right+'</div>';
+ if(figs&&toolBox)o+=toolBox;
+ if(l.zset)o+='<div class="tool"><h3>แกลเลอรีโซนพิกัด</h3><div class="seg" id="zs-'+l.id+'" role="group" aria-label="เลือกสัญลักษณ์">'+l.zset.map((z,j)=>'<button type="button" data-z="'+z+'" aria-pressed="'+(j===0)+'" title="'+ZN[z].split(':')[0]+'">'+sym(z)+'</button>').join('')+'</div><div class="two" style="margin-top:12px"><div id="zv-'+l.id+'"></div><p id="zt-'+l.id+'" class="out"></p></div></div>';
+ if(l.lineTable)o+='<h3>ชนิดของเส้นตาม ISO 128-2</h3>'+tbl(['รหัส','ตัวอย่าง','ชื่อ','ใช้สำหรับ'],LINES.map(r=>[r[0],lineSample(r[1]),r[2],r[3]]),'stack');
+ if(l.symTable)o+='<h3>สัญลักษณ์การบอกขนาด</h3>'+tbl(['สัญลักษณ์','ความหมาย','ตัวอย่าง'],l.symTable.map(r=>[SYM[r[0]]?sym(r[0]):esc(r[0]),r[1],r[2]]),'sy');
+ if(l.gdtTable)o+='<h3>สัญลักษณ์ GD&amp;T ทั้ง 14 ชนิด</h3>'+tbl(['สัญลักษณ์','ชื่อ','กลุ่ม','ดาตั้ม'],GDT.map(r=>[sym(r[1]),r[2],r[0],r[3]]),'sy');
+ if(l.modTable)o+='<h3>ตัวปรับ (modifiers)</h3>'+tbl(['สัญลักษณ์','ชื่อ','ใช้เมื่อ'],l.modTable.map(r=>[mod(r[0]),r[1],r[2]]),'sy');
+ if(l.table)o+=tbl(l.table.h,l.table.rows,l.table.cls);
+ if(l.table2)o+=tbl(l.table2.h,l.table2.rows,'',l.table2.cap);
+ (l.notes||[]).forEach(n=>o+='<div class="note'+(n.ok?' ok':'')+'"><b>'+n.t+'</b><ul>'+n.i.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>');
+ o+='<div class="quiz" id="quiz-'+l.id+'"></div>';
+ o+='<p style="margin-top:14px"><button class="btn ghost askl" type="button" data-l="'+l.id+'">ถามเรื่องบทนี้</button></p>';
+ return o+'</div></section>'}
+$('#lessons').innerHTML=LS.map(lessonHTML).join('');
+$('#hero').innerHTML=FIG.hero();
+{const m=$('#mapGrid');if(m)m.innerHTML=LS.map((l,i)=>'<a class="card" href="#'+l.id+'">'+emb(l.id)+'<span class="cn2">บทที่ '+(i+1)+' · ระดับ'+LV[l.lvl]+'</span><b>'+l.t+'</b><span class="ce">'+l.en+'</span></a>').join('')}
+
+/* nav */
+function drawNav(){$('#nav').innerHTML=LS.map((l,i)=>'<a href="#'+l.id+'" data-l="'+l.id+'"><span class="n">'+(i+1)+'</span>'+SHORT[i]+(prog[l.id]>=0.8?'<span class="ck" aria-label="ผ่านแล้ว">✓</span>':'')+'</a>').join('')+'<a href="#exam"><span class="n">★</span>สอบรวม</a><a href="#qa"><span class="n">?</span>คำถามพบบ่อย</a>'}
+drawNav();
+let cur='L1';
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){cur=e.target.id;$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.l===cur));const on=$('#nav a.on'),sc=$('#nav');if(on&&window.innerWidth>900)sc.scrollTo({left:on.offsetLeft-sc.clientWidth/2+on.offsetWidth/2})}},{rootMargin:'-40% 0px -55% 0px'});
+$$('.lesson').forEach(s=>io.observe(s));
+
+/* ---------- quiz ---------- */
+function quiz(box,items,key,title){
+ let score=0,done=0;
+ box.innerHTML='<h3>'+(title||'แบบทดสอบท้ายบท')+'</h3><div class="status" style="margin-bottom:6px">เลือกคำตอบ ระบบเฉลยพร้อมเหตุผลทันที</div>'+items.map((q,qi)=>'<div class="qq" data-q="'+qi+'"><p>'+(qi+1)+'. '+q.q+'</p><div class="opts">'+q.o.map((o,oi)=>'<button type="button" data-o="'+oi+'">'+'กขคงจ'[oi]+'. '+o+'</button>').join('')+'</div></div>').join('')+'<div class="qs"><span class="sc">ตอบแล้ว 0/'+items.length+'</span><button class="btn ghost rq" type="button">ทำใหม่</button></div>';
+ box.addEventListener('click',ev=>{const b=ev.target.closest('.opts button');if(b){const qd=b.closest('.qq'),q=items[+qd.dataset.q];if(qd.dataset.done)return;qd.dataset.done=1;const oi=+b.dataset.o,ok=oi===q.a;
+   $$('button',qd).forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('right');else if(j===oi)x.classList.add('wrong')});
+   const fb=document.createElement('div');fb.className='fb '+(ok?'y':'n');fb.innerHTML=q.e;qd.appendChild(fb);
+   done++;if(ok)score++;const sc=$('.sc',box);sc.textContent='ตอบแล้ว '+done+'/'+items.length+' · ถูก '+score;
+   if(done===items.length){const p=score/items.length;sc.textContent+=' · '+Math.round(p*100)+'% '+(p>=0.8?'ผ่าน':'ลองทบทวนอีกรอบ');if(key){prog[key]=Math.max(prog[key]||0,p);store.set(PK,prog);drawNav()}}}});
+}
+function mountQuiz(box,items,key,title){const nb=box.cloneNode(false);box.replaceWith(nb);quiz(nb,items,key,title);nb.addEventListener('click',e=>{if(e.target.closest('.rq'))mountQuiz(nb,items,key,title)})}
+LS.forEach(l=>mountQuiz($('#quiz-'+l.id),l.quiz,l.id));
+$('#examGo').addEventListener('click',()=>{const pool=LS.flatMap(l=>l.quiz.map(q=>Object.assign({},q,{q:q.q+' <span class="tag">บท '+l.id.slice(1)+'</span>'})));for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+ const box=document.createElement('div');box.className='quiz';$('#examBox').replaceChildren(box);mountQuiz(box,pool.slice(0,20),'exam','สอบรวม 20 ข้อ')});
+
+/* ---------- tools ---------- */
+function segBind(el,fn){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('button',el).forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b)})}
+/* views */
+{const t=$('#tool-L2');t.innerHTML='<h3>ลองสลับระบบการฉายภาพ</h3><div class="seg" id="vs"><button type="button" aria-pressed="true" data-v="1">มุมที่ 1</button><button type="button" aria-pressed="false" data-v="3">มุมที่ 3</button></div><div id="vv" style="max-width:560px;margin-top:10px"></div><p class="out" id="vt"></p>';
+ const show=f=>{$('#vv').innerHTML=views(f);$('#vt').innerHTML=f?'<b>มุมที่ 1:</b> ภาพด้านบนอยู่ใต้ภาพหน้า ภาพที่มองจากซ้ายอยู่ทางขวา ขั้นที่ซ่อนอยู่หลังขาตั้งจึงเป็นเส้นประ':'<b>มุมที่ 3:</b> ภาพด้านบนอยู่เหนือภาพหน้า ภาพที่มองจากขวาอยู่ทางขวา เห็นขั้นเป็นเส้นเต็ม'};
+ segBind($('#vs'),b=>show(b.dataset.v==='1'));show(true)}
+/* fits */
+{const SH={f7:[-20,-41],g6:[-7,-20],h6:[0,-13],js6:[6.5,-6.5],k6:[15,2],n6:[28,15],p6:[35,22],s6:[48,35]};const H=[21,0];
+ const t=$('#tool-L5');t.innerHTML='<h3>เครื่องคำนวณงานสวม Ø20 H7/…</h3><div class="ctl"><label>เพลา<select id="fs">'+Object.keys(SH).map(k=>'<option'+(k==='g6'?' selected':'')+'>'+k+'</option>').join('')+'</select></label></div><div id="fv"></div><div class="out" id="fo"></div>';
+ const draw=()=>{const k=$('#fs').value,s=SH[k],y=v=>130-v*1.8;let o=L(30,130,400,130,'t c')+T(400,124,'0','end','s')+T(34,124,'ขนาดระบุ Ø20','','s');
+  o+='<rect x="90" y="'+y(H[0])+'" width="100" height="'+(y(H[1])-y(H[0]))+'" class="ha" /><rect x="90" y="'+y(H[0])+'" width="100" height="'+(y(H[1])-y(H[0]))+'" class="k"/>'+T(140,y(H[0])-8,'รู H7','middle','b');
+  o+='<rect x="240" y="'+y(s[0])+'" width="100" height="'+(y(s[1])-y(s[0]))+'" class="hb"/><rect x="240" y="'+y(s[0])+'" width="100" height="'+(y(s[1])-y(s[0]))+'" class="k r"/>'+T(290,(s[0]>0?y(s[0])-8:y(s[1])+18),'เพลา '+k,'middle','b');
+  [[H[0],195],[H[1],195],[s[0],345],[s[1],345]].forEach(v=>o+=T(v[1],y(v[0])+4,(v[0]>0?'+':'')+v[0]+' µm','','s'));
+  $('#fv').innerHTML=S('0 0 420 230',o,'โซนพิกัดรูและเพลา');
+  const hMax=20+H[0]/1000,hMin=20,sMax=20+s[0]/1000,sMin=20+s[1]/1000,cMax=hMax-sMin,cMin=hMin-sMax;const f=v=>v.toFixed(3);
+  const ty=cMin>=0?'สวมคลอน (clearance)':cMax<=0?'สวมอัด (interference)':'สวมพอดี (transition)';
+  $('#fo').innerHTML='รู <span class="num">'+f(hMin)+'–'+f(hMax)+'</span> · เพลา <span class="num">'+f(sMin)+'–'+f(sMax)+'</span><br>'+(cMax>0?'ระยะคลอนสูงสุด <span class="num">'+f(cMax)+' mm</span>':'ระยะอัดต่ำสุด <span class="num">'+f(-cMax)+' mm</span>')+' · '+(cMin>=0?'ระยะคลอนต่ำสุด <span class="num">'+f(cMin)+' mm</span>':'ระยะอัดสูงสุด <span class="num">'+f(-cMin)+' mm</span>')+'<br>ผล: <b>'+ty+'</b>'};
+ $('#fs').addEventListener('change',draw);draw()}
+/* surface builder */
+{const t=$('#tool-L6');t.innerHTML='<h3>ลองสร้างสัญลักษณ์ผิวงาน</h3><div class="ctl"><div class="seg" id="sty"><button type="button" data-t="any" aria-pressed="false">วิธีใดก็ได้</button><button type="button" data-t="rem" aria-pressed="true">ต้องตัดเนื้อ</button><button type="button" data-t="no" aria-pressed="false">ห้ามตัดเนื้อ</button></div>'+
+ '<label>พารามิเตอร์<select id="sp"><option>Ra</option><option>Rz</option><option>Rq</option></select></label><label>ค่า (µm)<select id="sv">'+['0.1','0.2','0.4','0.8','1.6','3.2','6.3','12.5','25'].map(v=>'<option'+(v==='1.6'?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
+ '<label>วิธีผลิต<input type="text" id="sm" value="ground" maxlength="18" style="width:9em"></label><label>รอยผิว<select id="sl"><option value="">–</option><option>=</option><option>⊥</option><option>X</option><option>M</option><option>C</option><option>R</option><option>P</option></select></label><label>เผื่อ (mm)<input type="number" id="se" min="0" step="0.1" style="width:6em"></label><label class="chk"><input type="checkbox" id="sa">เชื่อมรอบรูป (all around)</label></div><div id="svw" style="max-width:420px"></div><p class="out" id="sot"></p>';
+ let ty='rem';const draw=()=>{const p=$('#sp').value,v=$('#sv').value,m=$('#sm').value.trim(),l=$('#sl').value,e=$('#se').value,a=$('#sa').checked;
+  let o=surf(80,150,40,ty,{line:150,all:a})+L(20,150,240,150,'k');o+=T(124,96,esc(p+' '+v));if(m)o+=T(124,70,esc(m));if(l)o+=T(92,146,esc(l),'','b');if(e)o+=T(54,140,esc(e),'end');
+  $('#svw').innerHTML=S('0 0 300 165',o,'สัญลักษณ์ผิวงานที่สร้าง');
+  const tx={any:'ผลิตด้วยวิธีใดก็ได้',rem:'ต้องตัดเนื้อวัสดุออก',no:'ห้ามตัดเนื้อวัสดุ'}[ty];
+  $('#sot').innerHTML='อ่านว่า: ผิวนี้'+tx+' ค่า <b>'+esc(p)+'</b> ไม่เกิน <b>'+esc(v)+' µm</b> (กฎค่าสูงสุดตาม ISO 21920)'+(m?' ด้วยวิธี '+esc(m):'')+(l?' รอยผิวแบบ '+esc(l):'')+(e?' เผื่อตัดเฉือน '+esc(e)+' mm':'')+(a?' และใช้กับทุกผิวรอบเส้นรอบรูปในภาพนี้':'')};
+ segBind($('#sty'),b=>{ty=b.dataset.t;draw()});$$('#sp,#sv,#sl,#sa').forEach(x=>x.addEventListener('change',draw));$$('#sm,#se').forEach(x=>x.addEventListener('input',draw));draw()}
+/* zones */
+LS.filter(l=>l.zset).forEach(l=>{const show=z=>{$('#zv-'+l.id).innerHTML=S('0 0 240 140',ZONE[z](),ZN[z]);$('#zt-'+l.id).innerHTML=sym(z)+' '+ZN[z]};segBind($('#zs-'+l.id),b=>show(b.dataset.z));show(l.zset[0])});
+/* bonus */
+{const t=$('#tool-L9');t.innerHTML='<h3>คำนวณพิกัดโบนัส</h3><p style="margin:0 0 8px">รู Ø10 +0.2/0 กำหนด '+fcfSVG([[{s:'pos'}],['Ø0.1',{m:'M'}],['A'],['B']])+'</p><div class="ctl"><label>ขนาดรูที่วัดได้ <span id="bv" class="num"></span><input type="range" id="br" min="10" max="10.2" step="0.01" value="10.08"></label><label class="chk"><input type="checkbox" id="bm" checked>ใช้ตัวปรับ Ⓜ</label></div><div id="bw" style="max-width:420px"></div><div class="out" id="bo"></div>';
+ const draw=()=>{const a=+$('#br').value,m=$('#bm').checked,b=m?a-10:0,tot=0.1+b;$('#bv').textContent='Ø'+a.toFixed(2);
+  let o=cross(150,110,100)+'<circle cx="150" cy="110" r="'+(0.1*300)+'" class="t h"/><circle cx="150" cy="110" r="'+(tot*300)+'" class="t r" style="stroke-width:2"/>'+T(290,60,'โซนพื้นฐาน Ø0.1','','s')+T(290,80,'โซนที่ยอมได้ Ø'+tot.toFixed(2),'','ra');
+  $('#bw').innerHTML=S('0 0 420 220',o,'ขนาดโซนพิกัดตำแหน่ง');
+  $('#bo').innerHTML='MMC ของรู = Ø10.00 · โบนัส = '+a.toFixed(2)+' − 10.00 = <span class="num">'+b.toFixed(2)+'</span><br>พิกัดตำแหน่งที่ยอมได้ = 0.10 + '+b.toFixed(2)+' = <b>Ø'+tot.toFixed(2)+'</b> · สภาวะเสมือน (ขนาดหมุดเกจ) = <b>Ø9.90</b>'+(m?'':'<br>ไม่มี Ⓜ: โซนคงที่ Ø0.10 ไม่ว่ารูใหญ่แค่ไหน (RFS)')};
+ $('#br').addEventListener('input',draw);$('#bm').addEventListener('change',draw);draw()}
+/* gear */
+{const t=$('#tool-L12');t.innerHTML='<h3>เฟืองตรง: ภาพจริงเทียบแบบ ISO 2203</h3><div class="ctl"><label>โมดูล m<select id="gm">'+[1,1.5,2,2.5,3,4,5].map(v=>'<option'+(v===2?' selected':'')+'>'+v+'</option>').join('')+'</select></label><label>จำนวนฟัน z<input type="number" id="gz" min="10" max="80" value="30" style="width:6em"></label></div><div id="gw"></div><div class="out" id="go"></div>';
+ const draw=()=>{const m=+$('#gm').value,z=Math.min(80,Math.max(10,Math.round(+$('#gz').value||30))),d=m*z,da=d+2*m,df=d-2.5*m,k=90/(da/2),ra=da/2*k,rp=d/2*k,rf=df/2*k,tau=2*Math.PI/z;
+  let pts=[];for(let i=0;i<z;i++){const a=i*tau;[[rf,a-0.25*tau],[ra,a-0.11*tau],[ra,a+0.11*tau],[rf,a+0.25*tau]].forEach(p=>pts.push((110+p[0]*Math.cos(p[1])).toFixed(1)+' '+(110+p[0]*Math.sin(p[1])).toFixed(1)))}
+  let o='<path class="k" style="stroke-width:1.6" d="M'+pts.join('L')+'Z"/>'+C(110,110,rp,'t c')+C(110,110,12)+cross(110,110,100)+T(110,226,'ภาพจริง (ไม่ต้องเขียน)','middle','s');
+  o+=C(330,110,ra)+C(330,110,rp,'t c')+C(330,110,rf,'t')+C(330,110,12)+cross(330,110,100)+T(330,226,'แบบ ISO 2203','middle','s');
+  o+=L(330+ra*0.71,110-ra*0.71,450,40,'t r')+T(452,40,'ยอดฟัน: หนา','','ra')+L(330+rp*0.71,110+rp*0.71,450,190,'t r')+T(452,194,'พิตช์: ขีดยาวสลับจุด','','ra');
+  $('#gw').innerHTML=S('0 0 600 235',o,'เฟืองตรง');
+  $('#go').innerHTML='Ø พิตช์ d = m·z = '+m+'×'+z+' = <b>'+d+' mm</b> · Ø ยอดฟัน da = d + 2m = <b>'+da+' mm</b> · Ø โคนฟัน df = d − 2.5m = <b>'+df+' mm</b> · ระยะพิตช์ p = πm = <span class="num">'+(Math.PI*m).toFixed(2)+' mm</span> · ความสูงฟัน h = 2.25m = <span class="num">'+(2.25*m)+' mm</span>'};
+ $('#gm').addEventListener('change',draw);$('#gz').addEventListener('input',draw);draw()}
+/* weld */
+{const t=$('#tool-L13');t.innerHTML='<h3>ลองประกอบสัญลักษณ์งานเชื่อม</h3><div class="ctl"><label>ระบบ<select id="wsys"><option value="A">ISO 2553 ระบบ A</option><option value="B">AWS A2.4 / ISO ระบบ B</option></select></label><label>ชนิด<select id="wt"><option value="fillet">เชื่อมฉาก</option><option value="v">บากวี</option><option value="bevel">บากเฉียง</option><option value="square">ชนขอบตรง</option><option value="u">บากยู</option><option value="plug">อุดรู</option><option value="spot">เชื่อมจุด</option></select></label><label>ด้าน<select id="wside"><option value="arrow">ด้านลูกศร</option><option value="other">ด้านตรงข้าม</option><option value="both">ทั้งสองด้าน</option></select></label><label>ขนาด<input type="text" id="wsz" value="a5" maxlength="6" style="width:5em"></label><label>ความยาว<input type="text" id="wl" value="4×50 (100)" maxlength="16" style="width:9em"></label><label>กระบวนการ<input type="text" id="wp" value="135" maxlength="8" style="width:5em"></label><label class="chk"><input type="checkbox" id="wa">เชื่อมรอบ</label><label class="chk"><input type="checkbox" id="wf">เชื่อมหน้างาน</label></div><div id="ww" style="max-width:560px"></div><div class="out" id="wo"></div>';
+ const sy=(ty,x,y0,d)=>{const Y=v=>y0+d*v;switch(ty){case'fillet':return '<path class="t" style="stroke-width:1.6" d="M'+x+' '+y0+'V'+Y(18)+'L'+(x+18)+' '+y0+'Z"/>';case'v':return '<path class="t" style="stroke-width:1.6" d="M'+(x-10)+' '+Y(18)+'L'+x+' '+y0+'L'+(x+10)+' '+Y(18)+'"/>';case'bevel':return '<path class="t" style="stroke-width:1.6" d="M'+x+' '+Y(18)+'V'+y0+'L'+(x+12)+' '+Y(18)+'"/>';case'square':return '<path class="t" style="stroke-width:1.6" d="M'+(x-4)+' '+y0+'V'+Y(16)+'M'+(x+4)+' '+y0+'V'+Y(16)+'"/>';case'u':return '<path class="t" style="stroke-width:1.6" d="M'+(x-8)+' '+Y(18)+'V'+Y(8)+'A8 8 0 0 '+(d<0?0:1)+' '+(x+8)+' '+Y(8)+'V'+Y(18)+'"/>';case'plug':return '<rect class="t" style="stroke-width:1.6" x="'+(x-9)+'" y="'+(d<0?y0-14:y0)+'" width="18" height="14"/>';case'spot':return '<circle class="t" style="stroke-width:1.6" cx="'+x+'" cy="'+Y(9)+'" r="8"/>'}};
+ const NM={fillet:'เชื่อมฉาก',v:'เชื่อมชนบากวี',bevel:'เชื่อมชนบากเฉียง',square:'เชื่อมชนขอบตรง',u:'เชื่อมชนบากยู',plug:'เชื่อมอุดรู',spot:'เชื่อมจุด'};
+ const draw=()=>{const s=$('#wsys').value,ty=$('#wt').value,side=$('#wside').value,sz=esc($('#wsz').value.trim()),ln=esc($('#wl').value.trim()),pr=esc($('#wp').value.trim()),aa=$('#wa').checked,ff=$('#wf').checked;
+  const y=110,x=250;let o=L(140,y,380,y,'k')+L(140,y,70,180,'t',AR)+R(30,180,80,12,'t');
+  const dashed=s==='A'&&side!=='both';if(dashed)o+='<line x1="150" y1="'+(y+7)+'" x2="380" y2="'+(y+7)+'" class="t h" style="stroke-width:1.4"/>';
+  const place=[];if(s==='A'){if(side==='arrow'||side==='both')place.push([y,-1]);if(side==='other')place.push([y+7,1]);if(side==='both')place.push([y,1])}else{if(side==='arrow'||side==='both')place.push([y,1]);if(side==='other'||side==='both')place.push([y,-1])}
+  place.forEach(p=>{o+=sy(ty,x,p[0],p[1]);const ty2=p[1]<0?p[0]-5:p[0]+16;o+=T(x-14,ty2,sz,'end')+T(x+(ty==='fillet'||ty==='bevel'?24:16),ty2,ln)});
+  if(pr)o+='<path class="t" d="M380 '+y+'L394 '+(y-12)+'M380 '+y+'L394 '+(y+12)+'"/>'+T(398,y+5,pr);
+  if(aa)o+=C(140,y,7,'t');if(ff)o+=L(140,y,140,y-34,'t')+'<path class="f" d="M140 '+(y-34)+'L160 '+(y-28)+'L140 '+(y-22)+'Z"/>';
+  $('#ww').innerHTML=S('0 60 460 140',o,'สัญลักษณ์งานเชื่อม');
+  const sd={arrow:'ด้านลูกศร',other:'ด้านตรงข้าม',both:'ทั้งสองด้าน'}[side];
+  const pos=s==='A'?(side==='arrow'?'สัญลักษณ์อยู่บนเส้นเต็ม':side==='other'?'สัญลักษณ์อยู่บนเส้นประ':'สองด้านสมมาตร จึงไม่มีเส้นประ'):(side==='arrow'?'สัญลักษณ์อยู่ใต้เส้น':side==='other'?'สัญลักษณ์อยู่เหนือเส้น':'สัญลักษณ์อยู่ทั้งบนและใต้เส้น');
+  $('#wo').innerHTML='อ่านว่า: <b>'+NM[ty]+'</b> ที่<b>'+sd+'</b> ('+pos+')'+(sz?' ขนาด '+sz:'')+(ln?' ความยาว '+ln:'')+(pr?' กระบวนการ '+pr:'')+(aa?' เชื่อมรอบรอยต่อ':'')+(ff?' เชื่อมที่หน้างาน':'')+(s==='A'&&ty==='fillet'&&/^a/.test(sz)?'<br>a = ความหนาคอรอยเชื่อม (throat) ถ้าเป็น z คือขาเชื่อม (leg)':'')};
+ $$('#tool-L13 select,#tool-L13 input').forEach(x=>x.addEventListener(x.type==='text'?'input':'change',draw));draw()}
+/* ---------- FAQ ---------- */
+const FAQ=[
+{l:'L1',q:'เส้นศูนย์กลางกับเส้นแนวตัดต่างกันอย่างไร',a:'ใช้ลายเดียวกันคือเส้นขีดยาวสลับจุดบาง (04.1) แต่เส้นแนวตัด (cutting plane) ทำให้หนาที่ปลายและจุดเปลี่ยนทิศ และมีลูกศรพร้อมอักษรบอกทิศที่มอง ส่วนเส้นศูนย์กลางบางตลอดเส้นและไม่มีลูกศร'},
+{l:'L1',q:'ควรใช้ความหนาเส้นเท่าไรเมื่อพิมพ์แบบ A3',a:'ใช้ชุด 0.5/0.25 mm (หนา/บาง) ตาม ISO 128-2 ถ้าแบบ A1–A0 ใช้ 0.7/0.35 mm ให้รักษาอัตรา 2:1 เสมอ'},
+{l:'L2',q:'ดูอย่างไรว่าแบบเป็นมุมที่ 1 หรือมุมที่ 3',a:'ดูสัญลักษณ์กรวยตัดในตารางรายการแบบ:\n- วงกลมอยู่ขวาของรูปคางหมู = มุมที่ 1\n- วงกลมอยู่ซ้าย = มุมที่ 3\nถ้าไม่มีสัญลักษณ์ ให้ดูตำแหน่งภาพด้านบน ถ้าอยู่ใต้ภาพหน้าคือมุมที่ 1'},
+{l:'L2',q:'ทำไมแบบญี่ปุ่นกับแบบยุโรปวางภาพไม่เหมือนกัน',a:'แบบญี่ปุ่น (JIS) และอเมริกา (ASME) ใช้มุมที่ 3 ส่วนแบบยุโรปใช้มุมที่ 1 ISO ยอมรับทั้งสองระบบ แต่ต้องแสดงสัญลักษณ์การฉายภาพในแบบ'},
+{l:'L3',q:'ทำไมเพลาและสลักเกลียวไม่ลงลายตัดในภาพตัด',a:'ชิ้นตันตามยาว เช่น เพลา สลักเกลียว หมุด ลิ่ม ถ้าลงลายตัดจะไม่ได้ข้อมูลรูปร่างเพิ่ม และทำให้ภาพประกอบอ่านยาก ISO 128-3 จึงให้เขียนเป็นภาพปกติ'},
+{l:'L4',q:'ขนาดในวงเล็บกับขนาดในกรอบต่างกันอย่างไร',a:'**(45)** คือขนาดอ้างอิง ใส่ให้ดูสะดวก ไม่มีพิกัดและไม่ใช้ตรวจรับ\n**ขนาดในกรอบ** คือ TED (ISO) หรือ basic (ASME) เป็นค่าตามทฤษฎีที่ใช้คู่กับ GD&T พิกัดมาจากกรอบควบคุม'},
+{l:'L4',q:'อ่าน 4× Ø6.6 ⌴Ø11 ↧6.4 อย่างไร',a:'รูทะลุ Ø6.6 จำนวน 4 รู แต่ละรูมีเคาน์เตอร์บอร์ Ø11 ลึก 6.4 mm เหมาะกับสกรูหัวจม M6 (ISO 4762)'},
+{l:'L5',q:'H7/g6, H7/k6 และ H7/p6 ต่างกันอย่างไร',a:'ที่ขนาด Ø20:\n- **H7/g6** สวมคลอน 0.007–0.041 mm หมุนหรือเลื่อนได้\n- **H7/k6** สวมพอดี คลอนสูงสุด 0.019 ถึงอัดสูงสุด 0.015 mm ใช้ตำแหน่งแม่นยำและถอดได้\n- **H7/p6** สวมอัด 0.001–0.035 mm ส่งแรงบิดได้โดยไม่ต้องใช้ลิ่ม'},
+{l:'L5',q:'ISO 2768-mK คืออะไร',a:'พิกัดทั่วไปสำหรับขนาดที่ไม่ได้ระบุพิกัด m = ระดับปานกลางของขนาดเชิงเส้น (ISO 2768-1) เช่น ช่วง 6–30 mm ยอม ±0.2 ส่วน K = ระดับพิกัดรูปทรงทั่วไปของ ISO 2768-2'},
+{l:'L5',q:'Rule #1 ของ ASME ต่างจาก ISO 8015 อย่างไร',a:'ASME Rule #1: ชิ้นงานที่ขนาด MMC ต้องมีรูปทรงสมบูรณ์ (envelope) โดยอัตโนมัติ\nISO 8015: ขนาดกับรูปทรงเป็นอิสระต่อกัน ถ้าต้องการเงื่อนไขซองต้องใส่ Ⓔ หลังพิกัดเอง'},
+{l:'L6',q:'ควรกำหนด Ra เท่าไรสำหรับบ่าตลับลูกปืน',a:'บ่าเพลาที่สวมตลับลูกปืนทั่วไปใช้ Ra 0.4–0.8 µm (เจียระไน) งานความเร็วต่ำยอมได้ถึง Ra 1.6 ผิวรูตัวเรือนมักใช้ Ra 0.8–1.6 ให้ตรวจคำแนะนำของผู้ผลิตตลับลูกปืนประกอบด้วย'},
+{l:'L6',q:'ยังใช้เกรด N6, N7 ได้ไหม',a:'ไม่ควรใช้ในแบบใหม่ ISO 21920-1 ให้เขียนชื่อพารามิเตอร์และค่าเสมอ เช่น N7 เทียบได้กับ Ra 1.6 และ N6 เทียบได้กับ Ra 0.8'},
+{l:'L6',q:'ISO 21920-1 เปลี่ยนอะไรจาก ISO 1302',a:'รูปสัญลักษณ์เหมือนเดิม แต่กฎตัดสินค่าตั้งต้นเปลี่ยนจากกฎ 16% เป็นกฎค่าสูงสุด (max rule) ต้องเขียนชื่อพารามิเตอร์ทุกครั้ง และระบุตัวกรองกับความยาวประเมินได้ชัดเจนขึ้น'},
+{l:'L7',q:'ดาตั้มที่ชี้ผิวกับที่วางแนวเส้นบอกขนาดต่างกันอย่างไร',a:'สามเหลี่ยมแตะผิวหรือเส้นช่วยที่เยื้องจากเส้นบอกขนาด หมายถึงดาตั้มคือผิวนั้น ถ้าวางแนวเดียวกับเส้นบอกขนาด หมายถึงแกนหรือระนาบกลางของชิ้นที่มีขนาด เช่น แกนของเพลา Ø30'},
+{l:'L7',q:'ลำดับดาตั้ม A B C มีผลอย่างไร',a:'ลำดับคือลำดับการจับชิ้นงาน ดาตั้มแรกแตะ 3 จุด ดาตั้มที่สอง 2 จุด ดาตั้มที่สาม 1 จุด สลับลำดับแล้วผลการวัดเปลี่ยนได้ ควรเรียงตามการประกอบจริง'},
+{l:'L7',q:'ทำไม ASME 2018 เลิกใช้ความร่วมศูนย์และความสมมาตร',a:'สองข้อกำหนดนี้ต้องหาจุดกึ่งกลางของหน้าตัดจำนวนมาก วัดยากและแพง ผลที่ต้องการได้จากตำแหน่ง (position) รันเอาท์ หรือโปรไฟล์อยู่แล้ว ASME Y14.5-2018 จึงตัดออก แต่ ISO 1101 ยังคงไว้'},
+{l:'L8',q:'ความเรียบกับความขนานต่างกันอย่างไร',a:'ความเรียบเทียบผิวกับระนาบสมบูรณ์ของตัวเอง ไม่มีดาตั้ม ความขนานเทียบกับดาตั้ม และควบคุมความเรียบไปด้วย ถ้าใส่ทั้งคู่ ค่าความเรียบต้องน้อยกว่าค่าความขนาน'},
+{l:'L9',q:'Ⓜ กับ Ⓛ ต่างกันอย่างไร ใช้เมื่อไร',a:'- **Ⓜ (MMC)** ให้พิกัดโบนัสเมื่อรูใหญ่ขึ้นหรือเพลาเล็กลง ใช้กับรูยึดสลักที่ต้องประกอบได้ ตรวจด้วยเกจได้\n- **Ⓛ (LMC)** ให้โบนัสเมื่อเข้าใกล้ MMC ใช้รักษาความหนาผนังหรือเนื้อวัสดุขั้นต่ำ'},
+{l:'L9',q:'คำนวณพิกัดโบนัสอย่างไร',a:'พิกัดที่ยอมได้ = ค่าในกรอบ + (ขนาดจริง − MMC)\nตัวอย่าง: รู Ø10 +0.2/0 ตำแหน่ง Ø0.1 Ⓜ รูจริง Ø10.15 → 0.1 + 0.15 = Ø0.25'},
+{l:'L10',q:'เจาะรูนำสำหรับต๊าปเกลียวขนาดเท่าไร',a:'สูตรประมาณสำหรับเมตริกหยาบ: ดอกสว่าน ≈ d − P เช่น M6 = Ø5.0, M8 = Ø6.8, M10 = Ø8.5, M12 = Ø10.2'},
+{l:'L11',q:'เลข 8.8 บนหัวสลักเกลียวหมายถึงอะไร',a:'ชั้นความแข็งแรงตาม ISO 898-1 เลขแรก × 100 = ความต้านแรงดึง 800 MPa เลขหลัง × 10% = อัตราจุดคราก จึงคราก 640 MPa ใช้คู่กับน็อตชั้น 8'},
+{l:'L12',q:'อ่านรหัสตลับลูกปืน 6205-2RS อย่างไร',a:'6 = เม็ดกลมร่องลึก, 2 = อนุกรมขนาด, 05 × 5 = รู 25 mm, 2RS = ซีลยางสองข้าง ข้อยกเว้น: 00 = 10, 01 = 12, 02 = 15, 03 = 17 mm'},
+{l:'L13',q:'อ่าน a5 ◺ 4×50 (100) ตาม ISO 2553 อย่างไร',a:'เชื่อมฉากความหนาคอ 5 mm เป็นช่วง 4 ช่วง ยาวช่วงละ 50 mm เว้นระยะระหว่างช่วง 100 mm ด้านที่เชื่อมดูจากตำแหน่งสัญลักษณ์บนเส้นเต็มหรือเส้นประ'},
+{l:'L13',q:'สัญลักษณ์งานเชื่อม ISO กับ AWS ต่างกันตรงไหนที่ต้องระวังที่สุด',a:'การบอกด้าน ISO ระบบ A ใช้เส้นประ: บนเส้นเต็ม = ด้านลูกศร บนเส้นประ = ด้านตรงข้าม AWS ใช้เส้นเดียว: ใต้เส้น = ด้านลูกศร เหนือเส้น = ด้านตรงข้าม อ่านผิดระบบคือเชื่อมผิดด้าน'},
+{l:'L14',q:'รายการชิ้นส่วนเรียงจากบนลงล่างหรือล่างขึ้นบน',a:'เมื่อวางเหนือตารางรายการแบบ ให้เรียงจากล่างขึ้นบน หัวตารางอยู่ล่างสุด จะได้เพิ่มรายการใหม่ด้านบนได้โดยไม่ชนตารางรายการแบบ'}
+];
+const strip=h=>h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const md=t=>{const lines=esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').split('\n');let o='',ul=false;for(const ln of lines){const m=ln.match(/^\s*[-•]\s+(.*)/);if(m){if(!ul){o+='<ul>';ul=true}o+='<li>'+m[1]+'</li>'}else{if(ul){o+='</ul>';ul=false}if(ln.trim())o+='<p>'+ln+'</p>'}}return o+(ul?'</ul>':'')};
+const lnum=id=>id.slice(1);
+$('#faq').innerHTML=FAQ.map((f,i)=>'<details data-i="'+i+'"><summary>'+esc(f.q)+'<span class="lt">บท '+lnum(f.l)+'</span></summary><div class="ans">'+md(f.a)+'<p><a href="#'+f.l+'">อ่านบทที่ '+lnum(f.l)+'</a></p></div></details>').join('');
+FAQ.forEach(f=>f.s=(f.q+' '+f.a+' '+f.l).toLowerCase());
+/* glossary */
+const GL=[];
+LINES.forEach(r=>GL.push({l:'L1',h:'<b>'+r[0]+' '+r[2]+'</b> '+lineSample(r[1])+'<br>'+r[3]}));
+GDT.forEach(r=>GL.push({l:'L7',h:sym(r[1])+' <b>'+r[2]+'</b><br>'+r[0]+' · ดาตั้ม: '+r[3]+(ZN[r[1]]?'<br>'+ZN[r[1]]:'')}));
+LS.forEach(l=>{(l.symTable||[]).forEach(r=>GL.push({l:l.id,h:(SYM[r[0]]?sym(r[0]):'<b>'+esc(r[0])+'</b>')+' '+r[1]+' · '+r[2]}));(l.modTable||[]).forEach(r=>GL.push({l:l.id,h:mod(r[0])+' <b>'+r[1]+'</b><br>'+r[2]}));
+ [l.table,l.table2].filter(Boolean).forEach(t=>t.rows.forEach(r=>GL.push({l:l.id,h:'<b>'+r[0]+'</b> · '+r.slice(1).join(' · ')})))});
+GL.forEach(g=>g.s=(strip(g.h)+' '+g.l).toLowerCase());
+const AL={mmc:'สภาวะเนื้อวัสดุมากสุด',lmc:'สภาวะเนื้อวัสดุน้อยสุด',fillet:'เชื่อมฉาก',hidden:'ประบาง',center:'ศูนย์กลาง'};
+let onlyL='';
+function find(){const q=$('#find').value.trim().toLowerCase();const terms=q?q.split(/\s+/).map(t=>AL[t]?[t,AL[t].toLowerCase()]:[t]):[];
+ const hit=s=>terms.every(ts=>ts.some(t=>s.includes(t)));let n=0;
+ $$('#faq details').forEach(d=>{const f=FAQ[+d.dataset.i];const ok=(!onlyL||f.l===onlyL)&&hit(f.s);d.hidden=!ok;if(ok)n++;if(q&&ok&&n<=3)d.open=true});
+ const box=$('#hits');if(!q){box.innerHTML='<p class="status">พิมพ์คำค้นเพื่อดูสัญลักษณ์และความหมาย</p>'}
+ else{const res=GL.filter(g=>hit(g.s)).slice(0,30);box.innerHTML=res.length?res.map(g=>'<div class="hit">'+g.h+' <a href="#'+g.l+'">บท '+lnum(g.l)+'</a></div>').join(''):'<p class="status">ไม่พบสัญลักษณ์ที่ตรงกับคำค้น</p>'}
+}
+$('#find').addEventListener('input',()=>{onlyL='';find()});
+$('#fall').addEventListener('click',()=>{onlyL='';$('#find').value='';$$('#faq details').forEach(d=>d.open=false);find()});
+find();
+$$('.askl').forEach(b=>b.textContent='คำถามที่พบบ่อยของบทนี้');
+document.addEventListener('click',e=>{const b=e.target.closest('.askl');if(!b)return;onlyL=b.dataset.l;$('#find').value='';find();$$('#faq details').forEach(d=>{if(!d.hidden)d.open=true});location.hash='qa'});
+
+/* ---------- site settings: credit, support, ads, analytics ---------- */
+const SITE=window.SITE||{};
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+$('#cred').textContent='จัดทำโดย '+(SITE.author||'ผู้สอน')+' · © '+new Date().getFullYear()+' สงวนลิขสิทธิ์ เผยแพร่เพื่อการเรียนฟรี';
+{const c=$('#contact'),u=safeUrl(SITE.contactUrl);if(u){const a=document.createElement('a');a.href=u;a.rel='noopener';a.textContent='ติดต่อผู้จัดทำ';c.append(' · ',a)}if(SITE.contactText)c.append(' · '+SITE.contactText);
+ const m=$('#askme');m.textContent='ไม่พบคำตอบที่ต้องการ? ';if(u){const a=document.createElement('a');a.href=u;a.rel='noopener';a.textContent='ส่งคำถามถึงผู้จัดทำ';m.append(a)}else m.append('ส่งคำถามถึงผู้จัดทำได้ทางช่องทางติดต่อท้ายเว็บ')}
+{const box=$('#qrBox'),img=new Image();img.alt='QR พร้อมเพย์สำหรับสนับสนุน';img.width=220;img.height=220;
+ img.onload=()=>box.replaceChildren(img);img.onerror=()=>{box.innerHTML='<div class="miss">วางไฟล์ QR พร้อมเพย์ชื่อ '+esc(SITE.promptpayQR||'promptpay.png')+' ไว้ข้าง index.html แล้ว QR จะแสดงตรงนี้</div>'};img.src=SITE.promptpayQR||'promptpay.png';
+ $('#ppName').textContent=SITE.promptpayName||'';
+ const b=safeUrl(SITE.bmcUrl);if(b){const a=document.createElement('a');a.href=b;a.rel='noopener';a.className='btn';a.style.textDecoration='none';a.style.display='inline-flex';a.style.alignItems='center';a.textContent='เลี้ยงกาแฟผู้จัดทำ';$('#bmc').append(a)}}
+/* ad slots between lessons */
+{const mk=s=>{const d=document.createElement('div');d.className='ad';d.dataset.slot=s;return d};$('#L4').after(mk('mid1'));$('#L9').after(mk('mid2'))}
+/* ---------- consent (PDPA): analytics and ads load only after consent ---------- */
+const CL=/^ca-pub-\d{10,20}$/.test(SITE.adsenseClient||'')?SITE.adsenseClient:'';
+const GA=/^G-[A-Z0-9]{4,14}$/.test(SITE.gaId||'')?SITE.gaId:'';
+const CK='mds-consent-v1';let consent=store.get(CK,null);let adsOn=false,gaOn=false;
+function placeholders(){$$('.ad').forEach(d=>{if(!d.dataset.live)d.innerHTML=SITE.showAdPlaceholders?'<div class="ph">โฆษณา</div>':''})}
+function loadAds(){if(adsOn||!CL)return;adsOn=true;const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+CL;document.head.appendChild(s);
+ $$('.ad').forEach(d=>{const id=((SITE.adSlots||{})[d.dataset.slot]||'').replace(/\D/g,'');if(!id){d.innerHTML='';return}d.dataset.live=1;d.innerHTML='';const ins=document.createElement('ins');ins.className='adsbygoogle';ins.style.display='block';ins.dataset.adClient=CL;ins.dataset.adSlot=id;ins.dataset.adFormat='auto';ins.dataset.fullWidthResponsive='true';d.appendChild(ins);try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
+function loadGA(){if(gaOn||!GA)return;gaOn=true;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA,{anonymize_ip:true})}
+function apply(){if(consent&&consent.ads)loadAds();if(consent&&consent.an)loadGA();placeholders()}
+const needBanner=!!(CL||GA||SITE.showAdPlaceholders);
+const cc=$('#cc');
+function showCC(settings){$('#ccA').checked=!!(consent&&consent.an);$('#ccAd').checked=!!(consent&&consent.ads);$('#ccOpt').hidden=!settings;$('#ccSave').hidden=!settings;$('#ccSet').hidden=!!settings;cc.hidden=false}
+function save(an,ads){const prev=consent;consent={an:!!an,ads:!!ads,t:new Date().toISOString(),v:1};store.set(CK,consent);cc.hidden=true;
+ if(prev&&((prev.ads&&!consent.ads)||(prev.an&&!consent.an))){location.reload();return}apply()}
+$('#ccYes').addEventListener('click',()=>save(true,true));
+$('#ccNo').addEventListener('click',()=>save(false,false));
+$('#ccSet').addEventListener('click',()=>showCC(true));
+$('#ccSave').addEventListener('click',()=>save($('#ccA').checked,$('#ccAd').checked));
+$('#ccOpen').addEventListener('click',e=>{e.preventDefault();showCC(true)});
+if(needBanner&&!consent)showCC(false);
+apply();
+}
+</script>
+</body>
+</html>
