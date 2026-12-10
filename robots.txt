@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# แก้ที่อยู่ด้านล่างเป็นชื่อเว็บจริงของคุณ
 Sitemap: https://drmn46-stack.github.io/mech-drawing/sitemap.xml
