@@ -21,10 +21,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0d3b8e">
-<!-- เมื่อได้ชื่อเว็บแล้ว ให้เอาเครื่องหมาย comment ออกและใส่ที่อยู่จริง
 <link rel="canonical" href="https://drmn46-stack.github.io/mech-drawing/">
 <meta property="og:url" content="https://drmn46-stack.github.io/mech-drawing/">
--->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"สัญลักษณ์งานเขียนแบบเครื่องกล","description":"บทเรียนฟรี 14 บท ตั้งแต่ชนิดของเส้นถึง GD&T และสัญลักษณ์งานเชื่อม พร้อมแบบทดสอบ","inLanguage":"th","isAccessibleForFree":true,"provider":{"@type":"Person","name":"อ.มนตรี"}}</script>
 <script>
 /* ================= ตั้งค่าเว็บ: แก้เฉพาะในวงเล็บปีกกานี้ ================= */
@@ -257,6 +255,15 @@ h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
 .lh .emb{width:110px;height:110px;color:#eaf3ff}
 @media(max-width:600px){.lh{grid-template-columns:auto minmax(0,1fr)!important;padding:16px}.lh .emb{display:none}.lh .ln{font-size:40px}}
 .quiz{border-color:var(--hot)}.quiz h3{color:var(--hot)}
+/* ===== shared hub navigation ===== */
+.topbar{background:var(--bp2);color:#fff;font-size:14.5px;position:relative;z-index:30}
+.topbar .in{max-width:1240px;margin:0 auto;padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.topbar a{color:#fff;text-decoration:none;padding:6px 4px;min-height:36px;display:inline-flex;align-items:center;gap:6px}
+.topbar a:hover{color:var(--cy)}.topbar a[aria-current=page]{color:var(--cy);font-weight:600}
+.topbar .brand{font-family:'Kanit',sans-serif;font-weight:600;font-size:16px;margin-right:auto}.topbar .brand svg{width:22px;height:22px}
+.more3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.more3 a{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--grid);border-radius:12px;padding:14px 16px}
+.more3 a:hover{border-color:var(--bp);box-shadow:0 10px 24px rgba(13,59,142,.15)}.more3 b{display:block;font-family:'Kanit',sans-serif;font-size:19px;color:var(--ln)}.more3 span{font-size:14.5px;color:var(--mut)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -270,6 +277,7 @@ h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
 <pattern id="hat3" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1"/></pattern>
 </defs></svg>
 
+<div class="topbar"><div class="in"><a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0d3b8e"/><g fill="none" stroke="#eaf3ff" stroke-width="4"><circle cx="32" cy="32" r="13"/><path d="M32 10V54M10 32H54"/></g><circle cx="46" cy="18" r="7" fill="#ff4d3d"/></svg>เรียนเขียนแบบเครื่องกลฟรี</a><a href="/orthographic/">ภาพฉาย</a><a href="/isometric/">ภาพ 3 มิติ</a><a href="/drawing-tips/">เทคนิคอ่าน-เขียนแบบ</a><a href="/mech-drawing/" aria-current="page">สัญลักษณ์งานเขียนแบบ</a><a href="/exercises/">แบบฝึก 90 ชิ้น</a></div></div>
 <header class="band hero bpbg">
  <div class="wrap">
   <div>
@@ -312,6 +320,7 @@ h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
  </div>
 </section>
 <div class="ad" data-slot="bottom"></div>
+<section class="band mapband" id="more"><div class="wrap"><h2>เรียนคอร์สอื่นต่อ (ฟรี)</h2><div class="more3"><a href="/isometric/"><b>เขียนแบบและอ่านแบบภาพ 3 มิติ</b><span>ไอโซเมตริก ออบลีก วงรี ภาพตัด ภาพแยกชิ้น พร้อมโมเดล 3 มิติหมุนได้ 10 บท</span></a><a href="/orthographic/"><b>เขียนแบบและอ่านแบบภาพฉาย</b><span>มุมที่ 1 มุมที่ 3 กล่องกระจกคลี่ได้ ภาพช่วย ภาพตัด และแบบฝึก 10 บท</span></a><a href="/drawing-tips/"><b>รวมเทคนิคอ่านแบบ-เขียนแบบ</b><span>10 เคล็ดลับใช้ได้ทันที หาเส้นที่หายไป และสรุปหน้าเดียว</span></a><a href="/"><b>หน้าแรก: คอร์สทั้งหมด</b><span>รวม 4 คอร์ส 44 บทเรียน</span></a></div></div></section>
 <section class="band support" id="support">
  <div class="wrap sup">
   <div>
@@ -576,7 +585,7 @@ const emb=(id)=>'<svg class="dw emb" viewBox="0 0 120 120" aria-hidden="true">'+
 /* ---------- lessons ---------- */
 const LV=['','พื้นฐาน','กลาง','มืออาชีพ'];
 const LS=[
-{id:'L1',t:'เส้นและชนิดของเส้น',en:'Lines and line types',lvl:1,std:'ISO 128-2:2020',
+{id:'L1',t:'เส้นและชนิดของเส้น',en:'Lines and line types',lvl:1,std:'ISO 128-2:2022',
  intro:'เส้นคือไวยากรณ์ของแบบ ความหนาและลวดลายของเส้นบอกช่างว่าสิ่งที่เห็นคือขอบจริง ขอบที่ซ่อนอยู่ แกนกลาง หรือเพียงเส้นบอกขนาด มาตรฐาน ISO 128-2 ใช้ความหนาสองระดับในอัตรา 2:1 คือเส้นหนา (wide) กับเส้นบาง (narrow)',
  steps:['เลือกชุดความหนาจากอนุกรมมาตรฐาน 0.13, 0.18, 0.25, 0.35, 0.5, 0.7, 1, 1.4, 2 mm โดยให้หนา:บาง = 2:1 เช่น 0.5/0.25 สำหรับกระดาษ A3–A4 หรือ 0.7/0.35 สำหรับ A1–A0',
   'เขียนขอบและเส้นรอบรูปที่มองเห็น (visible outline) ด้วยเส้นเต็มหนา 01.2 ก่อน เพราะเป็นโครงหลักของภาพ',
@@ -594,7 +603,7 @@ const LS=[
  {q:'เส้นขอบที่มองเห็นทับกับเส้นศูนย์กลางพอดี ควรเขียนเส้นใด',o:['เส้นศูนย์กลาง','ขอบที่มองเห็น','เขียนทั้งสองซ้อนกัน','เส้นประ'],a:1,e:'ลำดับความสำคัญ: ขอบมองเห็นมาก่อนทุกชนิด'},
  {q:'เส้นศูนย์กลางของวงกลมสองเส้นควรตัดกันที่ใด',o:['ที่จุด','ที่ช่องว่าง','ที่ขีดยาว','ตรงไหนก็ได้'],a:2,e:'เส้นศูนย์กลางต้องตัดกันที่ขีดยาว เพื่อให้ระบุจุดศูนย์กลางได้แน่นอน'}]},
 
-{id:'L2',t:'การฉายภาพและสัญลักษณ์มุมมอง',en:'Projection and view symbols',lvl:1,std:'ISO 128-3:2020 · ISO 5456-2',
+{id:'L2',t:'การฉายภาพและสัญลักษณ์มุมมอง',en:'Projection and view symbols',lvl:1,std:'ISO 128-3:2022 · ISO 5456-2',
  intro:'ภาพฉายตั้งฉาก (orthographic projection) แสดงชิ้นงานสามมิติด้วยภาพสองมิติหลายภาพ สัญลักษณ์การฉายภาพในตารางรายการแบบบอกว่าภาพแต่ละภาพถูกจัดวางตามระบบมุมที่ 1 หรือมุมที่ 3 อ่านผิดระบบเท่ากับสร้างชิ้นงานกลับด้าน',
  steps:['หาสัญลักษณ์กรวยตัดในตารางรายการแบบก่อนอ่านภาพใด ๆ ถ้าวงกลมอยู่ขวาของรูปสี่เหลี่ยมคางหมูคือมุมที่ 1 ถ้าอยู่ซ้ายคือมุมที่ 3',
   'เลือกภาพด้านหน้า (front view) ให้เห็นรูปร่างชัดที่สุดและมีเส้นประน้อยที่สุด วางชิ้นงานในท่าใช้งานหรือท่าผลิต',
@@ -619,7 +628,7 @@ const LS=[
  {q:'ภาพแสดงขนาดจริงของผิวเอียงเรียกว่าอะไร',o:['ภาพตัด','ภาพช่วย (auxiliary view)','ภาพขยาย','ภาพครึ่ง'],a:1,e:'ภาพช่วยฉายตั้งฉากกับผิวเอียง จึงเห็นขนาดจริง'},
  {q:'ต้องการวางภาพมองจากทิศหนึ่งไว้ที่ใดก็ได้บนแผ่น ควรใช้อะไร',o:['ไม่ต้องทำอะไร','ลูกศรอ้างอิงพร้อมอักษร','เส้นประ','สัญลักษณ์ผิวงาน'],a:1,e:'วิธีลูกศรอ้างอิง (reference arrow method) ทำให้วางภาพได้อิสระโดยไม่สับสน'}]},
 
-{id:'L3',t:'ภาพตัดและลายตัด',en:'Sections and hatching',lvl:1,std:'ISO 128-3:2020 · ISO 128-2',
+{id:'L3',t:'ภาพตัดและลายตัด',en:'Sections and hatching',lvl:1,std:'ISO 128-3:2022 · ISO 128-2',
  intro:'ภาพตัด (section) เปิดให้เห็นรูปร่างภายในแทนเส้นประจำนวนมาก แนวตัด (cutting plane) บอกตำแหน่งที่ตัดและทิศที่มอง ลายตัด (hatching) บอกว่าตรงไหนคือเนื้อวัสดุที่ถูกตัด',
  steps:['เขียนแนวตัดด้วยเส้นขีดยาวสลับจุดบาง ทำให้หนาที่ปลายและที่จุดเปลี่ยนทิศ (04.2)',
   'ใส่ลูกศรที่ปลายแนวตัด ชี้ทิศที่มอง พร้อมอักษรใหญ่ เช่น A',
