@@ -36,7 +36,7 @@ window.SITE={
   adSlots:{top:'',mid1:'',mid2:'',bottom:''}, // รหัสหน่วยโฆษณา (ไม่ใส่ก็ได้ ถ้าใช้โฆษณาอัตโนมัติ)
   showAdPlaceholders:false,          // true = แสดงกรอบ "โฆษณา" ไว้ดูตำแหน่ง (ปิดไว้ตอนใช้งานจริง)
   gaId:'',                           // Google Analytics 4 เช่น 'G-XXXXXXXXXX' สำหรับนับผู้เข้าชม
-  promptpayQR:'promptpay.png',       // ไฟล์รูป QR พร้อมเพย์ วางไว้โฟลเดอร์เดียวกับ index.html
+  promptpayQR:'truemoney-qr.png',   // ไฟล์รูป QR (TrueMoney Wallet) วางไว้โฟลเดอร์เดียวกับ index.html
   promptpayName:'',                  // ชื่อบัญชีพร้อมเพย์ที่จะแสดง
   bmcUrl:''                          // ลิงก์ Buy Me a Coffee หรือ Ko-fi (เว้นว่างได้)
 };
@@ -316,13 +316,14 @@ h1,h2,.ln,.card b{font-family:'Kanit','IBM Plex Sans Thai',sans-serif}
   <div>
    <h2>สนับสนุนผู้จัดทำ</h2>
    <p class="lead">เว็บนี้เปิดให้เรียนฟรี ถ้าบทเรียนช่วยงานหรือการเรียนของคุณ ร่วมสนับสนุนค่ากาแฟได้ตามสะดวก เงินสนับสนุนจะใช้เพิ่มบทเรียนและแบบฝึกหัดใหม่</p>
+   <p>ช่องทางสนับสนุน: ชำระผ่าน TrueMoney Wallet ได้ โดยสแกน QR ด้วยแอป TrueMoney หรือแอปธนาคารที่รองรับการสแกน QR ของ TrueMoney จำนวนเงินตามสะดวก ไม่มีขั้นต่ำ การสนับสนุนนี้เป็นการให้ด้วยความสมัครใจแก่ผู้จัดทำ ไม่ใช่การบริจาคเพื่อการกุศล และไม่ใช่ค่าเข้าเรียน</p>
    <p id="bmc"></p>
    <p class="status">แชร์เว็บนี้ให้เพื่อนร่วมงานหรือนักศึกษา ก็เป็นการสนับสนุนที่ดีที่สุดเช่นกัน</p>
   </div>
-  <div class="qr"><div id="qrBox"></div><b>สแกนพร้อมเพย์</b><div class="status" id="ppName"></div></div>
+  <div class="qr"><div id="qrBox"></div><b>สแกนจ่ายผ่าน TrueMoney Wallet</b><div class="status" id="ppName"></div></div>
  </div>
 </section>
-<footer class="band"><div class="wrap"><p><b id="cred"></b></p><p>เนื้อหา คำอธิบาย และภาพประกอบทั้งหมดในเว็บนี้จัดทำขึ้นใหม่เพื่อการศึกษา ไม่ได้คัดลอกข้อความหรือภาพจากเอกสารมาตรฐาน มาตรฐานอ้างถึงด้วยชื่อและเลขที่เท่านั้น อ้างอิงฉบับปัจจุบัน ณ ธันวาคม 2026 ตัวเลขในตารางเป็นค่าตัวอย่างเพื่อการเรียน งานจริงให้ตรวจกับเอกสารมาตรฐานฉบับเต็มที่ซื้อจากผู้จัดพิมพ์เสมอ</p><p class="legal">ISO, ASME, AWS, JIS, Google, AdSense, พร้อมเพย์ (PromptPay) และ Buy Me a Coffee เป็นชื่อหรือเครื่องหมายการค้าของเจ้าของแต่ละราย เว็บนี้ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากองค์กรเหล่านั้น</p><p><a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="terms.html">ข้อกำหนดการใช้งาน</a> · <a href="#" id="ccOpen">ตั้งค่าคุกกี้</a> <span id="contact"></span></p></div></footer>
+<footer class="band"><div class="wrap"><p><b id="cred"></b></p><p>เนื้อหา คำอธิบาย และภาพประกอบทั้งหมดในเว็บนี้จัดทำขึ้นใหม่เพื่อการศึกษา ไม่ได้คัดลอกข้อความหรือภาพจากเอกสารมาตรฐาน มาตรฐานอ้างถึงด้วยชื่อและเลขที่เท่านั้น อ้างอิงฉบับปัจจุบัน ณ ธันวาคม 2026 ตัวเลขในตารางเป็นค่าตัวอย่างเพื่อการเรียน งานจริงให้ตรวจกับเอกสารมาตรฐานฉบับเต็มที่ซื้อจากผู้จัดพิมพ์เสมอ</p><p class="legal">ISO, ASME, AWS, JIS, Google, AdSense, พร้อมเพย์ (PromptPay), TrueMoney และ Buy Me a Coffee เป็นชื่อหรือเครื่องหมายการค้าของเจ้าของแต่ละราย เว็บนี้ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากองค์กรเหล่านั้น</p><p><a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="terms.html">ข้อกำหนดการใช้งาน</a> · <a href="#" id="ccOpen">ตั้งค่าคุกกี้</a> <span id="contact"></span></p></div></footer>
 <div class="cc" id="cc" hidden role="dialog" aria-labelledby="ccT"><div class="in">
  <p id="ccT"><b>เว็บนี้ใช้คุกกี้</b> คุกกี้ที่จำเป็นช่วยให้เว็บทำงานและจำคะแนนแบบทดสอบในเครื่องของคุณ ถ้าคุณยินยอม เราจะใช้คุกกี้วิเคราะห์ (Google Analytics) เพื่อนับผู้เข้าชม และคุกกี้โฆษณา (Google AdSense) เพื่อแสดงโฆษณาที่ช่วยให้เว็บเปิดฟรีได้ต่อไป อ่าน <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
  <div class="opt" id="ccOpt" hidden>
@@ -1030,7 +1031,7 @@ const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
 $('#cred').textContent='จัดทำโดย '+(SITE.author||'ผู้สอน')+' · © '+new Date().getFullYear()+' สงวนลิขสิทธิ์ เผยแพร่เพื่อการเรียนฟรี';
 {const c=$('#contact'),u=safeUrl(SITE.contactUrl);if(u){const a=document.createElement('a');a.href=u;a.rel='noopener';a.textContent='ติดต่อผู้จัดทำ';c.append(' · ',a)}if(SITE.contactText)c.append(' · '+SITE.contactText);
  const m=$('#askme');m.textContent='ไม่พบคำตอบที่ต้องการ? ';if(u){const a=document.createElement('a');a.href=u;a.rel='noopener';a.textContent='ส่งคำถามถึงผู้จัดทำ';m.append(a)}else m.append('ส่งคำถามถึงผู้จัดทำได้ทางช่องทางติดต่อท้ายเว็บ')}
-{const box=$('#qrBox'),img=new Image();img.alt='QR พร้อมเพย์สำหรับสนับสนุน';img.width=220;img.height=220;
+{const box=$('#qrBox'),img=new Image();img.alt='QR TrueMoney Wallet สำหรับสนับสนุนผู้จัดทำ';img.width=220;img.height=210;
  img.onload=()=>box.replaceChildren(img);img.onerror=()=>{box.innerHTML='<div class="miss">วางไฟล์ QR พร้อมเพย์ชื่อ '+esc(SITE.promptpayQR||'promptpay.png')+' ไว้ข้าง index.html แล้ว QR จะแสดงตรงนี้</div>'};img.src=SITE.promptpayQR||'promptpay.png';
  $('#ppName').textContent=SITE.promptpayName||'';
  const b=safeUrl(SITE.bmcUrl);if(b){const a=document.createElement('a');a.href=b;a.rel='noopener';a.className='btn';a.style.textDecoration='none';a.style.display='inline-flex';a.style.alignItems='center';a.textContent='เลี้ยงกาแฟผู้จัดทำ';$('#bmc').append(a)}}
